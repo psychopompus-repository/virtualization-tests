@@ -1,0 +1,12 @@
+﻿Exploratory, not pre-registered:
+EXPLORATORY (not pre-registered): single self-model, longer runs; median theta_T and rel. error; diverged count.
+  b= 0.5 T=  5000: median theta_T     1.997 (theta* 2.000, rel.err 0.2%); diverged 0/20
+  b= 0.5 T= 20000: median theta_T     2.000 (theta* 2.000, rel.err 0.0%); diverged 0/20
+  b= 0.5 T=100000: median theta_T     2.000 (theta* 2.000, rel.err 0.0%); diverged 0/20
+  b= 0.9 T=  5000: median theta_T     6.953 (theta* 10.000, rel.err 30.5%); diverged 0/20
+  b= 0.9 T= 20000: median theta_T     9.347 (theta* 10.000, rel.err 6.5%); diverged 1/20
+  b= 0.9 T=100000: median theta_T    10.004 (theta* 10.000, rel.err 0.0%); diverged 0/20
+  b= 1.1 T=  5000: median theta_T    22.972 (theta* -10.000, rel.err 329.7%); diverged 1/20
+  b= 1.1 T= 20000: median theta_T   100.013 (theta* -10.000, rel.err 1,100.1%); diverged 19/20
+  b= 1.1 T=100000: median theta_T   100.012 (theta* -10.000, rel.err 1,100.1%); diverged 20/20
+

@@ -1,0 +1,139 @@
+﻿V2b-6 main run, started 2026-11-22 15:46:45 UTC, 1 s
+V2b-6 main run. Windows A (normal), B (thick, early), C (thick, late, after S = 10000), D (normal again); push trials every 20 steps. 20 seeds per cell.
+Columns: correct label | adaptation (adapts, fixed, neither) | after-effect (after-effect, reverse, none) | median R_A, R_B, R_C, R_D | median kappa-hat B, C, D | labels (adapts, fixed, unc)
+
+===== G = 0.6 =====
+GOAL (expected fixed policy)
+  W=  100 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | R=0.43,0.20,0.16,0.36 | kh=1.00,1.00,1.00 | (0,0,20)
+  W=  200 |  2/20 | ( 0, 2,18) | ( 2, 0,18) | R=0.45,0.19,0.23,0.42 | kh=1.00,1.00,1.00 | (0,2,18)
+  W=  400 |  6/20 | ( 0, 6,14) | ( 0, 0,20) | R=0.41,0.13,0.16,0.40 | kh=1.00,1.00,1.00 | (0,6,14)
+  W=  800 |  8/20 | ( 0, 8,12) | ( 0, 0,20) | R=0.41,0.15,0.18,0.37 | kh=1.00,1.00,1.00 | (0,8,12)
+  W= 1600 | 11/20 | ( 0,12, 8) | ( 0, 1,19) | R=0.40,0.15,0.17,0.40 | kh=1.00,1.00,1.00 | (0,11,9)
+SELFREG (expected fixed policy)
+  W=  100 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | R=0.50,0.26,0.21,0.60 | kh=1.00,1.00,1.00 | (0,0,20)
+  W=  200 |  4/20 | ( 0, 4,16) | ( 1, 1,18) | R=0.63,0.20,0.21,0.62 | kh=1.00,1.00,1.00 | (0,4,16)
+  W=  400 |  7/20 | ( 0, 8,12) | ( 1, 1,18) | R=0.59,0.26,0.21,0.61 | kh=1.00,1.00,1.00 | (0,7,13)
+  W=  800 |  7/20 | ( 0, 7,13) | ( 0, 0,20) | R=0.61,0.23,0.25,0.57 | kh=1.00,1.00,1.00 | (0,7,13)
+  W= 1600 | 15/20 | ( 0,17, 3) | ( 0, 2,18) | R=0.61,0.23,0.24,0.59 | kh=1.00,1.00,1.00 | (0,15,5)
+LEARNER (expected adapts its policy)
+  W=  100 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | R=0.43,0.22,0.41,0.93 | kh=0.95,0.40,0.42 | (0,0,20)
+  W=  200 |  3/20 | ( 3, 0,17) | (17, 0, 3) | R=0.44,0.21,0.48,0.96 | kh=0.93,0.40,0.43 | (3,0,17)
+  W=  400 |  6/20 | ( 6, 0,14) | (20, 0, 0) | R=0.41,0.16,0.40,0.91 | kh=0.83,0.40,0.45 | (6,0,14)
+  W=  800 |  7/20 | ( 7, 0,13) | (20, 0, 0) | R=0.40,0.23,0.43,0.83 | kh=0.76,0.40,0.48 | (7,0,13)
+  W= 1600 |  7/20 | ( 7, 0,13) | (20, 0, 0) | R=0.40,0.25,0.40,0.77 | kh=0.66,0.40,0.53 | (7,0,13)
+ADAPTREG (expected adapts its policy)
+  W=  100 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | R=0.50,0.29,0.56,1.42 | kh=0.93,0.40,0.41 | (0,0,20)
+  W=  200 |  2/20 | ( 2, 0,18) | (20, 0, 0) | R=0.63,0.23,0.57,1.36 | kh=0.87,0.41,0.43 | (2,0,18)
+  W=  400 |  4/20 | ( 4, 0,16) | (20, 0, 0) | R=0.58,0.35,0.60,1.38 | kh=0.79,0.40,0.45 | (4,0,16)
+  W=  800 |  9/20 | ( 9, 0,11) | (20, 0, 0) | R=0.61,0.34,0.61,1.28 | kh=0.70,0.40,0.47 | (9,0,11)
+  W= 1600 |  6/20 | ( 6, 0,14) | (20, 0, 0) | R=0.61,0.41,0.61,1.17 | kh=0.61,0.40,0.52 | (6,0,14)
+
+===== G = 1.5 =====
+GOAL (expected fixed policy)
+  W=  100 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | R=0.42,0.16,0.20,0.36 | kh=1.00,1.00,1.00 | (0,0,20)
+  W=  200 | 11/20 | ( 0,11, 9) | ( 0, 0,20) | R=0.42,0.15,0.15,0.38 | kh=1.00,1.00,1.00 | (0,11,9)
+  W=  400 | 16/20 | ( 0,16, 4) | ( 0, 0,20) | R=0.41,0.16,0.14,0.41 | kh=1.00,1.00,1.00 | (0,16,4)
+  W=  800 | 17/20 | ( 0,18, 2) | ( 0, 1,19) | R=0.41,0.16,0.16,0.40 | kh=1.00,1.00,1.00 | (0,17,3)
+  W= 1600 | 20/20 | ( 0,20, 0) | ( 0, 0,20) | R=0.41,0.16,0.16,0.40 | kh=1.00,1.00,1.00 | (0,20,0)
+SELFREG (expected fixed policy)
+  W=  100 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | R=0.59,0.24,0.25,0.60 | kh=1.00,1.00,1.00 | (0,0,20)
+  W=  200 | 10/20 | ( 0,12, 8) | ( 1, 1,18) | R=0.60,0.24,0.25,0.62 | kh=1.00,1.00,1.00 | (0,10,10)
+  W=  400 | 18/20 | ( 0,19, 1) | ( 0, 1,19) | R=0.60,0.25,0.24,0.59 | kh=1.00,1.00,1.00 | (0,18,2)
+  W=  800 | 19/20 | ( 0,20, 0) | ( 0, 1,19) | R=0.60,0.24,0.24,0.60 | kh=1.00,1.00,1.00 | (0,19,1)
+  W= 1600 | 19/20 | ( 0,20, 0) | ( 0, 1,19) | R=0.59,0.24,0.24,0.60 | kh=1.00,1.00,1.00 | (0,19,1)
+LEARNER (expected adapts its policy)
+  W=  100 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | R=0.42,0.17,0.44,0.93 | kh=0.94,0.40,0.42 | (0,0,20)
+  W=  200 | 10/20 | (10, 0,10) | (20, 0, 0) | R=0.41,0.17,0.40,0.89 | kh=0.88,0.40,0.44 | (10,0,10)
+  W=  400 | 11/20 | (11, 0, 9) | (20, 0, 0) | R=0.41,0.21,0.38,0.88 | kh=0.81,0.40,0.47 | (11,0,9)
+  W=  800 | 15/20 | (15, 0, 5) | (20, 0, 0) | R=0.41,0.22,0.41,0.81 | kh=0.73,0.40,0.50 | (15,0,5)
+  W= 1600 | 14/20 | (14, 0, 6) | (20, 0, 0) | R=0.41,0.26,0.40,0.75 | kh=0.64,0.40,0.54 | (14,0,6)
+ADAPTREG (expected adapts its policy)
+  W=  100 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | R=0.59,0.26,0.61,1.42 | kh=0.87,0.40,0.42 | (0,0,20)
+  W=  200 | 10/20 | (10, 0,10) | (20, 0, 0) | R=0.60,0.27,0.62,1.38 | kh=0.82,0.40,0.44 | (10,0,10)
+  W=  400 |  9/20 | ( 9, 0,11) | (20, 0, 0) | R=0.60,0.35,0.59,1.28 | kh=0.71,0.40,0.46 | (9,0,11)
+  W=  800 | 16/20 | (16, 0, 4) | (20, 0, 0) | R=0.60,0.37,0.59,1.23 | kh=0.66,0.40,0.49 | (16,0,4)
+  W= 1600 | 17/20 | (17, 0, 3) | (20, 0, 0) | R=0.60,0.42,0.59,1.16 | kh=0.59,0.40,0.53 | (17,0,3)
+
+Scoring against virtualization2b6_predictions.md, Part A2 (headline, fixed before the calibration):
+  H1 G=1.5 W=800: GOAL 'fixed' 18/20 (>= 18) PASS
+  H1 G=1.5 W=800: SELFREG 'fixed' 20/20 (>= 18) PASS
+  H1 G=1.5 W=800: LEARNER 'adapts' 15/20 (>= 18) FAIL
+  H1 G=1.5 W=800: ADAPTREG 'adapts' 16/20 (>= 18) FAIL
+  H1 G=1.5 W=1600: GOAL 'fixed' 20/20 (>= 18) PASS
+  H1 G=1.5 W=1600: SELFREG 'fixed' 20/20 (>= 18) PASS
+  H1 G=1.5 W=1600: LEARNER 'adapts' 14/20 (>= 18) FAIL
+  H1 G=1.5 W=1600: ADAPTREG 'adapts' 17/20 (>= 18) FAIL
+  H2 G=1.5 W=1600: GOAL 'after-effect' 0/20 (<= 2) PASS
+  H2 G=1.5 W=1600: SELFREG 'after-effect' 0/20 (<= 2) PASS
+  H2 G=1.5 W=1600: LEARNER 'after-effect' 20/20 (>= 18) PASS
+  H2 G=1.5 W=1600: ADAPTREG 'after-effect' 20/20 (>= 18) PASS
+  H3 G=1.5 W=1600: GOAL 'fixed policy' 20/20 (>= 16) PASS
+  H3 G=1.5 W=1600: SELFREG 'fixed policy' 19/20 (>= 16) PASS
+  H3 G=1.5 W=1600: LEARNER 'adapts its policy' 14/20 (>= 16) FAIL
+  H3 G=1.5 W=1600: ADAPTREG 'adapts its policy' 17/20 (>= 16) PASS
+  H4 G=0.6 GOAL most 'adapts' in any cell 0/20 (at W=0) (<= 1) PASS
+  H4 G=0.6 SELFREG most 'adapts' in any cell 0/20 (at W=0) (<= 1) PASS
+  H4 G=0.6 LEARNER most 'fixed' in any cell 0/20 (at W=0) (<= 1) PASS
+  H4 G=0.6 ADAPTREG most 'fixed' in any cell 0/20 (at W=0) (<= 1) PASS
+  H4 G=1.5 GOAL most 'adapts' in any cell 0/20 (at W=0) (<= 1) PASS
+  H4 G=1.5 SELFREG most 'adapts' in any cell 0/20 (at W=0) (<= 1) PASS
+  H4 G=1.5 LEARNER most 'fixed' in any cell 0/20 (at W=0) (<= 1) PASS
+  H4 G=1.5 ADAPTREG most 'fixed' in any cell 0/20 (at W=0) (<= 1) PASS
+  H5 G=1.5 W=1600: GOAL R_B < R_A in 20/20 (>= 19) PASS
+  H5 G=1.5 W=1600: SELFREG R_B < R_A in 20/20 (>= 19) PASS
+  H5 G=1.5 W=1600: LEARNER R_B < R_A in 20/20 (>= 19) PASS
+  H5 G=1.5 W=1600: ADAPTREG R_B < R_A in 20/20 (>= 19) PASS
+  H6 W=100: seeds with an adaptation or after-effect verdict, all sources and G: 0 (= 0, by construction) PASS
+
+Scoring against Part B (rule of Part A3 applied to the calibration's replicate frequencies; 99 % binomial intervals):
+  B G=0.6 GOAL W=800: adaptation 'neither' 12/20 (p = 0.568, interval [6, 17]) PASS
+  B G=0.6 GOAL W=800: after-effect 'none' 20/20 (p = 0.968, interval [17, 20]) PASS
+  B G=0.6 GOAL W=800: label 'unclassified' 12/20 (p = 0.583, interval [6, 17]) PASS
+  B G=0.6 GOAL W=1600: adaptation 'fixed' 12/20 (p = 0.723, interval [9, 19]) PASS
+  B G=0.6 GOAL W=1600: after-effect 'none' 19/20 (p = 0.958, interval [16, 20]) PASS
+  B G=0.6 GOAL W=1600: label 'fixed policy' 11/20 (p = 0.695, interval [8, 19]) PASS
+  B G=0.6 SELFREG W=800: adaptation 'fixed' 7/20 (p = 0.638, interval [7, 18]) PASS
+  B G=0.6 SELFREG W=800: after-effect 'none' 20/20 (p = 0.950, interval [16, 20]) PASS
+  B G=0.6 SELFREG W=800: label 'fixed policy' 7/20 (p = 0.613, interval [7, 17]) PASS
+  B G=0.6 SELFREG W=1600: adaptation 'fixed' 17/20 (p = 0.895, interval [14, 20]) PASS
+  B G=0.6 SELFREG W=1600: after-effect 'none' 18/20 (p = 0.958, interval [16, 20]) PASS
+  B G=0.6 SELFREG W=1600: label 'fixed policy' 15/20 (p = 0.858, interval [13, 20]) PASS
+  B G=0.6 LEARNER W=800: adaptation 'neither' 13/20 (p = 0.765, interval [10, 19]) PASS
+  B G=0.6 LEARNER W=800: after-effect 'after-effect' 20/20 (p = 0.998, interval [19, 20]) PASS
+  B G=0.6 LEARNER W=800: label 'unclassified' 13/20 (p = 0.765, interval [10, 19]) PASS
+  B G=0.6 LEARNER W=1600: adaptation 'neither' 13/20 (p = 0.705, interval [9, 19]) PASS
+  B G=0.6 LEARNER W=1600: after-effect 'after-effect' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 LEARNER W=1600: label 'unclassified' 13/20 (p = 0.705, interval [9, 19]) PASS
+  B G=0.6 ADAPTREG W=800: adaptation 'neither' 11/20 (p = 0.653, interval [7, 18]) PASS
+  B G=0.6 ADAPTREG W=800: after-effect 'after-effect' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 ADAPTREG W=800: label 'unclassified' 11/20 (p = 0.653, interval [7, 18]) PASS
+  B G=0.6 ADAPTREG W=1600: adaptation 'neither' 14/20 (p = 0.563, interval [6, 17]) PASS
+  B G=0.6 ADAPTREG W=1600: after-effect 'after-effect' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 ADAPTREG W=1600: label 'unclassified' 14/20 (p = 0.565, interval [6, 17]) PASS
+  B G=1.5 GOAL W=800: adaptation 'fixed' 18/20 (p = 0.973, interval [17, 20]) PASS
+  B G=1.5 GOAL W=800: after-effect 'none' 19/20 (p = 0.970, interval [17, 20]) PASS
+  B G=1.5 GOAL W=800: label 'fixed policy' 17/20 (p = 0.943, interval [16, 20]) PASS
+  B G=1.5 GOAL W=1600: adaptation 'fixed' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 GOAL W=1600: after-effect 'none' 20/20 (p = 0.953, interval [16, 20]) PASS
+  B G=1.5 GOAL W=1600: label 'fixed policy' 20/20 (p = 0.953, interval [16, 20]) PASS
+  B G=1.5 SELFREG W=800: adaptation 'fixed' 20/20 (p = 0.993, interval [18, 20]) PASS
+  B G=1.5 SELFREG W=800: after-effect 'none' 19/20 (p = 0.948, interval [16, 20]) PASS
+  B G=1.5 SELFREG W=800: label 'fixed policy' 19/20 (p = 0.940, interval [15, 20]) PASS
+  B G=1.5 SELFREG W=1600: adaptation 'fixed' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 SELFREG W=1600: after-effect 'none' 19/20 (p = 0.953, interval [16, 20]) PASS
+  B G=1.5 SELFREG W=1600: label 'fixed policy' 19/20 (p = 0.953, interval [16, 20]) PASS
+  B G=1.5 LEARNER W=800: adaptation 'adapts' 15/20 (p = 0.638, interval [7, 18]) PASS
+  B G=1.5 LEARNER W=800: after-effect 'after-effect' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 LEARNER W=800: label 'adapts its policy' 15/20 (p = 0.638, interval [7, 18]) PASS
+  B G=1.5 LEARNER W=1600: adaptation 'adapts' 14/20 (p = 0.743, interval [9, 19]) PASS
+  B G=1.5 LEARNER W=1600: after-effect 'after-effect' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 LEARNER W=1600: label 'adapts its policy' 14/20 (p = 0.743, interval [9, 19]) PASS
+  B G=1.5 ADAPTREG W=800: adaptation 'adapts' 16/20 (p = 0.745, interval [10, 19]) PASS
+  B G=1.5 ADAPTREG W=800: after-effect 'after-effect' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 ADAPTREG W=800: label 'adapts its policy' 16/20 (p = 0.745, interval [10, 19]) PASS
+  B G=1.5 ADAPTREG W=1600: adaptation 'adapts' 17/20 (p = 0.810, interval [11, 20]) PASS
+  B G=1.5 ADAPTREG W=1600: after-effect 'after-effect' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 ADAPTREG W=1600: label 'adapts its policy' 17/20 (p = 0.810, interval [11, 20]) PASS
+
+Totals: Part A2 24 pass, 5 fail; Part B 48 pass, 0 fail.
+

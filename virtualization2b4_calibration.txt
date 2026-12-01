@@ -1,0 +1,76 @@
+﻿V2b-4 calibration, run 2026-11-22 13:21:06 UTC, 1 s
+V2b-4 calibration. Population: 8 runs x N = 50000 per source and G (seeds 1,600,000,000+).
+Frequencies: 400 replicates of the main-run procedure per source, G and N in {800, 1600} (seeds 1,700,000,000+).
+
+===== G = 0.6 (DWB sigma = 0.375201) =====
+  source | rho0 | rho (crossing) | yield | phi_c | phi_s | psi_s | lambda | lambda run range
+  GOAL   | 0.6612 | 0.6481 | 0.878 | 0.2591 | 0.2563 | 0.2135 | -0.0021 | [-0.039, 0.038]
+  BOWL   | 0.6612 | 0.6481 | 0.878 | 0.8773 | 0.2570 | 0.2135 | 1.0295 | [1.003, 1.049]
+  SHARED | 0.5850 | 0.5579 | 0.826 | 0.6950 | 0.3738 | 0.2171 | 0.5114 | [0.484, 0.536]
+  DWB    | 0.6634 | 0.3244 | 0.920 | 0.3359 | 0.3339 | 0.3192 | -0.0048 | [-0.055, 0.044]
+  Replicate frequencies (400 each): carrier (follows, ignores, neither) | label (own, external, landscape, unc) | crossing (returns, stays, neither) | effect | lambda class (>=0.75, mid, <=0.25)
+  GOAL   N= 800 | (0,353,47) | (211,0,0,189) | (245,0,155) | 3 | (0,30,370)
+  GOAL   N=1600 | (0,398,2) | (365,0,0,35) | (367,0,33) | 5 | (0,20,380)
+  BOWL   N= 800 | (400,0,0) | (0,245,0,155) | (245,0,155) | 400 | (381,19,0)
+  BOWL   N=1600 | (400,0,0) | (0,367,0,33) | (367,0,33) | 400 | (396,4,0)
+  SHARED N= 800 | (274,0,126) | (0,27,0,373) | (45,0,355) | 274 | (37,347,16)
+  SHARED N=1600 | (375,0,25) | (0,68,0,332) | (75,1,324) | 390 | (16,377,7)
+  DWB    N= 800 | (0,185,215) | (0,0,151,249) | (0,327,73) | 6 | (0,43,357)
+  DWB    N=1600 | (0,319,81) | (0,0,313,87) | (0,392,8) | 4 | (0,20,380)
+
+===== G = 1.5 (DWB sigma = 0.727885) =====
+  source | rho0 | rho (crossing) | yield | phi_c | phi_s | psi_s | lambda | lambda run range
+  GOAL   | 0.7741 | 0.7692 | 0.998 | 0.1928 | 0.1963 | 0.2169 | -0.0112 | [-0.021, 0.010]
+  BOWL   | 0.7741 | 0.7692 | 0.998 | 0.9985 | 0.1970 | 0.2169 | 1.0285 | [0.998, 1.052]
+  SHARED | 0.6582 | 0.6135 | 0.828 | 0.7674 | 0.3260 | 0.2140 | 0.5150 | [0.501, 0.527]
+  DWB    | 0.7742 | 0.2252 | 0.957 | 0.2214 | 0.2250 | 0.2074 | -0.0001 | [-0.026, 0.024]
+  Replicate frequencies (400 each): carrier (follows, ignores, neither) | label (own, external, landscape, unc) | crossing (returns, stays, neither) | effect | lambda class (>=0.75, mid, <=0.25)
+  GOAL   N= 800 | (0,393,7) | (391,0,0,9) | (398,0,2) | 6 | (0,9,391)
+  GOAL   N=1600 | (0,400,0) | (400,0,0,0) | (400,0,0) | 8 | (0,0,400)
+  BOWL   N= 800 | (400,0,0) | (0,398,0,2) | (398,0,2) | 400 | (400,0,0)
+  BOWL   N=1600 | (400,0,0) | (0,400,0,0) | (400,0,0) | 400 | (400,0,0)
+  SHARED N= 800 | (376,0,24) | (0,156,0,244) | (165,0,235) | 387 | (5,392,3)
+  SHARED N=1600 | (400,0,0) | (0,273,0,127) | (273,0,127) | 400 | (0,400,0)
+  DWB    N= 800 | (0,383,17) | (0,0,383,17) | (0,400,0) | 3 | (0,24,376)
+  DWB    N=1600 | (0,400,0) | (0,0,400,0) | (0,400,0) | 6 | (0,2,398)
+
+Part A1 (analytic expectations, recorded 13:17 UTC) against the population values:
+  A1 G=0.6 GOAL psi_s = 0.2135 (in [0.20, 0.23]) PASS
+  A1 G=0.6 BOWL psi_s = 0.2135 (in [0.20, 0.23]) PASS
+  A1 G=0.6 SHARED psi_s = 0.2171 (in [0.20, 0.23]) PASS
+  A2 G=0.6 GOAL |phi_c - phi_s| = 0.0028 (<= 0.02) PASS
+  A2 G=0.6 GOAL phi_s = 0.2563 (in [0.22, 0.31]) PASS
+  A2 G=0.6 GOAL lambda = -0.0021 (in [-0.03, 0.03]) PASS
+  A3 G=0.6 BOWL phi_c = 0.8773 (in [0.85, 0.91]) PASS
+  A3 G=0.6 BOWL |phi_s - GOAL phi_s| = 0.0007 (<= 0.02) PASS
+  A3 G=0.6 BOWL lambda = 1.0295 (in [0.98, 1.08]) PASS
+  A4 G=0.6 SHARED phi_c = 0.6950 (in [0.62, 0.72]) PASS
+  A4 G=0.6 SHARED phi_s = 0.3738 (in [0.35, 0.44]) PASS
+  A4 G=0.6 SHARED lambda = 0.5114 (in [0.47, 0.56]) PASS
+  A5 G=0.6 DWB |phi_c - phi_s| = 0.0020 (<= 0.02) PASS
+  A5 G=0.6 DWB phi_s = 0.3339 (in [0.30, 0.38]) PASS
+  A5 G=0.6 DWB lambda = -0.0048 (in [-0.03, 0.03]) PASS
+  A5 G=0.6 DWB |rho0 - GOAL rho0| = 0.0022 (<= 0.02) PASS
+  A6 G=0.6 GOAL |rho - rho0| = 0.0131 (<= 0.03) PASS
+  A6 G=0.6 DWB |rho - (1 - rho0)| = 0.0122 (<= 0.03) PASS
+  A1 G=1.5 GOAL psi_s = 0.2169 (in [0.20, 0.23]) PASS
+  A1 G=1.5 BOWL psi_s = 0.2169 (in [0.20, 0.23]) PASS
+  A1 G=1.5 SHARED psi_s = 0.2140 (in [0.20, 0.23]) PASS
+  A2 G=1.5 GOAL |phi_c - phi_s| = 0.0035 (<= 0.02) PASS
+  A2 G=1.5 GOAL phi_s = 0.1963 (in [0.17, 0.23]) PASS
+  A2 G=1.5 GOAL lambda = -0.0112 (in [-0.03, 0.03]) PASS
+  A3 G=1.5 BOWL phi_c = 0.9985 (>= 0.995) PASS
+  A3 G=1.5 BOWL |phi_s - GOAL phi_s| = 0.0008 (<= 0.02) PASS
+  A3 G=1.5 BOWL lambda = 1.0285 (in [0.98, 1.08]) PASS
+  A4 G=1.5 SHARED phi_c = 0.7674 (in [0.68, 0.78]) PASS
+  A4 G=1.5 SHARED phi_s = 0.3260 (in [0.31, 0.40]) PASS
+  A4 G=1.5 SHARED lambda = 0.5150 (in [0.47, 0.56]) PASS
+  A5 G=1.5 DWB |phi_c - phi_s| = 0.0037 (<= 0.02) PASS
+  A5 G=1.5 DWB phi_s = 0.2250 (in [0.19, 0.26]) PASS
+  A5 G=1.5 DWB lambda = -0.0001 (in [-0.03, 0.03]) PASS
+  A5 G=1.5 DWB |rho0 - GOAL rho0| = 0.0001 (<= 0.02) PASS
+  A6 G=1.5 GOAL |rho - rho0| = 0.0049 (<= 0.03) PASS
+  A6 G=1.5 DWB |rho - (1 - rho0)| = 0.0006 (<= 0.03) PASS
+  A6 G=1.5 SHARED rho = 0.6135 (in [0.55, 0.70]) PASS
+Part A1 totals: 37 pass, 0 fail.
+

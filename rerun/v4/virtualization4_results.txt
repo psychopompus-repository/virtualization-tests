@@ -1,0 +1,11 @@
+﻿V4d: fixed point (single self-referential model) vs unrolled tower. y = a x + b (theta x) + N(0,0.3^2), a = 1.
+  b=  0.5: theta*=2.000 | single: median rel.err 0.24%, diverged 0/20 | tower: k* predicted 5, observed median 5, within +-1 in 20/20
+  b=  0.9: theta*=10.000 | single: median rel.err 27.88%, diverged 0/20 | tower: k* predicted 29, observed median 29, within +-1 in 20/20
+  b= -0.5: theta*=0.667 | single: median rel.err 0.45%, diverged 0/20 | tower: k* predicted 5, observed median 5, within +-1 in 20/20
+  b= -0.9: theta*=0.526 | single: median rel.err 0.70%, diverged 0/20 | tower: k* predicted 29, observed median 27, within +-1 in 2/20
+  b=  1.1: theta*=-10.000 (no contraction) | single: diverged 0/20 | tower diverged 20/20
+V4e: forced opacity. p = forgetting frequency of y=1 (lambda 0.99), start 0.5, T = 5000.
+  EXACT:      self-prediction accuracy median 0.0% (max 0.0%); |p-0.5| max over last 1000 steps, median 0.0025; mean flips of predicted output per run 4999
+  HIDDEN:     median |p_T-0.5| 0.0272 (max 0.0602); mean log score last 1000 median -0.6969 (ln 0.5 = -0.6931)
+  NOFEEDBACK: median |p_T-0.3| 0.0163 (max 0.0608); definite-predictor accuracy last 1000 median 0.699 (min 0.670, max 0.724)
+

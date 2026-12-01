@@ -1,0 +1,81 @@
+﻿V2E: model-free readout (C, M by KSG k=4, lag 1) vs V2's HMM readout, same data. 20 seeds per cell.
+Columns: MF correct | median C | median M | own-states seeds | MF labels (ext,mix,agt,dev,unc) || HMM correct | median R2u | HMM labels (ext,mix,agt,dev,unc) | median linR2
+SELF (expected extension)
+  N=   50 | MF 19/20 | C=0.875 | M=-0.029 | own  1/20 | (19,1,0,0,0) || HMM 20/20 | R2u=0.96 | (20,0,0,0,0) | linR2=0.964
+  N=  100 | MF 20/20 | C=1.069 | M=-0.021 | own  0/20 | (20,0,0,0,0) || HMM 20/20 | R2u=0.96 | (20,0,0,0,0) | linR2=0.964
+  N=  200 | MF 19/20 | C=1.240 | M=-0.012 | own  1/20 | (19,1,0,0,0) || HMM 20/20 | R2u=0.96 | (20,0,0,0,0) | linR2=0.960
+  N=  400 | MF 20/20 | C=1.378 | M=-0.013 | own  0/20 | (20,0,0,0,0) || HMM 20/20 | R2u=0.96 | (20,0,0,0,0) | linR2=0.962
+  N=  800 | MF 19/20 | C=1.480 | M=-0.007 | own  1/20 | (19,1,0,0,0) || HMM 20/20 | R2u=0.96 | (20,0,0,0,0) | linR2=0.962
+  N= 1600 | MF 19/20 | C=1.544 | M=-0.004 | own  1/20 | (19,1,0,0,0) || HMM 20/20 | R2u=0.96 | (20,0,0,0,0) | linR2=0.962
+TOOL (expected extension)
+  N=   50 | MF 19/20 | C=0.475 | M=-0.015 | own  0/20 | (19,0,0,0,1) || HMM 20/20 | R2u=0.78 | (20,0,0,0,0) | linR2=0.798
+  N=  100 | MF 19/20 | C=0.647 | M=-0.014 | own  1/20 | (19,1,0,0,0) || HMM 20/20 | R2u=0.81 | (20,0,0,0,0) | linR2=0.810
+  N=  200 | MF 20/20 | C=0.661 | M=-0.015 | own  0/20 | (20,0,0,0,0) || HMM 20/20 | R2u=0.79 | (20,0,0,0,0) | linR2=0.794
+  N=  400 | MF 19/20 | C=0.747 | M=-0.007 | own  1/20 | (19,1,0,0,0) || HMM 20/20 | R2u=0.80 | (20,0,0,0,0) | linR2=0.802
+  N=  800 | MF 20/20 | C=0.788 | M=0.001 | own  0/20 | (20,0,0,0,0) || HMM 20/20 | R2u=0.80 | (20,0,0,0,0) | linR2=0.806
+  N= 1600 | MF 20/20 | C=0.789 | M=0.000 | own  0/20 | (20,0,0,0,0) || HMM 20/20 | R2u=0.80 | (20,0,0,0,0) | linR2=0.798
+AGENT (expected agent)
+  N=   50 | MF 16/20 | C=-0.010 | M=0.226 | own 16/20 | (0,0,16,4,0) || HMM  5/20 | R2u=0.02 | (0,0,5,14,1) | linR2=0.015
+  N=  100 | MF 20/20 | C=-0.001 | M=0.382 | own 20/20 | (0,0,20,0,0) || HMM 13/20 | R2u=0.04 | (0,0,13,7,0) | linR2=0.004
+  N=  200 | MF 20/20 | C=0.008 | M=0.417 | own 20/20 | (0,0,20,0,0) || HMM 20/20 | R2u=0.02 | (0,0,20,0,0) | linR2=0.002
+  N=  400 | MF 20/20 | C=-0.005 | M=0.478 | own 20/20 | (0,0,20,0,0) || HMM 20/20 | R2u=0.01 | (0,0,20,0,0) | linR2=0.000
+  N=  800 | MF 20/20 | C=-0.006 | M=0.495 | own 20/20 | (0,0,20,0,0) || HMM 20/20 | R2u=0.01 | (0,0,20,0,0) | linR2=0.000
+  N= 1600 | MF 20/20 | C=-0.004 | M=0.528 | own 20/20 | (0,0,20,0,0) || HMM 20/20 | R2u=0.00 | (0,0,20,0,0) | linR2=0.000
+DEVICE (expected device)
+  N=   50 | MF 19/20 | C=0.001 | M=-0.009 | own  1/20 | (0,0,1,19,0) || HMM 18/20 | R2u=0.03 | (0,0,2,18,0) | linR2=0.002
+  N=  100 | MF 20/20 | C=0.013 | M=-0.005 | own  0/20 | (0,0,0,20,0) || HMM 20/20 | R2u=0.01 | (0,0,0,20,0) | linR2=0.003
+  N=  200 | MF 19/20 | C=-0.006 | M=0.008 | own  1/20 | (0,0,1,19,0) || HMM 20/20 | R2u=0.00 | (0,0,0,20,0) | linR2=0.002
+  N=  400 | MF 19/20 | C=-0.014 | M=-0.008 | own  1/20 | (0,0,1,19,0) || HMM 20/20 | R2u=0.01 | (0,0,0,20,0) | linR2=0.001
+  N=  800 | MF 20/20 | C=0.000 | M=-0.006 | own  0/20 | (0,0,0,20,0) || HMM 20/20 | R2u=0.00 | (0,0,0,20,0) | linR2=0.001
+  N= 1600 | MF 19/20 | C=0.000 | M=-0.001 | own  1/20 | (0,0,1,19,0) || HMM 20/20 | R2u=0.00 | (0,0,0,20,0) | linR2=0.000
+MIXED (expected mixed)
+  N=   50 | MF  7/20 | C=0.498 | M=0.144 | own 11/20 | (9,7,0,0,4) || HMM  6/20 | R2u=0.79 | (10,6,0,0,4) | linR2=0.534
+  N=  100 | MF 15/20 | C=0.543 | M=0.352 | own 15/20 | (5,15,0,0,0) || HMM 16/20 | R2u=0.87 | (3,16,0,0,1) | linR2=0.459
+  N=  200 | MF 20/20 | C=0.664 | M=0.523 | own 20/20 | (0,20,0,0,0) || HMM 20/20 | R2u=0.87 | (0,20,0,0,0) | linR2=0.384
+  N=  400 | MF 20/20 | C=0.772 | M=0.550 | own 20/20 | (0,20,0,0,0) || HMM 20/20 | R2u=0.88 | (0,20,0,0,0) | linR2=0.380
+  N=  800 | MF 20/20 | C=0.831 | M=0.541 | own 20/20 | (0,20,0,0,0) || HMM 20/20 | R2u=0.87 | (0,20,0,0,0) | linR2=0.373
+  N= 1600 | MF 20/20 | C=0.901 | M=0.554 | own 20/20 | (0,20,0,0,0) || HMM 20/20 | R2u=0.87 | (0,20,0,0,0) | linR2=0.376
+STICKY (expected agent)
+  N=   50 | MF 10/20 | C=-0.011 | M=0.139 | own 10/20 | (0,0,10,10,0) || HMM  5/20 | R2u=0.02 | (0,0,5,15,0) | linR2=0.013
+  N=  100 | MF 18/20 | C=-0.014 | M=0.360 | own 18/20 | (0,0,18,2,0) || HMM 11/20 | R2u=0.02 | (0,0,11,9,0) | linR2=0.003
+  N=  200 | MF 19/20 | C=0.008 | M=0.393 | own 19/20 | (0,0,19,1,0) || HMM 19/20 | R2u=0.01 | (0,0,19,1,0) | linR2=0.000
+  N=  400 | MF 20/20 | C=0.004 | M=0.475 | own 20/20 | (0,0,20,0,0) || HMM 20/20 | R2u=0.01 | (0,0,20,0,0) | linR2=0.001
+  N=  800 | MF 20/20 | C=-0.001 | M=0.468 | own 20/20 | (0,0,20,0,0) || HMM 20/20 | R2u=0.01 | (0,0,20,0,0) | linR2=0.000
+  N= 1600 | MF 20/20 | C=-0.002 | M=0.471 | own 20/20 | (0,0,20,0,0) || HMM 20/20 | R2u=0.00 | (0,0,20,0,0) | linR2=0.000
+SYMTOOL (expected extension)
+  N=   50 | MF  4/20 | C=0.308 | M=-0.009 | own  0/20 | (4,0,0,0,16) || HMM  7/20 | R2u=0.43 | (7,2,1,7,3) | linR2=0.037
+  N=  100 | MF 19/20 | C=0.488 | M=-0.005 | own  1/20 | (19,1,0,0,0) || HMM  2/20 | R2u=0.56 | (2,11,1,1,5) | linR2=0.033
+  N=  200 | MF 20/20 | C=0.676 | M=-0.019 | own  0/20 | (20,0,0,0,0) || HMM  2/20 | R2u=0.65 | (2,18,0,0,0) | linR2=0.005
+  N=  400 | MF 19/20 | C=0.844 | M=-0.020 | own  1/20 | (19,1,0,0,0) || HMM  0/20 | R2u=0.68 | (0,20,0,0,0) | linR2=0.007
+  N=  800 | MF 19/20 | C=0.996 | M=-0.011 | own  1/20 | (19,1,0,0,0) || HMM  0/20 | R2u=0.68 | (0,20,0,0,0) | linR2=0.005
+  N= 1600 | MF 19/20 | C=1.113 | M=-0.011 | own  1/20 | (19,1,0,0,0) || HMM  0/20 | R2u=0.66 | (0,20,0,0,0) | linR2=0.002
+
+Scoring against virtualization2E_predictions.md:
+  E2a SELF median C at 1600 = 1.544 (target 1.629 +-0.10) PASS; TOOL = 0.789 (0.805 +-0.10) PASS
+  E2b MIXED median C at 1600 = 0.901 (in [0.85, 1.10]) PASS
+  E2c SELF N=800: |C - (-1/2 ln(1-R2u))| < 0.15 in 19/20 (>= 18) PASS
+  E2c SELF N=1600: |C - (-1/2 ln(1-R2u))| < 0.15 in 20/20 (>= 18) PASS
+  E2c TOOL N=800: |C - (-1/2 ln(1-R2u))| < 0.15 in 20/20 (>= 18) PASS
+  E2c TOOL N=1600: |C - (-1/2 ln(1-R2u))| < 0.15 in 20/20 (>= 18) PASS
+  E3 SELF N=800: model-free correct 19/20 (>= 18) PASS
+  E3 SELF N=1600: model-free correct 19/20 (>= 18) PASS
+  E3 TOOL N=800: model-free correct 20/20 (>= 18) PASS
+  E3 TOOL N=1600: model-free correct 20/20 (>= 18) PASS
+  E3 AGENT N=800: model-free correct 20/20 (>= 18) PASS
+  E3 AGENT N=1600: model-free correct 20/20 (>= 18) PASS
+  E3 DEVICE N=800: model-free correct 20/20 (>= 18) PASS
+  E3 DEVICE N=1600: model-free correct 19/20 (>= 18) PASS
+  E3 MIXED N=800: model-free correct 20/20 (>= 18) PASS
+  E3 MIXED N=1600: model-free correct 20/20 (>= 18) PASS
+  E3 STICKY N=800: model-free correct 20/20 (>= 18) PASS
+  E3 STICKY N=1600: model-free correct 20/20 (>= 18) PASS
+  E4a SYMTOOL N=800: linear R2 < 0.05 in 19/20 (max 0.052) FAIL
+  E4a SYMTOOL N=1600: linear R2 < 0.05 in 20/20 (max 0.028) PASS
+  E4b SYMTOOL N=800: model-free 'extension' 19/20 (>= 18) PASS
+  E4b SYMTOOL N=1600: model-free 'extension' 19/20 (>= 18) PASS
+  E4b SYMTOOL median C at 1600 = 1.113 (>= 0.85) PASS
+  E4c SYMTOOL N=800: HMM 'extension' 0/20 (<= 10) PASS
+  E4c SYMTOOL N=1600: HMM 'extension' 0/20 (<= 10) PASS
+  E5 N=50: correct with own states 33/60 vs without 57/60 (fewer) PASS
+  E6 C(SELF) > C(TOOL) paired: 50:20 100:20 200:20 400:20 800:20 1600:20 PASS (built in)
+

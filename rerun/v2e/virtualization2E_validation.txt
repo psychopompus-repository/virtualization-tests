@@ -1,0 +1,20 @@
+﻿V2E validation (E1): KSG k=4, 20 repetitions per cell, median [min..max]
+  N=  200 A: C=0.830 (rho 0.9), M=0                      C 0.633 [0.541..0.728] MISS | M -0.007 [-0.057..0.048] ok
+  N=  200 B: C=1.614 (rho 0.98), M=0                     C 1.005 [0.923..1.032] MISS | M -0.018 [-0.048..0.014] ok
+  N=  200 C: C=0, M=0.337 (rho 0.7)                      C -0.006 [-0.061..0.027] ok | M 0.286 [0.157..0.403] ok
+  N=  200 D: null, C=M=0                                 C -0.003 [-0.025..0.058] ok | M 0.003 [-0.039..0.062] ok
+  N=  200 E: common cause, C=0 (unconditional MI 0.264)  C 0.002 [-0.056..0.047] ok | M 0.213 [0.094..0.296] --
+  N=  800 A: C=0.830 (rho 0.9), M=0                      C 0.761 [0.685..0.804] ok | M -0.004 [-0.028..0.035] ok
+  N=  800 B: C=1.614 (rho 0.98), M=0                     C 1.266 [1.203..1.306] MISS | M -0.009 [-0.027..0.004] ok
+  N=  800 C: C=0, M=0.337 (rho 0.7)                      C -0.007 [-0.025..0.032] ok | M 0.316 [0.256..0.349] ok
+  N=  800 D: null, C=M=0                                 C -0.002 [-0.039..0.044] ok | M -0.005 [-0.038..0.053] ok
+  N=  800 E: common cause, C=0 (unconditional MI 0.264)  C -0.004 [-0.026..0.013] ok | M 0.224 [0.182..0.284] --
+  N= 1600 A: C=0.830 (rho 0.9), M=0                      C 0.788 [0.752..0.833] ok | M -0.002 [-0.025..0.024] ok
+  N= 1600 B: C=1.614 (rho 0.98), M=0                     C 1.374 [1.328..1.412] MISS | M -0.013 [-0.034..0.013] ok
+  N= 1600 C: C=0, M=0.337 (rho 0.7)                      C 0.005 [-0.025..0.034] ok | M 0.338 [0.291..0.388] ok
+  N= 1600 D: null, C=M=0                                 C -0.003 [-0.023..0.018] ok | M -0.003 [-0.035..0.026] ok
+  N= 1600 E: common cause, C=0 (unconditional MI 0.264)  C -0.009 [-0.030..0.010] ok | M 0.231 [0.206..0.276] --
+  surrogate test on the null, N=200: 1/100 false positives (E1b: <= 5)
+  SYMTOOL I(u; u^2-1+0.2e) by numerical integration: 1.4391 nats (lower bound 0.974)
+  analytic C_within: SELF 1.629, TOOL 0.805, MIXED 1.047
+

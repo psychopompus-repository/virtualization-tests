@@ -1,0 +1,68 @@
+﻿V2b main run started 2026-11-22 04:49 UTC (predictions recorded 04:47 UTC; validation in virtualization2b_validation.txt)
+V2b: goal vs mood by intervention. Observation phase N steps (M, M2), intervention phase N steps (K). 20 seeds.
+Columns: V2b correct | obs 'agent' | median M | M2 flagged | median M2 | median beta1 | median K | K>=0.5 | K<0.2 | V2b labels (goal,mood,regulated,passive,unc)
+GOAL (expected goal)
+  N=   50 |  0/20 | obs agent 16 | M=0.332 | M2 flag  0 | M2=-0.001 | b1=1.03 | K=1.08 | comp 17 | pass  0 | (0,0,17,0,3)
+  N=  100 |  0/20 | obs agent 19 | M=0.423 | M2 flag  0 | M2=0.007 | b1=1.05 | K=0.93 | comp 20 | pass  0 | (0,0,20,0,0)
+  N=  200 |  0/20 | obs agent 20 | M=0.511 | M2 flag  0 | M2=-0.005 | b1=1.01 | K=0.90 | comp 20 | pass  0 | (0,0,20,0,0)
+  N=  400 |  1/20 | obs agent 20 | M=0.531 | M2 flag  1 | M2=-0.008 | b1=1.02 | K=0.91 | comp 20 | pass  0 | (1,0,19,0,0)
+  N=  800 |  0/20 | obs agent 20 | M=0.541 | M2 flag  0 | M2=0.000 | b1=1.00 | K=0.94 | comp 20 | pass  0 | (0,0,20,0,0)
+  N= 1600 |  0/20 | obs agent 20 | M=0.553 | M2 flag  0 | M2=-0.002 | b1=0.99 | K=0.94 | comp 20 | pass  0 | (0,0,20,0,0)
+MOOD (expected mood)
+  N=   50 |  0/20 | obs agent 14 | M=0.279 | M2 flag  0 | M2=-0.022 | b1=0.98 | K=0.06 | comp  3 | pass 14 | (0,0,3,14,3)
+  N=  100 |  0/20 | obs agent 20 | M=0.383 | M2 flag  0 | M2=0.000 | b1=1.00 | K=0.02 | comp  1 | pass 15 | (0,0,1,15,4)
+  N=  200 |  0/20 | obs agent 20 | M=0.512 | M2 flag  0 | M2=-0.004 | b1=1.01 | K=-0.01 | comp  0 | pass 16 | (0,0,0,16,4)
+  N=  400 |  0/20 | obs agent 20 | M=0.538 | M2 flag  0 | M2=0.004 | b1=1.02 | K=0.04 | comp  0 | pass 18 | (0,0,0,18,2)
+  N=  800 |  2/20 | obs agent 20 | M=0.535 | M2 flag  2 | M2=-0.002 | b1=1.00 | K=0.01 | comp  0 | pass 20 | (0,2,0,18,0)
+  N= 1600 |  0/20 | obs agent 20 | M=0.538 | M2 flag  0 | M2=0.004 | b1=1.00 | K=-0.02 | comp  0 | pass 20 | (0,0,0,20,0)
+SPRING (expected regulated)
+  N=   50 | 18/20 | obs agent 14 | M=0.222 | M2 flag  0 | M2=-0.025 | b1=1.11 | K=0.88 | comp 18 | pass  0 | (0,0,18,0,2)
+  N=  100 | 18/20 | obs agent 13 | M=0.156 | M2 flag  1 | M2=0.003 | b1=1.02 | K=0.88 | comp 19 | pass  0 | (1,0,18,0,1)
+  N=  200 | 20/20 | obs agent 19 | M=0.195 | M2 flag  0 | M2=0.011 | b1=0.92 | K=0.96 | comp 20 | pass  0 | (0,0,20,0,0)
+  N=  400 | 20/20 | obs agent 20 | M=0.221 | M2 flag  0 | M2=-0.010 | b1=1.01 | K=0.92 | comp 20 | pass  0 | (0,0,20,0,0)
+  N=  800 | 20/20 | obs agent 20 | M=0.223 | M2 flag  0 | M2=0.006 | b1=1.00 | K=0.88 | comp 20 | pass  0 | (0,0,20,0,0)
+  N= 1600 | 20/20 | obs agent 20 | M=0.221 | M2 flag  0 | M2=0.006 | b1=1.00 | K=0.92 | comp 20 | pass  0 | (0,0,20,0,0)
+DEVICE (expected passive)
+  N=   50 | 13/20 | obs agent  0 | M=-0.008 | M2 flag  1 | M2=0.016 | b1=1.01 | K=0.08 | comp  0 | pass 14 | (0,1,0,13,6)
+  N=  100 | 14/20 | obs agent  1 | M=-0.037 | M2 flag  0 | M2=-0.011 | b1=1.09 | K=0.11 | comp  1 | pass 14 | (0,0,1,14,5)
+  N=  200 | 16/20 | obs agent  0 | M=-0.004 | M2 flag  1 | M2=-0.005 | b1=1.05 | K=0.02 | comp  1 | pass 17 | (0,1,1,16,2)
+  N=  400 | 18/20 | obs agent  0 | M=-0.005 | M2 flag  0 | M2=-0.004 | b1=0.96 | K=0.07 | comp  0 | pass 18 | (0,0,0,18,2)
+  N=  800 | 20/20 | obs agent  1 | M=-0.003 | M2 flag  0 | M2=-0.001 | b1=0.97 | K=0.00 | comp  0 | pass 20 | (0,0,0,20,0)
+  N= 1600 | 20/20 | obs agent  0 | M=0.000 | M2 flag  0 | M2=0.002 | b1=1.01 | K=0.01 | comp  0 | pass 20 | (0,0,0,20,0)
+
+Scoring against virtualization2b_predictions.md:
+  B2 |median M2 GOAL - MOOD| at 1600 = 0.0067 (< 0.02) PASS
+  B2 GOAL N=800: observation-only 'agent' 20/20 (>= 18) PASS
+  B2 GOAL N=1600: observation-only 'agent' 20/20 (>= 18) PASS
+  B2 MOOD N=800: observation-only 'agent' 20/20 (>= 18) PASS
+  B2 MOOD N=1600: observation-only 'agent' 20/20 (>= 18) PASS
+  B3 SPRING N=800: observation-only 'agent' 20/20 (>= 18) PASS
+  B3 SPRING N=1600: observation-only 'agent' 20/20 (>= 18) PASS
+  B4 GOAL N=800: M2 flagged 0/20 (>= 18) FAIL
+  B4 GOAL N=1600: M2 flagged 0/20 (>= 18) FAIL
+  B4 MOOD N=800: M2 flagged 2/20 (>= 18) FAIL
+  B4 MOOD N=1600: M2 flagged 0/20 (>= 18) FAIL
+  B4 SPRING N=800: M2 flagged 0/20 (<= 2) PASS
+  B4 SPRING N=1600: M2 flagged 0/20 (<= 2) PASS
+  B4 DEVICE N=800: M2 flagged 0/20 (<= 2) PASS
+  B4 DEVICE N=1600: M2 flagged 0/20 (<= 2) PASS
+  B5 GOAL N=800: K >= 0.5 in 20/20 (>= 18) PASS
+  B5 GOAL N=1600: K >= 0.5 in 20/20 (>= 18) PASS
+  B5 MOOD N=800: K < 0.2 in 20/20 (>= 18) PASS
+  B5 MOOD N=1600: K < 0.2 in 20/20 (>= 18) PASS
+  B5 SPRING N=800: K >= 0.5 in 20/20 (>= 18) PASS
+  B5 SPRING N=1600: K >= 0.5 in 20/20 (>= 18) PASS
+  B5 DEVICE N=800: K < 0.2 in 20/20 (>= 18) PASS
+  B5 DEVICE N=1600: K < 0.2 in 20/20 (>= 18) PASS
+  B6 GOAL N=800: 'goal' 0/20 (>= 18) FAIL
+  B6 GOAL N=1600: 'goal' 0/20 (>= 18) FAIL
+  B6 MOOD N=800: 'mood' 2/20 (>= 18) FAIL
+  B6 MOOD N=1600: 'mood' 0/20 (>= 18) FAIL
+  B6 SPRING N=800: 'regulated' 20/20 (>= 18) PASS
+  B6 SPRING N=1600: 'regulated' 20/20 (>= 18) PASS
+  B6 DEVICE N=800: 'passive' 20/20 (>= 18) PASS
+  B6 DEVICE N=1600: 'passive' 20/20 (>= 18) PASS
+  B7 N=100: GOAL+MOOD correct 0/40 vs SPRING+DEVICE 32/40 (fewer) PASS
+
+run took 474 s
+

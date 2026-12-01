@@ -1,0 +1,12 @@
+﻿V1: resolution of a virtualization vs data. Entity: 3 specialists x 2 contexts, action hub beta=0.8.
+Selection by held-out log-likelihood on an independent sequence of equal length; BIC reported alongside.
+N | k* median [dist 1..8] | k*BIC median | specialists median, frac==3 | hub recovered (selected) | hub recovered (k=1 model) | beta range k=1 | cost nats/step median
+   25 |    1 [14 5 1 0 0 0 0 0] |    2 |    1, 1/20 | 11/20 | 10/20 | 0.03..1.65 | 0.000
+   50 |    2 [6 10 2 0 2 0 0 0] |  2.5 |  1.5, 1/20 | 12/20 | 12/20 | -0.27..1.56 | 0.166
+  100 |    3 [1 7 6 4 2 0 0 0] |    3 |    2, 8/20 | 10/20 | 15/20 | 0.27..1.24 | 0.719
+  200 |    5 [0 0 1 8 6 3 2 0] |    4 |    3, 13/20 | 13/20 | 18/20 | 0.51..1.23 | 1.101
+  400 |    6 [0 0 0 0 3 8 6 3] |    5 |    3, 18/20 | 9/20 | 20/20 | 0.59..1.04 | 1.293
+  800 |    6 [0 0 0 0 0 14 5 1] |    6 |    3, 20/20 | 18/20 | 20/20 | 0.61..1.04 | 1.403
+ 1600 |    6 [0 0 0 0 0 15 4 1] |    6 |    3, 20/20 | 20/20 | 20/20 | 0.58..0.92 | 1.447
+ 3200 |    6 [0 0 0 0 0 14 5 1] |    6 |    3, 20/20 | 20/20 | 20/20 | 0.71..0.91 | 1.459
+

@@ -1,0 +1,31 @@
+﻿V2R (changed world, frozen learner and readout)
+V2: one learner, one readout, six sources. Cells: correct/seeds | median k* | median R2u | median L | coverage/seeds | label counts (ext,mix,agt,dev,unc)
+SELF (expected extension)
+  N=  200 | 20/20 | k*=   2 | R2u=0.91 | L=1 | cov 20/20 | (20,0,0,0,0)
+  N=  800 | 20/20 | k*=   2 | R2u=0.92 | L=1 | cov 20/20 | (20,0,0,0,0)
+  N= 1600 | 20/20 | k*=   2 | R2u=0.92 | L=1 | cov 20/20 | (20,0,0,0,0)
+TOOL (expected extension)
+  N=  200 | 19/20 | k*=   2 | R2u=0.67 | L=1 | cov 19/20 | (19,1,0,0,0)
+  N=  800 | 20/20 | k*=   2 | R2u=0.67 | L=1 | cov 20/20 | (20,0,0,0,0)
+  N= 1600 | 20/20 | k*=   2 | R2u=0.67 | L=1 | cov 20/20 | (20,0,0,0,0)
+AGENT (expected agent)
+  N=  200 | 14/20 | k*= 4.5 | R2u=0.02 | L=2 | cov  8/20 | (0,0,14,6,0)
+  N=  800 | 20/20 | k*=   7 | R2u=0.01 | L=3 | cov 14/20 | (0,0,20,0,0)
+  N= 1600 | 20/20 | k*=   6 | R2u=0.01 | L=3 | cov 15/20 | (0,0,20,0,0)
+DEVICE (expected device)
+  N=  200 | 20/20 | k*=   2 | R2u=0.01 | L=1 | cov 19/20 | (0,0,0,20,0)
+  N=  800 | 18/20 | k*=   2 | R2u=0.00 | L=1 | cov 19/20 | (0,0,2,18,0)
+  N= 1600 | 20/20 | k*=   2 | R2u=0.00 | L=1 | cov 20/20 | (0,0,0,20,0)
+MIXED (expected mixed)
+  N=  200 | 20/20 | k*=   4 | R2u=0.79 | L=2 | cov 11/20 | (0,20,0,0,0)
+  N=  800 | 20/20 | k*=   4 | R2u=0.80 | L=2 | cov 18/20 | (0,20,0,0,0)
+  N= 1600 | 20/20 | k*=   4 | R2u=0.80 | L=2 | cov 19/20 | (0,20,0,0,0)
+STICKY (expected agent)
+  N=  200 | 20/20 | k*=   4 | R2u=0.02 | L=2 | cov  8/20 | (0,0,20,0,0)
+  N=  800 | 20/20 | k*=   4 | R2u=0.00 | L=2 | cov 17/20 | (0,0,20,0,0)
+  N= 1600 | 20/20 | k*=   4 | R2u=0.00 | L=2 | cov 18/20 | (0,0,20,0,0)
+V2.3 paired R2u(SELF) > R2u(TOOL):
+  N=  200: 20/20
+  N=  800: 20/20
+  N= 1600: 20/20
+

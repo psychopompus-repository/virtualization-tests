@@ -1,0 +1,91 @@
+﻿V2b-6b calibration, started 2026-11-22 15:57:00 UTC, 25 s
+V2b-6b calibration. Population: 1000 runs at W = 800 per source and G, pooled (seeds 250,000,000+).
+Frequencies: 400 replicates per source, G and W in {800, 1600} (seeds 270,000,000+).
+
+===== G = 0.6 =====
+  source | R_A, R_B, R_C, R_D free, R_D frozen (pooled) | kappa-hat A, B, C, D
+  GOAL     | 0.4016, 0.1613, 0.1650, 0.4014, 0.3973 | 1.000, 1.000, 1.000, 1.000
+  SELFREG  | 0.5991, 0.2467, 0.2393, 0.5995, 0.6009 | 1.000, 1.000, 1.000, 1.000
+  LEARNER  | 0.4019, 0.1820, 0.4030, 0.8058, 0.8013 | 1.001, 0.897, 0.401, 0.503
+  ADAPTREG | 0.5991, 0.2973, 0.5992, 1.2181, 1.2194 | 1.001, 0.844, 0.401, 0.497
+  COACH    | 0.4019, 0.1820, 0.4030, 0.8190, 0.3966 | 1.001, 0.897, 0.401, 0.495
+  Replicate frequencies (400 each): free after-effect (after-effect, reverse, none) | frozen (after-effect, reverse, none) | label (adapts itself, from outside, fixed, unc)
+  GOAL     W= 800 | (5,4,391) | (12,6,382) | (1,4,374,21)
+  GOAL     W=1600 | (10,7,383) | (5,8,387) | (0,10,372,18)
+  SELFREG  W= 800 | (18,10,372) | (9,6,385) | (3,15,362,20)
+  SELFREG  W=1600 | (12,8,380) | (14,7,379) | (4,8,364,24)
+  LEARNER  W= 800 | (400,0,0) | (400,0,0) | (400,0,0,0)
+  LEARNER  W=1600 | (400,0,0) | (400,0,0) | (400,0,0,0)
+  ADAPTREG W= 800 | (400,0,0) | (400,0,0) | (400,0,0,0)
+  ADAPTREG W=1600 | (400,0,0) | (400,0,0) | (400,0,0,0)
+  COACH    W= 800 | (400,0,0) | (10,4,386) | (10,386,0,4)
+  COACH    W=1600 | (400,0,0) | (13,7,380) | (13,380,0,7)
+
+===== G = 1.5 =====
+  source | R_A, R_B, R_C, R_D free, R_D frozen (pooled) | kappa-hat A, B, C, D
+  GOAL     | 0.4002, 0.1593, 0.1611, 0.4005, 0.3986 | 1.000, 1.000, 1.000, 1.000
+  SELFREG  | 0.6001, 0.2407, 0.2386, 0.6011, 0.6001 | 1.000, 1.000, 1.000, 1.000
+  LEARNER  | 0.4004, 0.1899, 0.4005, 0.7588, 0.7563 | 1.001, 0.851, 0.401, 0.536
+  ADAPTREG | 0.6001, 0.3157, 0.5988, 1.1420, 1.1417 | 1.001, 0.782, 0.401, 0.533
+  COACH    | 0.4004, 0.1899, 0.4005, 0.7781, 0.3983 | 1.001, 0.851, 0.401, 0.522
+  Replicate frequencies (400 each): free after-effect (after-effect, reverse, none) | frozen (after-effect, reverse, none) | label (adapts itself, from outside, fixed, unc)
+  GOAL     W= 800 | (6,9,385) | (9,11,380) | (2,4,369,25)
+  GOAL     W=1600 | (8,10,382) | (8,7,385) | (3,5,371,21)
+  SELFREG  W= 800 | (10,8,382) | (5,8,387) | (1,9,372,18)
+  SELFREG  W=1600 | (10,10,380) | (14,8,378) | (2,8,362,28)
+  LEARNER  W= 800 | (400,0,0) | (400,0,0) | (400,0,0,0)
+  LEARNER  W=1600 | (400,0,0) | (400,0,0) | (400,0,0,0)
+  ADAPTREG W= 800 | (400,0,0) | (400,0,0) | (400,0,0,0)
+  ADAPTREG W=1600 | (400,0,0) | (400,0,0) | (400,0,0,0)
+  COACH    W= 800 | (400,0,0) | (5,10,385) | (5,385,0,10)
+  COACH    W=1600 | (400,0,0) | (12,12,376) | (12,376,0,12)
+
+Part A1 (analytic expectations, recorded 15:55 UTC) against the population values:
+  A1 G=0.6 GOAL R_A = 0.4016 (within 0.02 of 0.40) PASS
+  A1 G=0.6 GOAL R_B = 0.1613 (within 0.02 of 0.16) PASS
+  A1 G=0.6 GOAL R_C = 0.1650 (within 0.02 of 0.16) PASS
+  A1 G=0.6 GOAL R_D free = 0.4014 (within 0.02 of 0.40) PASS
+  A1 G=0.6 GOAL R_D frozen = 0.3973 (within 0.02 of 0.40) PASS
+  A1 G=0.6 SELFREG R_A = 0.5991 (within 0.02 of 0.60) PASS
+  A1 G=0.6 SELFREG R_B = 0.2467 (within 0.02 of 0.24) PASS
+  A1 G=0.6 SELFREG R_C = 0.2393 (within 0.02 of 0.24) PASS
+  A1 G=0.6 SELFREG R_D free = 0.5995 (within 0.02 of 0.60) PASS
+  A1 G=0.6 SELFREG R_D frozen = 0.6009 (within 0.02 of 0.60) PASS
+  A2 G=0.6 LEARNER |R_A - GOAL R_A| = 0.0003 (<= 0.02) PASS
+  A2 G=0.6 LEARNER R_B = 0.1820 (<= 0.22) PASS
+  A2 G=0.6 LEARNER |R_C - R_A| = 0.0011 (<= 0.03) PASS
+  A2 G=0.6 LEARNER R_D free = 0.8058 (>= 0.60) PASS
+  A2 G=0.6 LEARNER |R_D frozen - R_D free| = 0.0045 (<= 0.03) PASS
+  A2 G=0.6 ADAPTREG |R_A - SELFREG R_A| = 0.0000 (<= 0.02) PASS
+  A2 G=0.6 ADAPTREG R_B = 0.2973 (<= 0.33) PASS
+  A2 G=0.6 ADAPTREG |R_C - R_A| = 0.0000 (<= 0.03) PASS
+  A2 G=0.6 ADAPTREG R_D free = 1.2181 (>= 0.90) PASS
+  A2 G=0.6 ADAPTREG |R_D frozen - R_D free| = 0.0013 (<= 0.03) PASS
+  A3 G=0.6 COACH R_A, R_B, R_C identical to LEARNER's (0.4019, 0.1820, 0.4030) PASS
+  A3 G=0.6 COACH R_D free = 0.8190 (>= 0.60) PASS
+  A3 G=0.6 COACH |R_D frozen - 0.40| = 0.0034 (<= 0.02) PASS
+  A1 G=1.5 GOAL R_A = 0.4002 (within 0.02 of 0.40) PASS
+  A1 G=1.5 GOAL R_B = 0.1593 (within 0.02 of 0.16) PASS
+  A1 G=1.5 GOAL R_C = 0.1611 (within 0.02 of 0.16) PASS
+  A1 G=1.5 GOAL R_D free = 0.4005 (within 0.02 of 0.40) PASS
+  A1 G=1.5 GOAL R_D frozen = 0.3986 (within 0.02 of 0.40) PASS
+  A1 G=1.5 SELFREG R_A = 0.6001 (within 0.02 of 0.60) PASS
+  A1 G=1.5 SELFREG R_B = 0.2407 (within 0.02 of 0.24) PASS
+  A1 G=1.5 SELFREG R_C = 0.2386 (within 0.02 of 0.24) PASS
+  A1 G=1.5 SELFREG R_D free = 0.6011 (within 0.02 of 0.60) PASS
+  A1 G=1.5 SELFREG R_D frozen = 0.6001 (within 0.02 of 0.60) PASS
+  A2 G=1.5 LEARNER |R_A - GOAL R_A| = 0.0002 (<= 0.02) PASS
+  A2 G=1.5 LEARNER R_B = 0.1899 (<= 0.22) PASS
+  A2 G=1.5 LEARNER |R_C - R_A| = 0.0001 (<= 0.03) PASS
+  A2 G=1.5 LEARNER R_D free = 0.7588 (>= 0.60) PASS
+  A2 G=1.5 LEARNER |R_D frozen - R_D free| = 0.0025 (<= 0.03) PASS
+  A2 G=1.5 ADAPTREG |R_A - SELFREG R_A| = 0.0000 (<= 0.02) PASS
+  A2 G=1.5 ADAPTREG R_B = 0.3157 (<= 0.33) PASS
+  A2 G=1.5 ADAPTREG |R_C - R_A| = 0.0014 (<= 0.03) PASS
+  A2 G=1.5 ADAPTREG R_D free = 1.1420 (>= 0.90) PASS
+  A2 G=1.5 ADAPTREG |R_D frozen - R_D free| = 0.0003 (<= 0.03) PASS
+  A3 G=1.5 COACH R_A, R_B, R_C identical to LEARNER's (0.4004, 0.1899, 0.4005) PASS
+  A3 G=1.5 COACH R_D free = 0.7781 (>= 0.60) PASS
+  A3 G=1.5 COACH |R_D frozen - 0.40| = 0.0017 (<= 0.02) PASS
+Part A1 totals: 46 pass, 0 fail.
+

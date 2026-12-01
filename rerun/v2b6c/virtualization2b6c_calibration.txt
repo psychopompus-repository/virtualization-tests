@@ -1,0 +1,64 @@
+﻿Virtualization2b6c calibration, rerun 2026-11-22 18:50:46 UTC, 21 s
+V2b-6c calibration. Population: 1000 runs at W = 800 per source and G (seeds 120,000,000+). Replicates: 400 per source, G and W in {200, 400} (seeds 130,000,000+).
+
+===== G = 0.6 =====
+  source | R_A, R_B, R_C, R_D free, R_D frozen (pooled)
+  GOAL     | 0.4015, 0.1610, 0.1618, 0.3980, 0.3975
+  SELFREG  | 0.5994, 0.2391, 0.2382, 0.6015, 0.6003
+  LEARNER  | 0.4021, 0.1811, 0.4020, 0.7998, 0.8003
+  ADAPTREG | 0.5995, 0.2920, 0.5991, 1.2214, 1.2204
+  COACH    | 0.4021, 0.1811, 0.4020, 0.8131, 0.3962
+  Replicates (400 each): gate (after-effect, reverse, none) | Rule 1 labels (self, outside, fixed, unc) | Rule 2 labels (self, outside, fixed, unc) | misattributions Rule 1, Rule 2
+  GOAL     W= 200 | (14,9,377) | (3,11,360,26) | (3,11,377,9) | 0, 0
+  GOAL     W= 400 | (7,5,388) | (0,7,375,18) | (4,3,388,5) | 0, 0
+  SELFREG  W= 200 | (15,12,373) | (3,12,355,30) | (6,9,373,12) | 0, 0
+  SELFREG  W= 400 | (10,4,386) | (0,10,370,20) | (4,6,386,4) | 0, 0
+  LEARNER  W= 200 | (384,0,16) | (367,17,3,13) | (374,10,16,0) | 17, 10
+  LEARNER  W= 400 | (397,0,3) | (395,2,1,2) | (394,3,3,0) | 2, 3
+  ADAPTREG W= 200 | (400,0,0) | (400,0,0,0) | (397,3,0,0) | 0, 3
+  ADAPTREG W= 400 | (400,0,0) | (400,0,0,0) | (400,0,0,0) | 0, 0
+  COACH    W= 200 | (384,0,16) | (14,363,16,7) | (20,364,16,0) | 14, 20
+  COACH    W= 400 | (397,0,3) | (10,381,3,6) | (8,389,3,0) | 10, 8
+
+===== G = 1.5 =====
+  source | R_A, R_B, R_C, R_D free, R_D frozen (pooled)
+  GOAL     | 0.3979, 0.1598, 0.1587, 0.4013, 0.3991
+  SELFREG  | 0.6006, 0.2353, 0.2396, 0.5991, 0.6011
+  LEARNER  | 0.3982, 0.1904, 0.3980, 0.7579, 0.7555
+  ADAPTREG | 0.6011, 0.3055, 0.5992, 1.1410, 1.1437
+  COACH    | 0.3982, 0.1904, 0.3980, 0.7773, 0.3981
+  Replicates (400 each): gate (after-effect, reverse, none) | Rule 1 labels (self, outside, fixed, unc) | Rule 2 labels (self, outside, fixed, unc) | misattributions Rule 1, Rule 2
+  GOAL     W= 200 | (7,10,383) | (0,7,361,32) | (2,5,383,10) | 0, 0
+  GOAL     W= 400 | (8,8,384) | (0,8,370,22) | (3,5,384,8) | 0, 0
+  SELFREG  W= 200 | (8,11,381) | (0,8,355,37) | (1,7,381,11) | 0, 0
+  SELFREG  W= 400 | (13,11,376) | (1,12,353,34) | (4,9,376,11) | 0, 0
+  LEARNER  W= 200 | (400,0,0) | (400,0,0,0) | (400,0,0,0) | 0, 0
+  LEARNER  W= 400 | (400,0,0) | (400,0,0,0) | (400,0,0,0) | 0, 0
+  ADAPTREG W= 200 | (400,0,0) | (400,0,0,0) | (400,0,0,0) | 0, 0
+  ADAPTREG W= 400 | (400,0,0) | (400,0,0,0) | (400,0,0,0) | 0, 0
+  COACH    W= 200 | (400,0,0) | (8,387,0,5) | (1,399,0,0) | 8, 1
+  COACH    W= 400 | (400,0,0) | (12,381,0,7) | (0,400,0,0) | 12, 0
+
+Part A1 (recorded 16:32 UTC):
+  A1 G=0.6 GOAL |R_D free - R_A| = 0.0035 (<= 0.02) PASS
+  A1 G=0.6 GOAL |R_D frozen - R_A| = 0.0040 (<= 0.02) PASS
+  A1 G=0.6 SELFREG |R_D free - R_A| = 0.0021 (<= 0.02) PASS
+  A1 G=0.6 SELFREG |R_D frozen - R_A| = 0.0009 (<= 0.02) PASS
+  A1 G=0.6 LEARNER |R_D frozen - R_D free| = 0.0005 (<= 0.03) PASS
+  A1 G=0.6 ADAPTREG |R_D frozen - R_D free| = 0.0010 (<= 0.03) PASS
+  A1 G=0.6 COACH |R_D frozen - R_A| = 0.0059 (<= 0.02) PASS
+  A1 G=0.6 COACH R_D free - R_A = 0.4110 (>= 0.30) PASS
+  A1 G=0.6 W=200: misattribution rate Rule 2 33/1200 < Rule 1 31/1200 FAIL
+  A1 G=0.6 W=400: misattribution rate Rule 2 11/1200 < Rule 1 12/1200 PASS
+  A1 G=1.5 GOAL |R_D free - R_A| = 0.0034 (<= 0.02) PASS
+  A1 G=1.5 GOAL |R_D frozen - R_A| = 0.0012 (<= 0.02) PASS
+  A1 G=1.5 SELFREG |R_D free - R_A| = 0.0015 (<= 0.02) PASS
+  A1 G=1.5 SELFREG |R_D frozen - R_A| = 0.0005 (<= 0.02) PASS
+  A1 G=1.5 LEARNER |R_D frozen - R_D free| = 0.0024 (<= 0.03) PASS
+  A1 G=1.5 ADAPTREG |R_D frozen - R_D free| = 0.0027 (<= 0.03) PASS
+  A1 G=1.5 COACH |R_D frozen - R_A| = 0.0001 (<= 0.02) PASS
+  A1 G=1.5 COACH R_D free - R_A = 0.3791 (>= 0.30) PASS
+  A1 G=1.5 W=200: misattribution rate Rule 2 1/1200 < Rule 1 8/1200 PASS
+  A1 G=1.5 W=400: misattribution rate Rule 2 0/1200 < Rule 1 12/1200 PASS
+Part A1 totals: 19 pass, 1 fail.
+

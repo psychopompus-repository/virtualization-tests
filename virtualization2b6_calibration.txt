@@ -1,0 +1,71 @@
+﻿V2b-6 calibration, started 2026-11-22 15:45:41 UTC, 14 s
+V2b-6 calibration. Population: 1000 runs at W = 800 per source and G, pooled (seeds 400,000,000+).
+Frequencies: 400 replicates of the main-run procedure per source, G and W in {800, 1600} (seeds 450,000,000+).
+
+===== G = 0.6 =====
+  source | R_A, R_B, R_C, R_D (one-step return, pooled) | mean kappa-hat at trials in A, B, C, D
+  GOAL     | 0.3988, 0.1571, 0.1590, 0.3992 | 1.000, 1.000, 1.000, 1.000
+  SELFREG  | 0.6005, 0.2386, 0.2407, 0.5996 | 1.000, 1.000, 1.000, 1.000
+  LEARNER  | 0.3986, 0.2135, 0.3982, 0.8397 | 1.002, 0.760, 0.401, 0.481
+  ADAPTREG | 0.6013, 0.3555, 0.6025, 1.2791 | 1.000, 0.697, 0.401, 0.473
+  Replicate frequencies (400 each): adaptation (adapts, fixed, neither) | after-effect (after-effect, reverse, none) | label (adapts, fixed, unc)
+  GOAL     W= 800 | (0,173,227) | (4,9,387) | (0,167,233)
+  GOAL     W=1600 | (0,289,111) | (8,9,383) | (0,278,122)
+  SELFREG  W= 800 | (0,255,145) | (9,11,380) | (0,245,155)
+  SELFREG  W=1600 | (0,358,42) | (10,7,383) | (0,343,57)
+  LEARNER  W= 800 | (94,0,306) | (399,0,1) | (94,0,306)
+  LEARNER  W=1600 | (118,0,282) | (400,0,0) | (118,0,282)
+  ADAPTREG W= 800 | (139,0,261) | (400,0,0) | (139,0,261)
+  ADAPTREG W=1600 | (174,1,225) | (400,0,0) | (174,0,226)
+
+===== G = 1.5 =====
+  source | R_A, R_B, R_C, R_D (one-step return, pooled) | mean kappa-hat at trials in A, B, C, D
+  GOAL     | 0.3991, 0.1594, 0.1607, 0.4006 | 1.000, 1.000, 1.000, 1.000
+  SELFREG  | 0.5995, 0.2418, 0.2399, 0.6001 | 1.000, 1.000, 1.000, 1.000
+  LEARNER  | 0.3989, 0.2284, 0.4007, 0.8127 | 1.002, 0.722, 0.401, 0.498
+  ADAPTREG | 0.5995, 0.3842, 0.5999, 1.2340 | 1.001, 0.653, 0.401, 0.491
+  Replicate frequencies (400 each): adaptation (adapts, fixed, neither) | after-effect (after-effect, reverse, none) | label (adapts, fixed, unc)
+  GOAL     W= 800 | (0,389,11) | (5,7,388) | (0,377,23)
+  GOAL     W=1600 | (0,400,0) | (13,6,381) | (0,381,19)
+  SELFREG  W= 800 | (0,397,3) | (12,9,379) | (0,376,24)
+  SELFREG  W=1600 | (0,400,0) | (10,9,381) | (0,381,19)
+  LEARNER  W= 800 | (255,0,145) | (400,0,0) | (255,0,145)
+  LEARNER  W=1600 | (297,0,103) | (400,0,0) | (297,0,103)
+  ADAPTREG W= 800 | (298,0,102) | (400,0,0) | (298,0,102)
+  ADAPTREG W=1600 | (324,0,76) | (400,0,0) | (324,0,76)
+
+Part A1 (analytic expectations, recorded 15:43 UTC) against the population values:
+  A1 G=0.6 GOAL R_A = 0.3988 (within 0.02 of 0.40) PASS
+  A1 G=0.6 GOAL R_B = 0.1571 (within 0.02 of 0.16) PASS
+  A1 G=0.6 GOAL R_C = 0.1590 (within 0.02 of 0.16) PASS
+  A1 G=0.6 GOAL R_D = 0.3992 (within 0.02 of 0.40) PASS
+  A1 G=0.6 SELFREG R_A = 0.6005 (within 0.02 of 0.60) PASS
+  A1 G=0.6 SELFREG R_B = 0.2386 (within 0.02 of 0.24) PASS
+  A1 G=0.6 SELFREG R_C = 0.2407 (within 0.02 of 0.24) PASS
+  A1 G=0.6 SELFREG R_D = 0.5996 (within 0.02 of 0.60) PASS
+  A2 G=0.6 LEARNER |R_A - GOAL R_A| = 0.0002 (<= 0.02) PASS
+  A2 G=0.6 LEARNER |R_C - R_A| = 0.0005 (<= 0.03) PASS
+  A2 G=0.6 LEARNER R_B = 0.2135 (<= 0.28) PASS
+  A2 G=0.6 LEARNER R_D = 0.8397 (>= 0.60) PASS
+  A2 G=0.6 ADAPTREG |R_A - SELFREG R_A| = 0.0008 (<= 0.02) PASS
+  A2 G=0.6 ADAPTREG |R_C - R_A| = 0.0012 (<= 0.03) PASS
+  A2 G=0.6 ADAPTREG R_B = 0.3555 (<= 0.42) PASS
+  A2 G=0.6 ADAPTREG R_D = 1.2791 (>= 0.90) PASS
+  A1 G=1.5 GOAL R_A = 0.3991 (within 0.02 of 0.40) PASS
+  A1 G=1.5 GOAL R_B = 0.1594 (within 0.02 of 0.16) PASS
+  A1 G=1.5 GOAL R_C = 0.1607 (within 0.02 of 0.16) PASS
+  A1 G=1.5 GOAL R_D = 0.4006 (within 0.02 of 0.40) PASS
+  A1 G=1.5 SELFREG R_A = 0.5995 (within 0.02 of 0.60) PASS
+  A1 G=1.5 SELFREG R_B = 0.2418 (within 0.02 of 0.24) PASS
+  A1 G=1.5 SELFREG R_C = 0.2399 (within 0.02 of 0.24) PASS
+  A1 G=1.5 SELFREG R_D = 0.6001 (within 0.02 of 0.60) PASS
+  A2 G=1.5 LEARNER |R_A - GOAL R_A| = 0.0002 (<= 0.02) PASS
+  A2 G=1.5 LEARNER |R_C - R_A| = 0.0018 (<= 0.03) PASS
+  A2 G=1.5 LEARNER R_B = 0.2284 (<= 0.28) PASS
+  A2 G=1.5 LEARNER R_D = 0.8127 (>= 0.60) PASS
+  A2 G=1.5 ADAPTREG |R_A - SELFREG R_A| = 0.0000 (<= 0.02) PASS
+  A2 G=1.5 ADAPTREG |R_C - R_A| = 0.0004 (<= 0.03) PASS
+  A2 G=1.5 ADAPTREG R_B = 0.3842 (<= 0.42) PASS
+  A2 G=1.5 ADAPTREG R_D = 1.2340 (>= 0.90) PASS
+Part A1 totals: 32 pass, 0 fail.
+

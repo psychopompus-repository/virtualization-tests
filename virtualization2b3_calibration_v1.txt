@@ -1,0 +1,45 @@
+﻿V2b-3 calibration (seeds 9,000,001-9,030,000; disjoint from the main run)
+G = 0.6: GOAL rho0 (lag 10, 2 x 400k steps) = 0.6622; DWB rho0 at sigma 0.05 = 0.5017, at 1.5 = 0.5090
+  matched sigma_B = 1.5000 (DWB rho0 at it = 0.5090; a check on a fresh seed = 0.5095)
+  source | rho0 | rho (pooled, 4 x 5000 trials) [run range] | yield | K_s [range] | b | P
+  GOAL   | 0.6605 | 0.6470 [0.6382..0.6518] | 0.877 | 0.927 [0.919..0.935] | -0.007 | 1.151
+  MOOD   | 0.6609 | 0.1752 [0.1716..0.1783] | 0.729 | -0.003 [-0.025..0.011] | 0.019 | 1.156
+  SPRING | 0.5014 | 0.4919 [0.4827..0.5028] | 0.821 | 0.919 [0.911..0.927] | -0.005 | 1.056
+  DEVICE | 0.5003 | 0.2203 [0.2129..0.2312] | 0.628 | 0.000 [-0.014..0.026] | -0.001 | 1.052
+  DWA    | 0.6413 | 0.3562 [0.3433..0.3660] | 0.913 | 0.695 [0.681..0.710] | -0.014 | 1.294
+  DWB    | 0.5111 | 0.4870 [0.4810..0.4931] | 0.831 | 0.845 [0.817..0.877] | 0.023 | 2.885
+G = 1.5: GOAL rho0 (lag 10, 2 x 400k steps) = 0.7714; DWB rho0 at sigma 0.05 = 0.5012, at 1.5 = 0.5524
+  matched sigma_B = 1.5000 (DWB rho0 at it = 0.5524; a check on a fresh seed = 0.5567)
+  source | rho0 | rho (pooled, 4 x 5000 trials) [run range] | yield | K_s [range] | b | P
+  GOAL   | 0.7688 | 0.7663 [0.7588..0.7779] | 0.996 | 0.918 [0.891..0.932] | -0.099 | 2.827
+  MOOD   | 0.7699 | 0.1008 [0.0988..0.1036] | 0.880 | -0.006 [-0.036..0.014] | -0.044 | 2.836
+  SPRING | 0.5030 | 0.4995 [0.4864..0.5105] | 0.819 | 0.921 [0.914..0.933] | 0.002 | 1.053
+  DEVICE | 0.4997 | 0.2230 [0.2186..0.2299] | 0.626 | -0.001 [-0.019..0.016] | 0.002 | 1.050
+  DWA    | 0.9042 | 0.0902 [0.0278..0.3567] | 0.875 | 0.647 [0.639..0.657] | -0.778 | 2.558
+  DWB    | 0.5542 | 0.4380 [0.4274..0.4431] | 0.864 | 0.711 [0.689..0.740] | -0.023 | 3.755
+
+Part A1 (analytic expectations, recorded 11:10 UTC) against the calibration:
+  A1 G=0.6 GOAL |rho - rho0| = 0.0135 (<= 0.05) PASS; rho0 = 0.6605 (in [0.57, 0.71]) PASS
+  A2 G=0.6 DWA |rho - (1 - rho0)| = 0.0024 (<= 0.05) PASS; rho = 0.3562 (in [0.38, 0.52]) FAIL
+  A2 G=0.6 DWB |rho - (1 - rho0)| = 0.0019 (<= 0.05) PASS; rho = 0.4870 (in [0.29, 0.43]) FAIL
+  A3 G=0.6 SPRING rho = 0.4919, rho0 = 0.5014 (both in [0.47, 0.53]) PASS
+  A4 G=0.6 MOOD rho = 0.1752 (<= 0.25) PASS; DEVICE rho = 0.2203 (<= 0.35) PASS
+  A5 G=0.6 GOAL K_s = 0.927 (>= 0.85) PASS
+  A5 G=0.6 SPRING K_s = 0.919 (>= 0.85) PASS
+  A5 G=0.6 MOOD |K_s| = 0.003 (<= 0.10) PASS
+  A5 G=0.6 DEVICE |K_s| = 0.000 (<= 0.10) PASS
+  A5 G=0.6 DWA K_s = 0.695, DWB K_s = 0.845 (no prediction)
+  A6 G=0.6 sigma_B = 1.5000 (in [0.25, 0.40]) FAIL
+  A1 G=1.5 GOAL |rho - rho0| = 0.0026 (<= 0.05) PASS; rho0 = 0.7688 (in [0.70, 0.82]) PASS
+  A2 G=1.5 DWA |rho - (1 - rho0)| = 0.0055 (<= 0.05) PASS; rho = 0.0902 (<= 0.03) FAIL
+  A2 G=1.5 DWB |rho - (1 - rho0)| = 0.0078 (<= 0.05) PASS; rho = 0.4380 (in [0.18, 0.32]) FAIL
+  A3 G=1.5 SPRING rho = 0.4995, rho0 = 0.5030 (both in [0.47, 0.53]) PASS
+  A4 G=1.5 MOOD rho = 0.1008 (<= 0.25) PASS; DEVICE rho = 0.2230 (<= 0.35) PASS
+  A5 G=1.5 GOAL K_s = 0.918 (>= 0.85) PASS
+  A5 G=1.5 SPRING K_s = 0.921 (>= 0.85) PASS
+  A5 G=1.5 MOOD |K_s| = 0.006 (<= 0.10) PASS
+  A5 G=1.5 DEVICE |K_s| = 0.001 (<= 0.10) PASS
+  A5 G=1.5 DWA K_s = 0.647 (>= 0.85) FAIL
+  A5 G=1.5 DWB K_s = 0.711 (in [0.5, 0.9]) PASS
+  A6 G=1.5 sigma_B = 1.5000 (in [0.5, 0.8]) FAIL
+

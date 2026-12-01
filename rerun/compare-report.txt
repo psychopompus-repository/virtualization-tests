@@ -1,0 +1,60 @@
+Rerun comparison, 2026-11-22 18:50:48 UTC. Rerun root: <local path>
+SAME      v1\virtualization_results.txt  (11 lines)
+DIFFERENT v2\virtualization2_results.txt  (first difference at content line 51: rerun '<end>' vs original 'elapsed s: 606.22692')
+IDENTICAL v2b\virtualization2b_perseed.csv
+SAME      v2b\virtualization2b_results.txt  (63 lines)
+SAME      v2b\virtualization2b_validation.txt  (6 lines)
+SAME      v2b2\virtualization2b2_calibration.txt  (29 lines)
+IDENTICAL v2b2\virtualization2b2_perseed_G0.6.csv
+IDENTICAL v2b2\virtualization2b2_perseed_G1.5.csv
+SAME      v2b2\virtualization2b2_results.txt  (90 lines)
+IDENTICAL v2b3\virtualization2b3_calibration.csv
+SAME      v2b3\virtualization2b3_calibration_v2.txt  (42 lines)
+DIFFERENT v2b3\virtualization2b3_partB.md  (Part B rows differ from virtualization2b3_predictions.md)
+IDENTICAL v2b3\virtualization2b3_perseed_G0.6.csv
+IDENTICAL v2b3\virtualization2b3_perseed_G1.5.csv
+IDENTICAL v2b3\virtualization2b3_perseed_median_G0.6.csv
+IDENTICAL v2b3\virtualization2b3_perseed_median_G1.5.csv
+SAME      v2b3\virtualization2b3_results.txt  (307 lines)
+IDENTICAL v2b4\virtualization2b4_calibration.csv
+SAME      v2b4\virtualization2b4_calibration.txt  (70 lines)
+IDENTICAL v2b4\virtualization2b4_calibration_freq.csv
+SAME      v2b4\virtualization2b4_partB.md  (= the 16 Part B rows in virtualization2b4_predictions.md)
+IDENTICAL v2b4\virtualization2b4_perseed_G0.6.csv
+IDENTICAL v2b4\virtualization2b4_perseed_G1.5.csv
+SAME      v2b4\virtualization2b4_results.txt  (137 lines)
+IDENTICAL v2b5\virtualization2b5_calibration.csv
+SAME      v2b5\virtualization2b5_calibration.txt  (99 lines)
+IDENTICAL v2b5\virtualization2b5_calibration_freq.csv
+SAME      v2b5\virtualization2b5_partB.md  (= the 20 Part B rows in virtualization2b5_predictions.md)
+IDENTICAL v2b5\virtualization2b5_perseed_G0.6.csv
+IDENTICAL v2b5\virtualization2b5_perseed_G1.5.csv
+SAME      v2b5\virtualization2b5_results.txt  (176 lines)
+IDENTICAL v2b6\virtualization2b6_calibration.csv
+SAME      v2b6\virtualization2b6_calibration.txt  (65 lines)
+IDENTICAL v2b6\virtualization2b6_calibration_freq.csv
+SAME      v2b6\virtualization2b6_partB.md  (= the 16 Part B rows in virtualization2b6_predictions.md)
+IDENTICAL v2b6\virtualization2b6_perseed_G0.6.csv
+IDENTICAL v2b6\virtualization2b6_perseed_G1.5.csv
+SAME      v2b6\virtualization2b6_results.txt  (132 lines)
+IDENTICAL v2b6b\virtualization2b6b_calibration.csv
+SAME      v2b6b\virtualization2b6b_calibration.txt  (85 lines)
+IDENTICAL v2b6b\virtualization2b6b_calibration_freq.csv
+SAME      v2b6b\virtualization2b6b_partB.md  (= the 20 Part B rows in virtualization2b6b_predictions.md)
+IDENTICAL v2b6b\virtualization2b6b_perseed_G0.6.csv
+IDENTICAL v2b6b\virtualization2b6b_perseed_G1.5.csv
+SAME      v2b6b\virtualization2b6b_results.txt  (170 lines)
+IDENTICAL v2b6c\virtualization2b6c_calibration.csv
+SAME      v2b6c\virtualization2b6c_calibration.txt  (58 lines)
+IDENTICAL v2b6c\virtualization2b6c_calibration_freq.csv
+SAME      v2b6c\virtualization2b6c_partB.md  (= the 20 Part B rows in virtualization2b6c_predictions.md)
+IDENTICAL v2b6c\virtualization2b6c_perseed_G0.6.csv
+IDENTICAL v2b6c\virtualization2b6c_perseed_G1.5.csv
+SAME      v2b6c\virtualization2b6c_results.txt  (145 lines)
+IDENTICAL v2e\virtualization2E_perseed.csv
+SAME      v2e\virtualization2E_results.txt  (79 lines)
+SAME      v2e\virtualization2E_validation.txt  (19 lines)
+DIFFERENT v2r\virtualization2R_results.txt  (first difference at content line 31: rerun '<end>' vs original 'elapsed s: 585.4625702')
+NO ORIG   v4\virtualization4_exploratory.txt
+DIFFERENT v4\virtualization4_results.txt  (first difference at content line 11: rerun '<end>' vs original 'elapsed s: 6.6794056')
+Totals: 53 same or identical, 4 different, 1 without an original.

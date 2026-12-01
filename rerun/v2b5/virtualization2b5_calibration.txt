@@ -1,0 +1,105 @@
+﻿Virtualization2b5 calibration, rerun 2026-11-22 18:49:40 UTC, 6 s
+V2b-5 calibration. Population: 8 runs x N = 50000 per source and G (seeds 1,000,000,000+).
+Frequencies: 400 replicates of the main-run procedure per source, G and N in {800, 1600} (seeds 1,100,000,000+).
+
+===== G = 0.6 =====
+  source | free: E, L, kappa | frozen: E, L, kappa | Gamma_c (free) | lambda (plain clamp) | D (mean)
+  GOAL    | 1.5228, 2.5082, 1.647 | 1.5104, 2.4881, 1.647 | 0.0023 | 0.0090 | 0.577
+  BOWL    | 1.5228, 2.5082, 1.647 | 1.5173, 2.4971, 1.646 | 0.0023 | 1.0264 | 0.577
+  SELFREG | 1.2277, -0.0425, -0.035 | 1.2349, -0.0307, -0.025 | -2.4861 | -0.0090 | 0.619
+  HAND    | 1.2277, -0.0425, -0.035 | 1.5266, 2.5057, 1.641 | -2.4861 | 1.0325 | 0.619
+  DOG     | 1.2277, -0.0425, -0.035 | 1.2432, -0.0312, -0.025 | -0.0051 | 0.9955 | 0.619
+  Replicate frequencies (400 each): free (cancels, keeps, neither) | frozen (cancels, keeps, neither) | plain (follows, ignores, neither) | labels (pulled/own, pulled/outside, selfreg/own, selfreg/outside, reg-outside, unc)
+  GOAL    N= 800 | (0,400,0) | (0,400,0) | (0,353,47) | (353,0,0,0,0,47)
+  GOAL    N=1600 | (0,400,0) | (0,400,0) | (0,395,5) | (395,0,0,0,0,5)
+  BOWL    N= 800 | (0,400,0) | (0,400,0) | (400,0,0) | (0,400,0,0,0,0)
+  BOWL    N=1600 | (0,400,0) | (0,400,0) | (400,0,0) | (0,400,0,0,0,0)
+  SELFREG N= 800 | (383,0,17) | (384,0,16) | (0,208,192) | (0,0,190,0,0,210)
+  SELFREG N=1600 | (400,0,0) | (399,0,1) | (0,305,95) | (0,0,305,0,0,95)
+  HAND    N= 800 | (383,0,17) | (0,400,0) | (400,0,0) | (0,0,0,0,383,17)
+  HAND    N=1600 | (400,0,0) | (0,400,0) | (400,0,0) | (0,0,0,0,400,0)
+  DOG     N= 800 | (383,0,17) | (400,0,0) | (400,0,0) | (0,0,0,383,0,17)
+  DOG     N=1600 | (400,0,0) | (400,0,0) | (400,0,0) | (0,0,0,400,0,0)
+
+===== G = 1.5 =====
+  source | free: E, L, kappa | frozen: E, L, kappa | Gamma_c (free) | lambda (plain clamp) | D (mean)
+  GOAL    | 1.5197, 2.4898, 1.638 | 1.5250, 2.5052, 1.643 | -0.0044 | 0.0010 | 1.422
+  BOWL    | 1.5197, 2.4898, 1.638 | 1.5175, 2.4995, 1.647 | -0.0044 | 1.0274 | 1.422
+  SELFREG | 1.2349, -0.0401, -0.032 | 1.2432, -0.0386, -0.031 | -2.4897 | -0.0020 | 1.519
+  HAND    | 1.2349, -0.0401, -0.032 | 1.5368, 2.5164, 1.637 | -2.4897 | 1.0169 | 1.519
+  DOG     | 1.2349, -0.0401, -0.032 | 1.2340, -0.0374, -0.030 | -0.0058 | 0.9841 | 1.519
+  Replicate frequencies (400 each): free (cancels, keeps, neither) | frozen (cancels, keeps, neither) | plain (follows, ignores, neither) | labels (pulled/own, pulled/outside, selfreg/own, selfreg/outside, reg-outside, unc)
+  GOAL    N= 800 | (0,400,0) | (0,400,0) | (0,395,5) | (395,0,0,0,0,5)
+  GOAL    N=1600 | (0,400,0) | (0,400,0) | (0,400,0) | (400,0,0,0,0,0)
+  BOWL    N= 800 | (0,400,0) | (0,400,0) | (400,0,0) | (0,400,0,0,0,0)
+  BOWL    N=1600 | (0,400,0) | (0,400,0) | (400,0,0) | (0,400,0,0,0,0)
+  SELFREG N= 800 | (389,0,11) | (391,0,9) | (0,391,9) | (0,0,373,0,0,27)
+  SELFREG N=1600 | (400,0,0) | (400,0,0) | (0,400,0) | (0,0,400,0,0,0)
+  HAND    N= 800 | (389,0,11) | (0,400,0) | (400,0,0) | (0,0,0,0,389,11)
+  HAND    N=1600 | (400,0,0) | (0,400,0) | (400,0,0) | (0,0,0,0,400,0)
+  DOG     N= 800 | (389,0,11) | (400,0,0) | (400,0,0) | (0,0,0,389,0,11)
+  DOG     N=1600 | (400,0,0) | (400,0,0) | (400,0,0) | (0,0,0,400,0,0)
+
+Part A1 (analytic expectations, recorded 14:22 UTC) against the population values:
+  A1 G=0.6 GOAL free: E = 1.5228 (in [1.42, 1.62]) PASS
+  A1 G=0.6 GOAL free: L = 2.5082 (in [2.35, 2.65]) PASS
+  A1 G=0.6 GOAL frozen: E = 1.5104 (in [1.42, 1.62]) PASS
+  A1 G=0.6 GOAL frozen: L = 2.4881 (in [2.35, 2.65]) PASS
+  A1 G=0.6 BOWL free: E = 1.5228 (in [1.42, 1.62]) PASS
+  A1 G=0.6 BOWL free: L = 2.5082 (in [2.35, 2.65]) PASS
+  A1 G=0.6 BOWL frozen: E = 1.5173 (in [1.42, 1.62]) PASS
+  A1 G=0.6 BOWL frozen: L = 2.4971 (in [2.35, 2.65]) PASS
+  A1 G=0.6 HAND frozen: E = 1.5266 (in [1.42, 1.62]) PASS
+  A1 G=0.6 HAND frozen: L = 2.5057 (in [2.35, 2.65]) PASS
+  A2 G=0.6 SELFREG free: E = 1.2277 (in [1.15, 1.35]) PASS
+  A2 G=0.6 SELFREG free: L = -0.0425 (in [-0.15, 0.15]) PASS
+  A2 G=0.6 SELFREG frozen: E = 1.2349 (in [1.15, 1.35]) PASS
+  A2 G=0.6 SELFREG frozen: L = -0.0307 (in [-0.15, 0.15]) PASS
+  A2 G=0.6 HAND free: E = 1.2277 (in [1.15, 1.35]) PASS
+  A2 G=0.6 HAND free: L = -0.0425 (in [-0.15, 0.15]) PASS
+  A2 G=0.6 DOG free: E = 1.2277 (in [1.15, 1.35]) PASS
+  A2 G=0.6 DOG free: L = -0.0425 (in [-0.15, 0.15]) PASS
+  A2 G=0.6 DOG frozen: E = 1.2432 (in [1.15, 1.35]) PASS
+  A2 G=0.6 DOG frozen: L = -0.0312 (in [-0.15, 0.15]) PASS
+  A3 G=0.6 SELFREG Gamma_c = -2.4861 (in [-2.65, -2.30]) PASS
+  A3 G=0.6 HAND Gamma_c = -2.4861 (in [-2.65, -2.30]) PASS
+  A3 G=0.6 GOAL |Gamma_c| = 0.0023 (<= 0.10) PASS
+  A3 G=0.6 BOWL |Gamma_c| = 0.0023 (<= 0.10) PASS
+  A3 G=0.6 DOG |Gamma_c| = 0.0051 (<= 0.10) PASS
+  A4 G=0.6 GOAL lambda = 0.0090 (in [-0.05, 0.05]) PASS
+  A4 G=0.6 SELFREG lambda = -0.0090 (in [-0.05, 0.05]) PASS
+  A4 G=0.6 BOWL lambda = 1.0264 (in [0.98, 1.08]) PASS
+  A4 G=0.6 HAND lambda = 1.0325 (in [0.85, 1.25]) PASS
+  A4 G=0.6 DOG lambda = 0.9955 (in [0.85, 1.25]) PASS
+  A1 G=1.5 GOAL free: E = 1.5197 (in [1.42, 1.62]) PASS
+  A1 G=1.5 GOAL free: L = 2.4898 (in [2.35, 2.65]) PASS
+  A1 G=1.5 GOAL frozen: E = 1.5250 (in [1.42, 1.62]) PASS
+  A1 G=1.5 GOAL frozen: L = 2.5052 (in [2.35, 2.65]) PASS
+  A1 G=1.5 BOWL free: E = 1.5197 (in [1.42, 1.62]) PASS
+  A1 G=1.5 BOWL free: L = 2.4898 (in [2.35, 2.65]) PASS
+  A1 G=1.5 BOWL frozen: E = 1.5175 (in [1.42, 1.62]) PASS
+  A1 G=1.5 BOWL frozen: L = 2.4995 (in [2.35, 2.65]) PASS
+  A1 G=1.5 HAND frozen: E = 1.5368 (in [1.42, 1.62]) PASS
+  A1 G=1.5 HAND frozen: L = 2.5164 (in [2.35, 2.65]) PASS
+  A2 G=1.5 SELFREG free: E = 1.2349 (in [1.15, 1.35]) PASS
+  A2 G=1.5 SELFREG free: L = -0.0401 (in [-0.15, 0.15]) PASS
+  A2 G=1.5 SELFREG frozen: E = 1.2432 (in [1.15, 1.35]) PASS
+  A2 G=1.5 SELFREG frozen: L = -0.0386 (in [-0.15, 0.15]) PASS
+  A2 G=1.5 HAND free: E = 1.2349 (in [1.15, 1.35]) PASS
+  A2 G=1.5 HAND free: L = -0.0401 (in [-0.15, 0.15]) PASS
+  A2 G=1.5 DOG free: E = 1.2349 (in [1.15, 1.35]) PASS
+  A2 G=1.5 DOG free: L = -0.0401 (in [-0.15, 0.15]) PASS
+  A2 G=1.5 DOG frozen: E = 1.2340 (in [1.15, 1.35]) PASS
+  A2 G=1.5 DOG frozen: L = -0.0374 (in [-0.15, 0.15]) PASS
+  A3 G=1.5 SELFREG Gamma_c = -2.4897 (in [-2.65, -2.30]) PASS
+  A3 G=1.5 HAND Gamma_c = -2.4897 (in [-2.65, -2.30]) PASS
+  A3 G=1.5 GOAL |Gamma_c| = 0.0044 (<= 0.10) PASS
+  A3 G=1.5 BOWL |Gamma_c| = 0.0044 (<= 0.10) PASS
+  A3 G=1.5 DOG |Gamma_c| = 0.0058 (<= 0.10) PASS
+  A4 G=1.5 GOAL lambda = 0.0010 (in [-0.05, 0.05]) PASS
+  A4 G=1.5 SELFREG lambda = -0.0020 (in [-0.05, 0.05]) PASS
+  A4 G=1.5 BOWL lambda = 1.0274 (in [0.98, 1.08]) PASS
+  A4 G=1.5 HAND lambda = 1.0169 (in [0.85, 1.25]) PASS
+  A4 G=1.5 DOG lambda = 0.9841 (in [0.85, 1.25]) PASS
+Part A1 totals: 60 pass, 0 fail.
+

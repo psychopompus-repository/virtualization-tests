@@ -1,0 +1,32 @@
+﻿V2b-2 calibration (seeds disjoint from the main run)
+  GOAL   partial corr 0.1030 -> Gaussian-equivalent M_W 0.0053 nats | KSG N=8000: median 0.0105 [0.0028..0.0142]
+  MOOD   partial corr 0.1089 -> Gaussian-equivalent M_W 0.0060 nats | KSG N=8000: median 0.0023 [-0.0049..0.0114]
+  SPRING partial corr -0.0025 -> Gaussian-equivalent M_W 0.0000 nats | KSG N=8000: median 0.0005 [-0.0017..0.0079]
+  DEVICE partial corr -0.0037 -> Gaussian-equivalent M_W 0.0000 nats | KSG N=8000: median -0.0034 [-0.0098..0.0069]
+  window test false positives, white noise, N=400: 5/100
+  window test false positives, white noise, N=800: 4/100
+  window test false positives, AR(1) phi=0.6, N=400: 2/100
+  window test false positives, AR(1) phi=0.6, N=800: 4/100
+
+Target size G = 1
+V2b-2 calibration (seeds disjoint from the main run)
+  GOAL   partial corr 0.0538 -> Gaussian-equivalent M_W 0.0014 nats | KSG N=8000: median 0.0028 [-0.0080..0.0138]
+  MOOD   partial corr 0.0635 -> Gaussian-equivalent M_W 0.0020 nats | KSG N=8000: median -0.0036 [-0.0069..0.0021]
+  SPRING partial corr -0.0025 -> Gaussian-equivalent M_W 0.0000 nats | KSG N=8000: median 0.0005 [-0.0017..0.0079]
+  DEVICE partial corr -0.0037 -> Gaussian-equivalent M_W 0.0000 nats | KSG N=8000: median -0.0034 [-0.0098..0.0069]
+  window test false positives, white noise, N=400: 5/100
+  window test false positives, white noise, N=800: 4/100
+  window test false positives, AR(1) phi=0.6, N=400: 2/100
+  window test false positives, AR(1) phi=0.6, N=800: 4/100
+
+Target size G = 1.5
+V2b-2 calibration (seeds disjoint from the main run)
+  GOAL   partial corr -0.0140 -> Gaussian-equivalent M_W 0.0001 nats | KSG N=8000: median 0.0060 [0.0000..0.0129]
+  MOOD   partial corr -0.0038 -> Gaussian-equivalent M_W 0.0000 nats | KSG N=8000: median 0.0031 [-0.0045..0.0070]
+  SPRING partial corr -0.0025 -> Gaussian-equivalent M_W 0.0000 nats | KSG N=8000: median 0.0005 [-0.0017..0.0079]
+  DEVICE partial corr -0.0037 -> Gaussian-equivalent M_W 0.0000 nats | KSG N=8000: median -0.0034 [-0.0098..0.0069]
+  window test false positives, white noise, N=400: 5/100
+  window test false positives, white noise, N=800: 4/100
+  window test false positives, AR(1) phi=0.6, N=400: 2/100
+  window test false positives, AR(1) phi=0.6, N=800: 4/100
+

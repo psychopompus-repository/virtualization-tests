@@ -1,0 +1,8 @@
+﻿Recorded 2026-11-22 04:48 UTC, before the main V2b run.
+V2b validation (B1)
+  B1a white noise: M2 test false positives 3/100 at N=400 (<= 5) PASS
+  B1a AR(1) phi=0.6: M2 test false positives 1/100 at N=400 (<= 5) PASS
+  B1b AR(2) pacf2=0.3 at N=800: median M2 0.0388 (true 0.0472, +-0.03) PASS; detected 9/20 (>= 15) FAIL
+  B1c GOAL: median beta1 at N=800 = 1.009 (1 +- 0.15) PASS
+  B1c MOOD: median beta1 at N=800 = 1.007 (1 +- 0.15) PASS
+

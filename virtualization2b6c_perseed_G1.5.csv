@@ -1,0 +1,501 @@
+source,W,seed,D,nA,nDfree,nDfrozen,R_A,R_Dfree,R_Dfrozen,z_gate,gate,z_rule1,frozen_rule1,label_rule1,z_rule2,label_rule2
+GOAL,100,0,1.3838,40,5,5,0.4118,0.1916,0.5682,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,1,1.3418,40,5,5,0.3754,0.5285,0.4778,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,2,1.4790,40,5,5,0.3918,0.4173,0.4416,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,3,1.5152,40,5,5,0.4633,0.2754,0.4076,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,4,1.4234,40,5,5,0.3812,0.5519,0.2481,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,5,1.4224,40,5,5,0.4356,0.3073,0.2577,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,6,1.4049,40,5,5,0.4089,0.3877,0.4786,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,7,1.3639,40,5,5,0.3725,0.2839,0.4599,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,8,1.4885,40,5,5,0.4222,0.2783,0.2939,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,9,1.5104,40,5,5,0.3568,0.3222,0.4614,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,10,1.3693,40,5,5,0.5160,0.4853,0.3938,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,11,1.3587,40,5,5,0.3703,0.3971,0.3679,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,12,1.5318,40,5,5,0.4043,0.2607,0.3626,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,13,1.5106,40,5,5,0.4096,0.4251,0.3876,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,14,1.4855,40,5,5,0.3651,0.3508,0.4248,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,15,1.4293,40,5,5,0.4280,0.3749,0.4228,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,16,1.3430,40,5,5,0.4301,0.3948,0.4806,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,17,1.4931,40,5,5,0.4359,0.4517,0.1470,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,18,1.4911,40,5,5,0.4215,0.3179,0.4283,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,100,19,1.3810,40,5,5,0.4901,0.4257,0.4147,NaN,none,NaN,none,unclassified,NaN,unclassified
+GOAL,200,0,1.4245,40,10,10,0.4312,0.4019,0.3732,-0.448,none,-0.970,none,fixed policy,-0.687,fixed policy
+GOAL,200,1,1.4641,40,10,10,0.3909,0.4239,0.4008,0.637,none,0.185,none,fixed policy,-0.123,fixed policy
+GOAL,200,2,1.4261,40,10,10,0.4267,0.3640,0.4576,-1.062,none,0.442,none,fixed policy,0.957,fixed policy
+GOAL,200,3,1.3635,40,10,10,0.4001,0.3581,0.4073,-0.647,none,0.112,none,fixed policy,0.409,fixed policy
+GOAL,200,4,1.3753,40,10,10,0.4228,0.3620,0.4520,-0.976,none,0.528,none,fixed policy,1.050,fixed policy
+GOAL,200,5,1.3884,40,10,10,0.3834,0.3896,0.3276,0.125,none,-0.909,none,fixed policy,-0.944,fixed policy
+GOAL,200,6,1.4664,40,10,10,0.3550,0.4190,0.3538,1.804,none,-0.033,none,fixed policy,-0.958,fixed policy
+GOAL,200,7,1.4793,40,10,10,0.4182,0.4346,0.4293,0.233,none,0.281,none,fixed policy,0.061,fixed policy
+GOAL,200,8,1.3858,40,10,10,0.3976,0.3360,0.4080,-1.120,none,0.149,none,fixed policy,0.605,fixed policy
+GOAL,200,9,1.3618,40,10,10,0.4252,0.3462,0.3849,-1.465,none,-0.905,none,fixed policy,-0.018,fixed policy
+GOAL,200,10,1.2557,40,10,10,0.4414,0.5168,0.3805,1.014,none,-0.732,none,fixed policy,-1.143,fixed policy
+GOAL,200,11,1.3311,40,10,10,0.4228,0.4303,0.4932,0.139,none,1.029,none,fixed policy,0.979,fixed policy
+GOAL,200,12,1.3232,40,10,10,0.4058,0.4048,0.2540,-0.020,none,-1.924,none,fixed policy,-1.977,fixed policy
+GOAL,200,13,1.3661,40,10,10,0.4189,0.4030,0.4095,-0.305,none,-0.149,none,fixed policy,-0.023,fixed policy
+GOAL,200,14,1.3759,40,10,10,0.3859,0.3677,0.5053,-0.368,none,1.853,none,fixed policy,2.033,fixed policy
+GOAL,200,15,1.3984,40,10,10,0.4345,0.3845,0.5181,-0.655,none,1.229,none,fixed policy,1.523,fixed policy
+GOAL,200,16,1.4615,40,10,10,0.4291,0.3548,0.3506,-1.470,none,-1.119,none,fixed policy,-0.601,fixed policy
+GOAL,200,17,1.4745,40,10,10,0.3586,0.3994,0.4584,0.894,none,1.774,none,fixed policy,1.601,fixed policy
+GOAL,200,18,1.4837,40,10,10,0.4062,0.4324,0.3502,0.751,none,-0.638,none,fixed policy,-0.806,fixed policy
+GOAL,200,19,1.3915,40,10,10,0.4252,0.3744,0.4896,-0.933,none,1.156,none,fixed policy,1.616,fixed policy
+GOAL,400,0,1.4567,40,20,20,0.3276,0.3850,0.3302,1.130,none,0.047,none,fixed policy,-0.528,fixed policy
+GOAL,400,1,1.4715,40,20,20,0.3696,0.3787,0.4230,0.164,none,1.290,none,fixed policy,1.194,fixed policy
+GOAL,400,2,1.4255,40,20,20,0.3829,0.3580,0.4271,-0.665,none,1.094,none,fixed policy,1.549,fixed policy
+GOAL,400,3,1.3218,40,20,20,0.3502,0.4231,0.3916,1.645,none,1.013,none,fixed policy,0.137,fixed policy
+GOAL,400,4,1.4401,40,20,20,0.3896,0.3945,0.3798,0.125,none,-0.239,none,fixed policy,-0.339,fixed policy
+GOAL,400,5,1.4029,40,20,20,0.3895,0.4493,0.4470,1.238,none,1.150,none,fixed policy,0.543,fixed policy
+GOAL,400,6,1.4845,40,20,20,0.4005,0.4178,0.3940,0.356,none,-0.163,none,fixed policy,-0.397,fixed policy
+GOAL,400,7,1.4195,40,20,20,0.4211,0.3466,0.4805,-1.724,none,1.045,none,fixed policy,1.824,fixed policy
+GOAL,400,8,1.4704,40,20,20,0.3681,0.3766,0.4097,0.205,none,0.891,none,fixed policy,0.843,fixed policy
+GOAL,400,9,1.3736,40,20,20,0.3562,0.3954,0.4082,0.790,none,0.964,none,fixed policy,0.640,fixed policy
+GOAL,400,10,1.3637,40,20,20,0.3872,0.3426,0.3824,-0.977,none,-0.105,none,fixed policy,0.436,fixed policy
+GOAL,400,11,1.4228,40,20,20,0.4203,0.4292,0.3577,0.193,none,-1.342,none,fixed policy,-1.503,fixed policy
+GOAL,400,12,1.4671,40,20,20,0.4077,0.4134,0.3952,0.150,none,-0.419,none,fixed policy,-0.527,fixed policy
+GOAL,400,13,1.4739,40,20,20,0.3597,0.3900,0.3681,0.756,none,0.204,none,fixed policy,-0.178,fixed policy
+GOAL,400,14,1.3186,40,20,20,0.3853,0.3810,0.4126,-0.106,none,0.655,none,fixed policy,0.834,fixed policy
+GOAL,400,15,1.4913,40,20,20,0.4517,0.3750,0.4283,-1.891,none,-0.581,none,fixed policy,0.408,fixed policy
+GOAL,400,16,1.4418,40,20,20,0.4198,0.4102,0.3629,-0.190,none,-1.421,none,fixed policy,-1.366,fixed policy
+GOAL,400,17,1.4076,40,20,20,0.3408,0.4233,0.3750,1.957,none,0.789,none,fixed policy,-0.175,fixed policy
+GOAL,400,18,1.4622,40,20,20,0.4019,0.3494,0.3869,-1.341,none,-0.379,none,fixed policy,0.331,fixed policy
+GOAL,400,19,1.4630,40,20,20,0.4073,0.3295,0.4254,-1.959,none,0.440,none,fixed policy,1.408,fixed policy
+GOAL,800,0,1.3578,40,40,40,0.3792,0.3664,0.3850,-0.376,none,0.181,none,fixed policy,0.430,fixed policy
+GOAL,800,1,1.3966,40,40,40,0.4122,0.4133,0.3797,0.033,none,-0.704,none,fixed policy,-0.807,fixed policy
+GOAL,800,2,1.3624,40,40,40,0.4113,0.4326,0.3650,0.552,none,-1.089,none,fixed policy,-1.534,fixed policy
+GOAL,800,3,1.4097,40,40,40,0.3858,0.4349,0.4214,1.246,none,0.889,none,fixed policy,0.327,fixed policy
+GOAL,800,4,1.3954,40,40,40,0.3607,0.4230,0.4092,1.577,none,1.255,none,fixed policy,0.509,fixed policy
+GOAL,800,5,1.4367,40,40,40,0.3813,0.4511,0.3715,1.877,none,-0.263,none,fixed policy,-1.293,fixed policy
+GOAL,800,6,1.4550,40,40,40,0.4252,0.3926,0.4184,-0.982,none,-0.194,none,fixed policy,0.293,fixed policy
+GOAL,800,7,1.4580,40,40,40,0.3946,0.3760,0.4433,-0.632,none,1.685,none,fixed policy,2.203,fixed policy
+GOAL,800,8,1.5299,40,40,40,0.3731,0.4047,0.3999,0.836,none,0.729,none,fixed policy,0.380,fixed policy
+GOAL,800,9,1.4496,40,40,40,0.4048,0.4159,0.3902,0.341,none,-0.456,none,fixed policy,-0.702,fixed policy
+GOAL,800,10,1.3894,40,40,40,0.3923,0.4188,0.3616,0.671,none,-0.776,none,fixed policy,-1.241,fixed policy
+GOAL,800,11,1.4355,40,40,40,0.3877,0.4306,0.3977,1.129,none,0.274,none,fixed policy,-0.369,fixed policy
+GOAL,800,12,1.4423,40,40,40,0.3819,0.4325,0.4403,1.369,none,1.746,none,fixed policy,1.072,fixed policy
+GOAL,800,13,1.5073,40,40,40,0.3616,0.3368,0.4052,-0.700,none,1.479,none,fixed policy,2.058,fixed policy
+GOAL,800,14,1.3961,40,40,40,0.3800,0.4199,0.4033,1.207,none,0.629,none,fixed policy,0.096,fixed policy
+GOAL,800,15,1.4127,40,40,40,0.4015,0.4319,0.4594,0.832,none,1.587,none,fixed policy,1.356,fixed policy
+GOAL,800,16,1.4897,40,40,40,0.3898,0.4319,0.4092,1.202,none,0.544,none,fixed policy,-0.048,fixed policy
+GOAL,800,17,1.4630,40,40,40,0.4190,0.3705,0.4225,-1.110,none,0.090,none,fixed policy,0.830,fixed policy
+GOAL,800,18,1.4143,40,40,40,0.4046,0.3960,0.3604,-0.226,none,-1.326,none,fixed policy,-1.314,fixed policy
+GOAL,800,19,1.4983,40,40,40,0.4512,0.3853,0.3890,-1.777,none,-1.759,none,fixed policy,-0.949,fixed policy
+GOAL,1600,0,1.4757,40,80,80,0.4422,0.3920,0.4094,-1.784,none,-1.122,none,fixed policy,-0.335,fixed policy
+GOAL,1600,1,1.5090,40,80,80,0.3756,0.3519,0.4411,-0.681,none,1.957,none,fixed policy,3.185,fixed policy
+GOAL,1600,2,1.3985,40,80,80,0.3916,0.4185,0.4198,0.761,none,0.772,none,fixed policy,0.531,fixed policy
+GOAL,1600,3,1.3484,40,80,80,0.4116,0.3975,0.4233,-0.406,none,0.364,none,fixed policy,0.790,fixed policy
+GOAL,1600,4,1.3742,40,80,80,0.3868,0.4004,0.3388,0.434,none,-1.592,none,fixed policy,-2.234,fixed policy
+GOAL,1600,5,1.3956,40,80,80,0.3848,0.4130,0.3795,0.863,none,-0.154,none,fixed policy,-0.761,fixed policy
+GOAL,1600,6,1.4704,40,80,80,0.4249,0.4311,0.4073,0.163,none,-0.483,none,fixed policy,-0.807,fixed policy
+GOAL,1600,7,1.4166,40,80,80,0.3967,0.4068,0.3865,0.324,none,-0.337,none,fixed policy,-0.586,fixed policy
+GOAL,1600,8,1.3225,40,80,80,0.4315,0.3851,0.3953,-1.260,none,-0.977,none,fixed policy,-0.475,fixed policy
+GOAL,1600,9,1.2942,40,80,80,0.3981,0.3954,0.4153,-0.068,none,0.402,none,fixed policy,0.578,fixed policy
+GOAL,1600,10,1.4785,40,80,80,0.3805,0.4173,0.4032,1.230,none,0.814,none,fixed policy,0.178,fixed policy
+GOAL,1600,11,1.4460,40,80,80,0.3912,0.4055,0.3940,0.410,none,0.077,none,fixed policy,-0.161,fixed policy
+GOAL,1600,12,1.4044,40,80,80,0.4146,0.3957,0.3996,-0.542,none,-0.419,none,fixed policy,-0.203,fixed policy
+GOAL,1600,13,1.4166,40,80,80,0.3925,0.3888,0.4115,-0.107,none,0.549,none,fixed policy,0.795,fixed policy
+GOAL,1600,14,1.3995,40,80,80,0.3965,0.3784,0.4125,-0.507,none,0.476,none,fixed policy,1.012,fixed policy
+GOAL,1600,15,1.4901,40,80,80,0.3962,0.4405,0.3963,1.377,none,0.002,none,fixed policy,-0.892,fixed policy
+GOAL,1600,16,1.4429,40,80,80,0.3895,0.3883,0.3945,-0.041,none,0.168,none,fixed policy,0.240,fixed policy
+GOAL,1600,17,1.4147,40,80,80,0.4535,0.3984,0.3895,-1.506,none,-1.916,none,fixed policy,-1.491,fixed policy
+GOAL,1600,18,1.4338,40,80,80,0.3739,0.3708,0.3752,-0.106,none,0.043,none,fixed policy,0.115,fixed policy
+GOAL,1600,19,1.3864,40,80,80,0.4315,0.3521,0.3735,-2.330,reverse,-1.605,none,unclassified,-0.700,unclassified
+SELFREG,100,0,1.4986,40,5,5,0.5629,0.6100,0.5634,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,1,1.5436,40,5,5,0.6198,0.4286,0.5219,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,2,1.5547,40,5,5,0.5671,0.7325,0.5568,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,3,1.5280,40,5,5,0.5852,0.5935,0.4459,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,4,1.5308,40,5,5,0.5892,0.6685,0.5811,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,5,1.4939,40,5,5,0.6087,0.5404,0.5829,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,6,1.5249,40,5,5,0.5676,0.6885,0.5806,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,7,1.5045,40,5,5,0.6160,0.6376,0.7597,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,8,1.5440,40,5,5,0.5391,0.4474,0.8584,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,9,1.5203,40,5,5,0.6021,0.4620,0.6118,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,10,1.5509,40,5,5,0.6287,0.6234,0.7008,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,11,1.4876,40,5,5,0.6097,0.6388,0.6922,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,12,1.4997,40,5,5,0.5965,0.5615,0.5255,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,13,1.5537,40,5,5,0.6663,0.5768,0.5485,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,14,1.5189,40,5,5,0.5595,0.7446,0.5158,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,15,1.5500,40,5,5,0.6526,0.5946,0.6221,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,16,1.5555,40,5,5,0.6078,0.6125,0.6513,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,17,1.4688,40,5,5,0.6138,0.6446,0.5968,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,18,1.5237,40,5,5,0.5801,0.5816,0.4205,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,100,19,1.4957,40,5,5,0.5778,0.6984,0.6091,NaN,none,NaN,none,unclassified,NaN,unclassified
+SELFREG,200,0,1.4927,40,10,10,0.5648,0.4982,0.6472,-1.014,none,0.993,none,fixed policy,1.435,fixed policy
+SELFREG,200,1,1.4651,40,10,10,0.5876,0.7411,0.4864,2.726,after-effect,-0.966,none,adapted from outside,-1.683,adapted from outside
+SELFREG,200,2,1.5323,40,10,10,0.5887,0.6902,0.5995,1.129,none,0.177,none,fixed policy,-0.575,fixed policy
+SELFREG,200,3,1.5294,40,10,10,0.5695,0.5380,0.7134,-0.834,none,3.228,after-effect,unclassified,3.789,fixed policy
+SELFREG,200,4,1.5475,40,10,10,0.5481,0.6204,0.5685,1.126,none,0.265,none,fixed policy,-0.206,fixed policy
+SELFREG,200,5,1.5600,40,10,10,0.5991,0.6873,0.6300,1.531,none,0.445,none,fixed policy,-0.189,fixed policy
+SELFREG,200,6,1.5499,40,10,10,0.6140,0.5777,0.5484,-0.452,none,-0.799,none,fixed policy,-0.567,fixed policy
+SELFREG,200,7,1.5402,40,10,10,0.5934,0.6708,0.4643,1.459,none,-2.468,reverse,unclassified,-3.267,fixed policy
+SELFREG,200,8,1.5197,40,10,10,0.5863,0.6430,0.6491,0.905,none,1.196,none,fixed policy,0.673,fixed policy
+SELFREG,200,9,1.4984,40,10,10,0.5857,0.6416,0.5366,1.027,none,-0.429,none,fixed policy,-0.695,fixed policy
+SELFREG,200,10,1.5052,40,10,10,0.5748,0.6819,0.5480,2.031,none,-0.213,none,fixed policy,-0.643,fixed policy
+SELFREG,200,11,1.5225,40,10,10,0.5946,0.7064,0.6726,1.786,none,1.168,none,fixed policy,0.324,fixed policy
+SELFREG,200,12,1.5464,40,10,10,0.6295,0.5716,0.5598,-1.491,none,-1.241,none,fixed policy,-0.741,fixed policy
+SELFREG,200,13,1.4619,40,10,10,0.6543,0.5138,0.6823,-2.000,none,0.543,none,fixed policy,1.789,fixed policy
+SELFREG,200,14,1.4859,40,10,10,0.5534,0.6288,0.5939,1.049,none,0.532,none,fixed policy,0.036,fixed policy
+SELFREG,200,15,1.5050,40,10,10,0.6321,0.5936,0.6086,-0.509,none,-0.343,none,fixed policy,-0.062,fixed policy
+SELFREG,200,16,1.5091,40,10,10,0.6088,0.6143,0.5405,0.072,none,-0.807,none,fixed policy,-0.841,fixed policy
+SELFREG,200,17,1.5280,40,10,10,0.6033,0.5805,0.5902,-0.357,none,-0.215,none,fixed policy,-0.028,fixed policy
+SELFREG,200,18,1.4982,40,10,10,0.5726,0.6120,0.6144,0.516,none,0.546,none,fixed policy,0.283,fixed policy
+SELFREG,200,19,1.5371,40,10,10,0.5825,0.4795,0.5710,-1.193,none,-0.195,none,fixed policy,0.634,fixed policy
+SELFREG,400,0,1.5300,40,20,20,0.5812,0.6944,0.5886,2.476,after-effect,0.121,none,adapted from outside,-0.805,adapted from outside
+SELFREG,400,1,1.5354,40,20,20,0.6016,0.5721,0.5352,-0.511,none,-1.193,none,fixed policy,-0.915,fixed policy
+SELFREG,400,2,1.5041,40,20,20,0.6093,0.6754,0.5755,1.280,none,-0.531,none,fixed policy,-1.125,fixed policy
+SELFREG,400,3,1.5114,40,20,20,0.6164,0.6036,0.5392,-0.202,none,-1.733,none,fixed policy,-1.528,fixed policy
+SELFREG,400,4,1.4977,40,20,20,0.6153,0.5870,0.5799,-0.503,none,-0.540,none,fixed policy,-0.320,fixed policy
+SELFREG,400,5,1.5578,40,20,20,0.5730,0.5432,0.6254,-0.616,none,1.128,none,fixed policy,1.822,fixed policy
+SELFREG,400,6,1.5374,40,20,20,0.5943,0.5725,0.5924,-0.331,none,-0.039,none,fixed policy,0.185,fixed policy
+SELFREG,400,7,1.5013,40,20,20,0.6348,0.6908,0.6584,0.789,none,0.420,none,fixed policy,-0.077,fixed policy
+SELFREG,400,8,1.5132,40,20,20,0.5691,0.6094,0.5802,0.663,none,0.205,none,fixed policy,-0.182,fixed policy
+SELFREG,400,9,1.5011,40,20,20,0.6023,0.5773,0.6560,-0.478,none,1.133,none,fixed policy,1.463,fixed policy
+SELFREG,400,10,1.5225,40,20,20,0.5451,0.5984,0.5972,0.930,none,0.774,none,fixed policy,0.399,fixed policy
+SELFREG,400,11,1.4863,40,20,20,0.5463,0.5250,0.5434,-0.290,none,-0.050,none,fixed policy,0.150,fixed policy
+SELFREG,400,12,1.5375,40,20,20,0.5963,0.5846,0.6433,-0.184,none,0.714,none,fixed policy,0.811,fixed policy
+SELFREG,400,13,1.4986,40,20,20,0.6293,0.6619,0.5824,0.522,none,-1.013,none,fixed policy,-1.390,fixed policy
+SELFREG,400,14,1.4864,40,20,20,0.5902,0.6032,0.6142,0.197,none,0.484,none,fixed policy,0.333,fixed policy
+SELFREG,400,15,1.5196,40,20,20,0.6023,0.5586,0.6087,-0.768,none,0.171,none,fixed policy,0.699,fixed policy
+SELFREG,400,16,1.5348,40,20,20,0.6095,0.5605,0.5956,-0.879,none,-0.276,none,fixed policy,0.211,fixed policy
+SELFREG,400,17,1.5149,40,20,20,0.6362,0.5970,0.6038,-0.568,none,-0.643,none,fixed policy,-0.236,fixed policy
+SELFREG,400,18,1.4964,40,20,20,0.6473,0.4879,0.6671,-2.101,reverse,0.342,none,unclassified,1.571,unclassified
+SELFREG,400,19,1.5279,40,20,20,0.6298,0.5686,0.5292,-0.882,none,-1.717,none,fixed policy,-1.102,fixed policy
+SELFREG,800,0,1.5105,40,40,40,0.6283,0.5666,0.6032,-1.316,none,-0.544,none,fixed policy,0.128,fixed policy
+SELFREG,800,1,1.5854,40,40,40,0.5998,0.5499,0.5741,-1.286,none,-0.552,none,fixed policy,-0.018,fixed policy
+SELFREG,800,2,1.5710,40,40,40,0.6060,0.6224,0.5684,0.370,none,-0.902,none,fixed policy,-1.288,fixed policy
+SELFREG,800,3,1.5032,40,40,40,0.6373,0.6329,0.6402,-0.105,none,0.080,none,fixed policy,0.149,fixed policy
+SELFREG,800,4,1.5148,40,40,40,0.5584,0.6324,0.6084,1.457,none,1.048,none,fixed policy,0.311,fixed policy
+SELFREG,800,5,1.5081,40,40,40,0.6191,0.6060,0.6207,-0.291,none,0.029,none,fixed policy,0.177,fixed policy
+SELFREG,800,6,1.5450,40,40,40,0.6177,0.5584,0.6090,-1.397,none,-0.222,none,fixed policy,0.577,fixed policy
+SELFREG,800,7,1.5336,40,40,40,0.6125,0.6102,0.5843,-0.049,none,-0.650,none,fixed policy,-0.667,fixed policy
+SELFREG,800,8,1.4771,40,40,40,0.5552,0.5891,0.6377,0.748,none,1.656,none,fixed policy,1.407,fixed policy
+SELFREG,800,9,1.5177,40,40,40,0.5876,0.5955,0.6184,0.201,none,0.851,none,fixed policy,0.783,fixed policy
+SELFREG,800,10,1.4915,40,40,40,0.5745,0.5277,0.6247,-0.843,none,0.892,none,fixed policy,1.530,fixed policy
+SELFREG,800,11,1.5001,40,40,40,0.6532,0.5998,0.5851,-1.192,none,-1.643,none,fixed policy,-1.075,fixed policy
+SELFREG,800,12,1.4943,40,40,40,0.6037,0.5667,0.6774,-0.940,none,1.767,none,fixed policy,2.353,fixed policy
+SELFREG,800,13,1.5102,40,40,40,0.5932,0.5420,0.6502,-0.993,none,0.956,none,fixed policy,1.602,fixed policy
+SELFREG,800,14,1.5054,40,40,40,0.5708,0.5708,0.5681,-0.001,none,-0.066,none,fixed policy,-0.078,fixed policy
+SELFREG,800,15,1.5836,40,40,40,0.5850,0.5534,0.5649,-0.653,none,-0.444,none,fixed policy,-0.115,fixed policy
+SELFREG,800,16,1.4824,40,40,40,0.6693,0.5058,0.6274,-3.258,reverse,-0.846,none,unclassified,0.862,unclassified
+SELFREG,800,17,1.5347,40,40,40,0.5602,0.6513,0.5932,2.042,none,0.717,none,fixed policy,-0.349,fixed policy
+SELFREG,800,18,1.4933,40,40,40,0.6755,0.5418,0.6065,-2.803,reverse,-1.463,none,unclassified,-0.052,unclassified
+SELFREG,800,19,1.5061,40,40,40,0.5960,0.6399,0.5237,0.852,none,-1.611,none,fixed policy,-2.180,fixed policy
+SELFREG,1600,0,1.4504,40,80,80,0.6200,0.5775,0.6047,-1.280,none,-0.454,none,fixed policy,0.203,fixed policy
+SELFREG,1600,1,1.4901,40,80,80,0.6222,0.6368,0.6298,0.424,none,0.214,none,fixed policy,0.009,fixed policy
+SELFREG,1600,2,1.4832,40,80,80,0.5787,0.6261,0.5662,1.213,none,-0.292,none,fixed policy,-1.148,fixed policy
+SELFREG,1600,3,1.5366,40,80,80,0.6837,0.6006,0.6098,-1.987,none,-1.727,none,fixed policy,-0.994,fixed policy
+SELFREG,1600,4,1.5089,40,80,80,0.5430,0.6445,0.6140,2.130,after-effect,1.521,none,adapted from outside,0.613,adapts itself
+SELFREG,1600,5,1.5797,40,80,80,0.5777,0.6055,0.6111,0.822,none,0.879,none,fixed policy,0.588,fixed policy
+SELFREG,1600,6,1.5612,40,80,80,0.6070,0.5751,0.6149,-0.871,none,0.194,none,fixed policy,0.766,fixed policy
+SELFREG,1600,7,1.5269,40,80,80,0.5949,0.5884,0.5995,-0.188,none,0.140,none,fixed policy,0.302,fixed policy
+SELFREG,1600,8,1.5475,40,80,80,0.5821,0.5969,0.5672,0.355,none,-0.371,none,fixed policy,-0.744,fixed policy
+SELFREG,1600,9,1.5201,40,80,80,0.5494,0.5869,0.6097,0.993,none,1.643,none,fixed policy,1.346,fixed policy
+SELFREG,1600,10,1.5416,40,80,80,0.5967,0.6109,0.5910,0.343,none,-0.161,none,fixed policy,-0.482,fixed policy
+SELFREG,1600,11,1.5377,40,80,80,0.6580,0.6301,0.6071,-0.716,none,-1.350,none,fixed policy,-1.234,fixed policy
+SELFREG,1600,12,1.5327,40,80,80,0.6316,0.5975,0.6213,-0.913,none,-0.274,none,fixed policy,0.235,fixed policy
+SELFREG,1600,13,1.5356,40,80,80,0.6159,0.6273,0.6076,0.327,none,-0.225,none,fixed policy,-0.481,fixed policy
+SELFREG,1600,14,1.5072,40,80,80,0.5982,0.6228,0.5925,0.528,none,-0.121,none,fixed policy,-0.532,fixed policy
+SELFREG,1600,15,1.4676,40,80,80,0.6013,0.6207,0.5872,0.543,none,-0.375,none,fixed policy,-0.752,fixed policy
+SELFREG,1600,16,1.5213,40,80,80,0.5894,0.6074,0.5762,0.454,none,-0.313,none,fixed policy,-0.705,fixed policy
+SELFREG,1600,17,1.5078,40,80,80,0.6037,0.5888,0.5687,-0.403,none,-0.930,none,fixed policy,-0.856,fixed policy
+SELFREG,1600,18,1.5000,40,80,80,0.6184,0.6370,0.5936,0.538,none,-0.726,none,fixed policy,-1.152,fixed policy
+SELFREG,1600,19,1.4962,40,80,80,0.5745,0.6234,0.6071,1.137,none,0.770,none,fixed policy,0.262,fixed policy
+LEARNER,100,0,1.3848,40,5,5,0.4179,0.7182,0.9719,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,1,1.3381,40,5,5,0.3805,1.1280,0.9923,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,2,1.4788,40,5,5,0.3976,0.9808,1.0176,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,3,1.5150,40,5,5,0.4871,0.8592,0.9120,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,4,1.4231,40,5,5,0.3757,1.1008,0.7981,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,5,1.4209,40,5,5,0.4276,0.7926,0.4760,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,6,1.4089,40,5,5,0.4122,0.8256,1.0465,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,7,1.3643,40,5,5,0.3760,0.8140,0.9347,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,8,1.4883,40,5,5,0.4354,0.8656,0.8184,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,9,1.5141,40,5,5,0.3691,0.8553,0.9696,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,10,1.3670,40,5,5,0.5227,0.9288,0.8520,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,11,1.3614,40,5,5,0.3752,0.9399,0.9003,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,12,1.5304,40,5,5,0.4038,0.8121,0.9768,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,13,1.5084,40,5,5,0.4071,0.9244,0.9211,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,14,1.4736,40,5,5,0.3503,0.9130,0.9069,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,15,1.4252,40,5,5,0.4197,0.8608,0.9204,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,16,1.3481,40,5,5,0.4486,0.8956,0.9865,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,17,1.4907,40,5,5,0.4362,0.8781,0.6651,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,18,1.4924,40,5,5,0.4313,0.7875,0.9655,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,100,19,1.3791,40,5,5,0.5106,0.9955,0.9571,NaN,none,NaN,none,unclassified,NaN,unclassified
+LEARNER,200,0,1.4258,40,10,10,0.4402,0.8624,0.8650,6.968,after-effect,6.700,after-effect,adapts itself,3.269,adapts itself
+LEARNER,200,1,1.4624,40,10,10,0.3903,0.8922,0.8351,10.064,after-effect,7.320,after-effect,adapts itself,3.194,adapts itself
+LEARNER,200,2,1.4223,40,10,10,0.4480,0.8643,0.9417,6.076,after-effect,6.282,after-effect,adapts itself,3.766,adapts itself
+LEARNER,200,3,1.3637,40,10,10,0.3930,0.8683,0.9323,6.388,after-effect,6.909,after-effect,adapts itself,3.602,adapts itself
+LEARNER,200,4,1.3762,40,10,10,0.4193,0.8660,0.8940,4.860,after-effect,9.172,after-effect,adapts itself,3.984,adapts itself
+LEARNER,200,5,1.3947,40,10,10,0.3846,0.8711,0.7954,9.949,after-effect,6.808,after-effect,adapts itself,2.745,adapts itself
+LEARNER,200,6,1.4663,40,10,10,0.3427,0.9583,0.7674,8.423,after-effect,7.317,after-effect,adapts itself,1.829,adapts itself
+LEARNER,200,7,1.4792,40,10,10,0.4208,0.9614,0.9049,4.882,after-effect,8.973,after-effect,adapts itself,2.883,adapts itself
+LEARNER,200,8,1.3793,40,10,10,0.4048,0.7899,0.8793,5.293,after-effect,5.338,after-effect,adapts itself,3.100,adapts itself
+LEARNER,200,9,1.3590,40,10,10,0.4338,0.8000,0.8423,7.844,after-effect,8.522,after-effect,adapts itself,4.795,adapts itself
+LEARNER,200,10,1.2568,40,10,10,0.4524,0.9980,0.8959,5.474,after-effect,6.327,after-effect,adapts itself,2.113,adapts itself
+LEARNER,200,11,1.3464,40,10,10,0.4384,0.8594,0.9511,6.234,after-effect,9.954,after-effect,adapts itself,5.507,adapts itself
+LEARNER,200,12,1.3079,40,10,10,0.4042,0.8610,0.6876,8.736,after-effect,2.364,after-effect,adapts itself,0.465,adapts itself
+LEARNER,200,13,1.3702,40,10,10,0.4117,0.8171,0.8450,7.821,after-effect,10.532,after-effect,adapts itself,5.545,adapts itself
+LEARNER,200,14,1.3765,40,10,10,0.4053,0.8499,0.9687,8.516,after-effect,6.453,after-effect,adapts itself,3.935,adapts itself
+LEARNER,200,15,1.3889,40,10,10,0.4336,0.8669,0.9277,6.994,after-effect,6.584,after-effect,adapts itself,3.719,adapts itself
+LEARNER,200,16,1.4649,40,10,10,0.4446,0.8352,0.8128,9.716,after-effect,3.573,after-effect,adapts itself,1.715,adapts itself
+LEARNER,200,17,1.4774,40,10,10,0.3517,0.8692,0.9189,11.357,after-effect,11.525,after-effect,adapts itself,7.465,adapts itself
+LEARNER,200,18,1.4843,40,10,10,0.3970,0.8931,0.7909,10.351,after-effect,3.692,after-effect,adapts itself,1.370,adapts itself
+LEARNER,200,19,1.3947,40,10,10,0.4381,0.7850,0.8910,3.843,after-effect,7.622,after-effect,adapts itself,4.035,adapts itself
+LEARNER,400,0,1.4550,40,20,20,0.3218,0.7800,0.7051,7.947,after-effect,6.335,after-effect,adapts itself,2.634,adapts itself
+LEARNER,400,1,1.4700,40,20,20,0.3697,0.8393,0.9174,7.560,after-effect,11.164,after-effect,adapts itself,6.189,adapts itself
+LEARNER,400,2,1.4271,40,20,20,0.3755,0.7754,0.8667,9.292,after-effect,10.409,after-effect,adapts itself,6.445,adapts itself
+LEARNER,400,3,1.3385,40,20,20,0.3521,0.8303,0.7866,6.976,after-effect,7.200,after-effect,adapts itself,3.102,adapts itself
+LEARNER,400,4,1.4398,40,20,20,0.3792,0.8161,0.7772,9.161,after-effect,10.424,after-effect,adapts itself,5.062,adapts itself
+LEARNER,400,5,1.4036,40,20,20,0.3872,0.8134,0.8766,7.510,after-effect,6.533,after-effect,adapts itself,3.591,adapts itself
+LEARNER,400,6,1.4864,40,20,20,0.4118,0.8385,0.7753,8.873,after-effect,8.835,after-effect,adapts itself,3.811,adapts itself
+LEARNER,400,7,1.4197,40,20,20,0.4159,0.7917,0.9127,7.531,after-effect,6.270,after-effect,adapts itself,3.986,adapts itself
+LEARNER,400,8,1.4702,40,20,20,0.3709,0.7774,0.7987,10.326,after-effect,9.075,after-effect,adapts itself,5.091,adapts itself
+LEARNER,400,9,1.3709,40,20,20,0.3560,0.8302,0.8645,7.318,after-effect,8.952,after-effect,adapts itself,4.716,adapts itself
+LEARNER,400,10,1.3635,40,20,20,0.3954,0.7246,0.7883,6.392,after-effect,8.776,after-effect,adapts itself,5.559,adapts itself
+LEARNER,400,11,1.4262,40,20,20,0.3944,0.8776,0.7743,7.216,after-effect,6.107,after-effect,adapts itself,2.113,adapts itself
+LEARNER,400,12,1.4744,40,20,20,0.4136,0.8239,0.7863,8.583,after-effect,10.349,after-effect,adapts itself,4.368,adapts itself
+LEARNER,400,13,1.4703,40,20,20,0.3589,0.7830,0.7673,7.565,after-effect,8.834,after-effect,adapts itself,4.123,adapts itself
+LEARNER,400,14,1.3193,40,20,20,0.3930,0.7997,0.8472,8.232,after-effect,11.095,after-effect,adapts itself,6.784,adapts itself
+LEARNER,400,15,1.4930,40,20,20,0.4615,0.7873,0.8552,7.207,after-effect,8.490,after-effect,adapts itself,5.228,adapts itself
+LEARNER,400,16,1.4381,40,20,20,0.4167,0.8181,0.7643,7.156,after-effect,8.241,after-effect,adapts itself,3.478,adapts itself
+LEARNER,400,17,1.4064,40,20,20,0.3411,0.8537,0.7761,7.223,after-effect,9.242,after-effect,adapts itself,3.414,adapts itself
+LEARNER,400,18,1.4653,40,20,20,0.4027,0.7507,0.7934,7.824,after-effect,9.765,after-effect,adapts itself,6.043,adapts itself
+LEARNER,400,19,1.4607,40,20,20,0.3920,0.7818,0.8437,8.744,after-effect,10.768,after-effect,adapts itself,6.036,adapts itself
+LEARNER,800,0,1.3582,40,40,40,0.3834,0.7220,0.7416,8.214,after-effect,9.743,after-effect,adapts itself,5.361,adapts itself
+LEARNER,800,1,1.3981,40,40,40,0.4121,0.7802,0.7570,9.508,after-effect,5.541,after-effect,adapts itself,2.737,adapts itself
+LEARNER,800,2,1.3627,40,40,40,0.4163,0.7907,0.7027,9.731,after-effect,5.476,after-effect,adapts itself,2.074,adapts itself
+LEARNER,800,3,1.4099,40,40,40,0.3758,0.7905,0.7888,7.683,after-effect,8.346,after-effect,adapts itself,4.249,adapts itself
+LEARNER,800,4,1.3944,40,40,40,0.3617,0.7880,0.7941,9.196,after-effect,9.744,after-effect,adapts itself,5.198,adapts itself
+LEARNER,800,5,1.4298,40,40,40,0.3804,0.7966,0.7623,9.176,after-effect,8.061,after-effect,adapts itself,3.702,adapts itself
+LEARNER,800,6,1.4549,40,40,40,0.4280,0.7814,0.8228,9.177,after-effect,9.388,after-effect,adapts itself,5.386,adapts itself
+LEARNER,800,7,1.4592,40,40,40,0.3883,0.7593,0.8018,10.045,after-effect,11.023,after-effect,adapts itself,6.083,adapts itself
+LEARNER,800,8,1.5309,40,40,40,0.3884,0.8072,0.7703,9.683,after-effect,8.771,after-effect,adapts itself,4.502,adapts itself
+LEARNER,800,9,1.4502,40,40,40,0.3913,0.7962,0.7737,10.751,after-effect,9.662,after-effect,adapts itself,4.732,adapts itself
+LEARNER,800,10,1.3925,40,40,40,0.3930,0.7271,0.6658,7.594,after-effect,5.522,after-effect,adapts itself,2.245,adapts itself
+LEARNER,800,11,1.4369,40,40,40,0.3843,0.7647,0.7707,8.613,after-effect,8.990,after-effect,adapts itself,4.916,adapts itself
+LEARNER,800,12,1.4428,40,40,40,0.3789,0.7752,0.7707,9.839,after-effect,10.218,after-effect,adapts itself,5.236,adapts itself
+LEARNER,800,13,1.5070,40,40,40,0.3609,0.6520,0.7378,6.753,after-effect,10.446,after-effect,adapts itself,6.361,adapts itself
+LEARNER,800,14,1.4035,40,40,40,0.3836,0.7896,0.7710,9.886,after-effect,10.134,after-effect,adapts itself,4.911,adapts itself
+LEARNER,800,15,1.4162,40,40,40,0.3996,0.8076,0.8239,10.789,after-effect,10.534,after-effect,adapts itself,6.105,adapts itself
+LEARNER,800,16,1.4911,40,40,40,0.3912,0.8328,0.8062,9.932,after-effect,8.395,after-effect,adapts itself,3.887,adapts itself
+LEARNER,800,17,1.4567,40,40,40,0.4175,0.6795,0.7642,5.139,after-effect,7.261,after-effect,adapts itself,4.700,adapts itself
+LEARNER,800,18,1.4124,40,40,40,0.3984,0.7900,0.7032,8.388,after-effect,7.669,after-effect,adapts itself,2.757,adapts itself
+LEARNER,800,19,1.4983,40,40,40,0.4516,0.7300,0.7289,7.070,after-effect,7.001,after-effect,adapts itself,3.827,adapts itself
+LEARNER,1600,0,1.4845,40,80,80,0.4405,0.6684,0.6906,6.996,after-effect,7.312,after-effect,adapts itself,4.493,adapts itself
+LEARNER,1600,1,1.5091,40,80,80,0.3849,0.6256,0.7218,6.034,after-effect,9.333,after-effect,adapts itself,7.466,adapts itself
+LEARNER,1600,2,1.4033,40,80,80,0.3986,0.7368,0.7283,8.978,after-effect,8.139,after-effect,adapts itself,4.814,adapts itself
+LEARNER,1600,3,1.3498,40,80,80,0.4143,0.6768,0.7057,7.092,after-effect,8.512,after-effect,adapts itself,5.925,adapts itself
+LEARNER,1600,4,1.3739,40,80,80,0.3823,0.6931,0.6304,8.121,after-effect,6.649,after-effect,adapts itself,2.672,adapts itself
+LEARNER,1600,5,1.3955,40,80,80,0.3682,0.7165,0.6647,9.590,after-effect,8.385,after-effect,adapts itself,4.324,adapts itself
+LEARNER,1600,6,1.4723,40,80,80,0.4310,0.7388,0.6895,7.350,after-effect,6.623,after-effect,adapts itself,3.502,adapts itself
+LEARNER,1600,7,1.4129,40,80,80,0.4086,0.7110,0.6857,7.781,after-effect,8.381,after-effect,adapts itself,4.011,adapts itself
+LEARNER,1600,8,1.3222,40,80,80,0.4262,0.6824,0.6864,6.328,after-effect,6.494,after-effect,adapts itself,4.078,adapts itself
+LEARNER,1600,9,1.2980,40,80,80,0.3966,0.7012,0.7227,7.287,after-effect,6.996,after-effect,adapts itself,4.626,adapts itself
+LEARNER,1600,10,1.4865,40,80,80,0.3726,0.7213,0.7065,10.144,after-effect,10.621,after-effect,adapts itself,5.438,adapts itself
+LEARNER,1600,11,1.4392,40,80,80,0.3826,0.7232,0.7157,8.691,after-effect,7.989,after-effect,adapts itself,4.647,adapts itself
+LEARNER,1600,12,1.4046,40,80,80,0.4097,0.7102,0.7151,7.654,after-effect,7.723,after-effect,adapts itself,4.717,adapts itself
+LEARNER,1600,13,1.4140,40,80,80,0.3799,0.7023,0.7101,8.632,after-effect,8.634,after-effect,adapts itself,5.319,adapts itself
+LEARNER,1600,14,1.3972,40,80,80,0.4073,0.6825,0.7205,6.820,after-effect,8.593,after-effect,adapts itself,5.909,adapts itself
+LEARNER,1600,15,1.4977,40,80,80,0.4050,0.7326,0.6799,9.088,after-effect,7.379,after-effect,adapts itself,3.562,adapts itself
+LEARNER,1600,16,1.4417,40,80,80,0.3873,0.6756,0.6848,8.948,after-effect,8.722,after-effect,adapts itself,5.228,adapts itself
+LEARNER,1600,17,1.4149,40,80,80,0.4599,0.6774,0.6683,5.489,after-effect,5.929,after-effect,adapts itself,3.596,adapts itself
+LEARNER,1600,18,1.4297,40,80,80,0.3754,0.6773,0.6860,9.045,after-effect,8.409,after-effect,adapts itself,4.793,adapts itself
+LEARNER,1600,19,1.3865,40,80,80,0.4467,0.6730,0.6787,6.099,after-effect,5.816,after-effect,adapts itself,3.724,adapts itself
+ADAPTREG,100,0,1.4907,40,5,5,0.5523,1.4761,1.4108,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,1,1.5382,40,5,5,0.6139,1.3176,1.2081,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,2,1.5606,40,5,5,0.5574,1.4250,1.3202,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,3,1.5265,40,5,5,0.5748,1.3290,1.1250,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,4,1.5235,40,5,5,0.5988,1.3100,1.2690,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,5,1.4967,40,5,5,0.6156,1.2762,1.4511,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,6,1.5255,40,5,5,0.5633,1.4449,1.3806,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,7,1.5160,40,5,5,0.6135,1.3821,1.5067,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,8,1.5441,40,5,5,0.5357,1.3251,1.5126,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,9,1.5214,40,5,5,0.6032,1.3694,1.4202,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,10,1.5521,40,5,5,0.6386,1.3091,1.4920,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,11,1.4843,40,5,5,0.6176,1.3433,1.5019,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,12,1.5041,40,5,5,0.5881,1.3652,1.2675,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,13,1.5551,40,5,5,0.6848,1.3374,1.1716,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,14,1.5032,40,5,5,0.5537,1.5229,1.3393,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,15,1.5475,40,5,5,0.6439,1.2659,1.2628,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,16,1.5554,40,5,5,0.5983,1.3214,1.3119,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,17,1.4686,40,5,5,0.6166,1.4671,1.3866,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,18,1.5266,40,5,5,0.5710,1.4030,1.2167,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,100,19,1.4995,40,5,5,0.5833,1.5264,1.6400,NaN,none,NaN,none,unclassified,NaN,unclassified
+ADAPTREG,200,0,1.4909,40,10,10,0.5629,1.2114,1.3092,8.559,after-effect,13.427,after-effect,adapts itself,7.650,adapts itself
+ADAPTREG,200,1,1.4628,40,10,10,0.5877,1.3897,1.2699,10.276,after-effect,4.665,after-effect,adapts itself,1.882,adapts itself
+ADAPTREG,200,2,1.5268,40,10,10,0.5865,1.4245,1.2577,8.099,after-effect,11.244,after-effect,adapts itself,3.453,adapts itself
+ADAPTREG,200,3,1.5506,40,10,10,0.5813,1.2160,1.2929,13.981,after-effect,10.418,after-effect,adapts itself,5.799,adapts itself
+ADAPTREG,200,4,1.5455,40,10,10,0.5423,1.2542,1.2804,9.979,after-effect,8.856,after-effect,adapts itself,4.572,adapts itself
+ADAPTREG,200,5,1.5582,40,10,10,0.6029,1.3783,1.2517,10.497,after-effect,8.548,after-effect,adapts itself,3.292,adapts itself
+ADAPTREG,200,6,1.5470,40,10,10,0.6116,1.3350,1.3176,8.161,after-effect,9.583,after-effect,adapts itself,4.445,adapts itself
+ADAPTREG,200,7,1.5434,40,10,10,0.6028,1.3614,1.1903,6.553,after-effect,7.742,after-effect,adapts itself,2.285,adapts itself
+ADAPTREG,200,8,1.5194,40,10,10,0.5890,1.3190,1.3651,13.853,after-effect,8.545,after-effect,adapts itself,4.644,adapts itself
+ADAPTREG,200,9,1.4983,40,10,10,0.5688,1.3126,1.2559,15.588,after-effect,6.640,after-effect,adapts itself,3.190,adapts itself
+ADAPTREG,200,10,1.5058,40,10,10,0.5855,1.3985,1.2396,7.181,after-effect,5.188,after-effect,adapts itself,1.834,adapts itself
+ADAPTREG,200,11,1.5266,40,10,10,0.6022,1.3705,1.3892,10.255,after-effect,8.023,after-effect,adapts itself,3.985,adapts itself
+ADAPTREG,200,12,1.5470,40,10,10,0.6360,1.2394,1.2408,8.384,after-effect,6.794,after-effect,adapts itself,3.249,adapts itself
+ADAPTREG,200,13,1.4614,40,10,10,0.6582,1.3399,1.3801,9.847,after-effect,14.627,after-effect,adapts itself,7.265,adapts itself
+ADAPTREG,200,14,1.4812,40,10,10,0.5440,1.2752,1.2927,8.876,after-effect,7.680,after-effect,adapts itself,3.819,adapts itself
+ADAPTREG,200,15,1.4968,40,10,10,0.6251,1.2815,1.3844,8.099,after-effect,10.576,after-effect,adapts itself,5.910,adapts itself
+ADAPTREG,200,16,1.5078,40,10,10,0.6203,1.2635,1.1596,5.505,after-effect,6.962,after-effect,adapts itself,2.450,adapts itself
+ADAPTREG,200,17,1.5222,40,10,10,0.6192,1.3291,1.2785,10.283,after-effect,7.493,after-effect,adapts itself,3.433,adapts itself
+ADAPTREG,200,18,1.5080,40,10,10,0.5700,1.3123,1.2334,9.722,after-effect,10.176,after-effect,adapts itself,4.354,adapts itself
+ADAPTREG,200,19,1.5364,40,10,10,0.5764,1.1309,1.3324,6.465,after-effect,12.930,after-effect,adapts itself,7.659,adapts itself
+ADAPTREG,400,0,1.5297,40,20,20,0.5773,1.2731,1.1820,11.126,after-effect,8.862,after-effect,adapts itself,3.616,adapts itself
+ADAPTREG,400,1,1.5400,40,20,20,0.6069,1.2402,1.1785,11.103,after-effect,9.048,after-effect,adapts itself,4.009,adapts itself
+ADAPTREG,400,2,1.5025,40,20,20,0.6112,1.2776,1.2401,12.305,after-effect,9.282,after-effect,adapts itself,4.593,adapts itself
+ADAPTREG,400,3,1.5134,40,20,20,0.6268,1.2095,1.2085,9.789,after-effect,10.931,after-effect,adapts itself,5.434,adapts itself
+ADAPTREG,400,4,1.4984,40,20,20,0.6185,1.1878,1.2170,7.854,after-effect,8.656,after-effect,adapts itself,4.261,adapts itself
+ADAPTREG,400,5,1.5569,40,20,20,0.5726,1.1602,1.2006,11.423,after-effect,12.136,after-effect,adapts itself,7.572,adapts itself
+ADAPTREG,400,6,1.5407,40,20,20,0.5755,1.1701,1.2515,9.020,after-effect,10.056,after-effect,adapts itself,5.574,adapts itself
+ADAPTREG,400,7,1.5042,40,20,20,0.6366,1.3537,1.3545,9.239,after-effect,9.071,after-effect,adapts itself,4.424,adapts itself
+ADAPTREG,400,8,1.5162,40,20,20,0.5622,1.1191,1.1729,8.863,after-effect,10.165,after-effect,adapts itself,5.869,adapts itself
+ADAPTREG,400,9,1.5008,40,20,20,0.6113,1.1316,1.2576,8.479,after-effect,11.479,after-effect,adapts itself,6.801,adapts itself
+ADAPTREG,400,10,1.5249,40,20,20,0.5501,1.1983,1.2218,9.998,after-effect,10.595,after-effect,adapts itself,5.634,adapts itself
+ADAPTREG,400,11,1.4899,40,20,20,0.5435,1.2414,1.1966,11.157,after-effect,9.800,after-effect,adapts itself,5.194,adapts itself
+ADAPTREG,400,12,1.5368,40,20,20,0.5986,1.2502,1.2489,12.323,after-effect,11.716,after-effect,adapts itself,6.272,adapts itself
+ADAPTREG,400,13,1.5080,40,20,20,0.6145,1.3041,1.2329,10.205,after-effect,10.040,after-effect,adapts itself,4.378,adapts itself
+ADAPTREG,400,14,1.4919,40,20,20,0.5899,1.2554,1.1946,9.983,after-effect,11.955,after-effect,adapts itself,5.065,adapts itself
+ADAPTREG,400,15,1.5207,40,20,20,0.6069,1.2046,1.2442,9.125,after-effect,14.133,after-effect,adapts itself,6.739,adapts itself
+ADAPTREG,400,16,1.5349,40,20,20,0.6054,1.1729,1.1627,9.023,after-effect,9.688,after-effect,adapts itself,4.627,adapts itself
+ADAPTREG,400,17,1.5149,40,20,20,0.6379,1.1968,1.1801,7.687,after-effect,8.687,after-effect,adapts itself,3.935,adapts itself
+ADAPTREG,400,18,1.4975,40,20,20,0.6501,1.0485,1.2809,4.389,after-effect,13.499,after-effect,adapts itself,7.355,adapts itself
+ADAPTREG,400,19,1.5277,40,20,20,0.6393,1.1742,1.2331,7.504,after-effect,13.269,after-effect,adapts itself,6.349,adapts itself
+ADAPTREG,800,0,1.5058,40,40,40,0.6388,1.0971,1.1237,7.688,after-effect,9.236,after-effect,adapts itself,4.676,adapts itself
+ADAPTREG,800,1,1.5693,40,40,40,0.6019,1.1094,1.1029,11.616,after-effect,9.573,after-effect,adapts itself,4.936,adapts itself
+ADAPTREG,800,2,1.5713,40,40,40,0.6081,1.1536,1.0998,12.012,after-effect,9.296,after-effect,adapts itself,4.537,adapts itself
+ADAPTREG,800,3,1.5059,40,40,40,0.6459,1.1800,1.1990,11.022,after-effect,12.047,after-effect,adapts itself,6.247,adapts itself
+ADAPTREG,800,4,1.5087,40,40,40,0.5594,1.1571,1.1237,10.176,after-effect,11.271,after-effect,adapts itself,5.693,adapts itself
+ADAPTREG,800,5,1.5111,40,40,40,0.6108,1.1433,1.1188,9.992,after-effect,8.702,after-effect,adapts itself,4.595,adapts itself
+ADAPTREG,800,6,1.5484,40,40,40,0.6128,1.0826,1.1137,9.694,after-effect,11.259,after-effect,adapts itself,6.155,adapts itself
+ADAPTREG,800,7,1.5347,40,40,40,0.6047,1.1277,1.1892,9.224,after-effect,11.254,after-effect,adapts itself,6.200,adapts itself
+ADAPTREG,800,8,1.4793,40,40,40,0.5380,1.1762,1.1683,12.632,after-effect,12.868,after-effect,adapts itself,6.638,adapts itself
+ADAPTREG,800,9,1.5194,40,40,40,0.5891,1.1026,1.1459,12.971,after-effect,13.079,after-effect,adapts itself,7.337,adapts itself
+ADAPTREG,800,10,1.4936,40,40,40,0.5656,1.1182,1.0905,8.087,after-effect,8.630,after-effect,adapts itself,4.363,adapts itself
+ADAPTREG,800,11,1.4983,40,40,40,0.6518,1.1394,1.1205,9.790,after-effect,10.215,after-effect,adapts itself,5.059,adapts itself
+ADAPTREG,800,12,1.4950,40,40,40,0.5988,1.1583,1.2480,12.673,after-effect,15.338,after-effect,adapts itself,9.027,adapts itself
+ADAPTREG,800,13,1.5085,40,40,40,0.5915,1.0790,1.2052,7.863,after-effect,9.078,after-effect,adapts itself,5.884,adapts itself
+ADAPTREG,800,14,1.5058,40,40,40,0.5676,1.1571,1.1219,10.323,after-effect,11.271,after-effect,adapts itself,5.802,adapts itself
+ADAPTREG,800,15,1.5833,40,40,40,0.5846,1.0803,1.1085,10.180,after-effect,10.039,after-effect,adapts itself,6.092,adapts itself
+ADAPTREG,800,16,1.4874,40,40,40,0.6897,1.0781,1.1560,7.240,after-effect,7.727,after-effect,adapts itself,4.676,adapts itself
+ADAPTREG,800,17,1.5345,40,40,40,0.5573,1.1778,1.1331,12.451,after-effect,11.319,after-effect,adapts itself,6.144,adapts itself
+ADAPTREG,800,18,1.4897,40,40,40,0.7023,1.0866,1.1719,7.036,after-effect,9.117,after-effect,adapts itself,5.906,adapts itself
+ADAPTREG,800,19,1.5049,40,40,40,0.5903,1.1598,1.0588,9.910,after-effect,9.427,after-effect,adapts itself,3.694,adapts itself
+ADAPTREG,1600,0,1.4504,40,80,80,0.6164,1.0354,1.0740,11.095,after-effect,10.758,after-effect,adapts itself,6.197,adapts itself
+ADAPTREG,1600,1,1.4874,40,80,80,0.6218,1.0790,1.0845,11.552,after-effect,10.899,after-effect,adapts itself,6.146,adapts itself
+ADAPTREG,1600,2,1.4742,40,80,80,0.5832,1.1002,1.0563,11.610,after-effect,10.413,after-effect,adapts itself,5.914,adapts itself
+ADAPTREG,1600,3,1.5362,40,80,80,0.6817,1.0476,1.0533,8.010,after-effect,7.978,after-effect,adapts itself,4.921,adapts itself
+ADAPTREG,1600,4,1.5106,40,80,80,0.5345,1.1056,1.0929,11.667,after-effect,11.335,after-effect,adapts itself,7.339,adapts itself
+ADAPTREG,1600,5,1.5708,40,80,80,0.5802,1.0497,1.0804,12.741,after-effect,11.270,after-effect,adapts itself,6.515,adapts itself
+ADAPTREG,1600,6,1.5560,40,80,80,0.6151,1.0753,1.0681,10.813,after-effect,9.852,after-effect,adapts itself,5.684,adapts itself
+ADAPTREG,1600,7,1.5231,40,80,80,0.6003,1.0622,1.0675,10.790,after-effect,11.869,after-effect,adapts itself,6.527,adapts itself
+ADAPTREG,1600,8,1.5466,40,80,80,0.5846,1.0753,1.0029,10.116,after-effect,9.159,after-effect,adapts itself,4.442,adapts itself
+ADAPTREG,1600,9,1.5201,40,80,80,0.5430,1.0565,1.0864,12.390,after-effect,13.797,after-effect,adapts itself,8.208,adapts itself
+ADAPTREG,1600,10,1.5391,40,80,80,0.5953,1.0204,1.0728,9.325,after-effect,11.959,after-effect,adapts itself,7.954,adapts itself
+ADAPTREG,1600,11,1.5411,40,80,80,0.6663,1.0794,1.0556,9.430,after-effect,9.486,after-effect,adapts itself,5.148,adapts itself
+ADAPTREG,1600,12,1.5328,40,80,80,0.6330,1.0847,1.1026,10.464,after-effect,11.621,after-effect,adapts itself,7.048,adapts itself
+ADAPTREG,1600,13,1.5360,40,80,80,0.6102,1.0646,1.0488,11.159,after-effect,10.482,after-effect,adapts itself,5.795,adapts itself
+ADAPTREG,1600,14,1.5055,40,80,80,0.6051,1.0839,1.0741,9.358,after-effect,9.498,after-effect,adapts itself,5.945,adapts itself
+ADAPTREG,1600,15,1.4658,40,80,80,0.6043,1.0726,1.0442,11.888,after-effect,10.507,after-effect,adapts itself,5.495,adapts itself
+ADAPTREG,1600,16,1.5204,40,80,80,0.5878,1.0480,1.0024,10.150,after-effect,8.859,after-effect,adapts itself,4.721,adapts itself
+ADAPTREG,1600,17,1.5023,40,80,80,0.6029,1.0163,1.0498,10.403,after-effect,10.458,after-effect,adapts itself,6.234,adapts itself
+ADAPTREG,1600,18,1.5005,40,80,80,0.6350,1.0987,1.0513,11.867,after-effect,11.593,after-effect,adapts itself,5.600,adapts itself
+ADAPTREG,1600,19,1.5009,40,80,80,0.5531,1.0818,1.0463,11.663,after-effect,10.637,after-effect,adapts itself,6.109,adapts itself
+COACH,100,0,1.3848,40,5,5,0.4179,0.7306,0.6731,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,1,1.3381,40,5,5,0.3805,1.1452,0.4657,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,2,1.4788,40,5,5,0.3976,0.9964,0.3974,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,3,1.5150,40,5,5,0.4871,0.8798,0.3916,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,4,1.4231,40,5,5,0.3757,1.1091,0.2370,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,5,1.4209,40,5,5,0.4276,0.7993,0.1541,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,6,1.4089,40,5,5,0.4122,0.8451,0.5438,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,7,1.3643,40,5,5,0.3760,0.8232,0.4770,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,8,1.4883,40,5,5,0.4354,0.8762,0.2583,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,9,1.5141,40,5,5,0.3691,0.8732,0.4704,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,10,1.3670,40,5,5,0.5227,0.9358,0.4914,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,11,1.3614,40,5,5,0.3752,0.9573,0.3315,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,12,1.5304,40,5,5,0.4038,0.8451,0.4519,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,13,1.5084,40,5,5,0.4071,0.9358,0.3932,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,14,1.4736,40,5,5,0.3503,0.9308,0.3770,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,15,1.4252,40,5,5,0.4197,0.8710,0.4820,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,16,1.3481,40,5,5,0.4486,0.9139,0.4989,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,17,1.4907,40,5,5,0.4362,0.8781,0.0250,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,18,1.4924,40,5,5,0.4313,0.8006,0.4523,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,100,19,1.3791,40,5,5,0.5106,1.0071,0.4476,NaN,none,NaN,none,unclassified,NaN,unclassified
+COACH,200,0,1.4258,40,10,10,0.4402,0.8784,0.4271,7.271,after-effect,-0.196,none,adapted from outside,-3.398,adapted from outside
+COACH,200,1,1.4624,40,10,10,0.3903,0.9158,0.3757,10.725,after-effect,-0.218,none,adapted from outside,-4.152,adapted from outside
+COACH,200,2,1.4223,40,10,10,0.4480,0.8884,0.4939,6.512,after-effect,0.423,none,adapted from outside,-1.637,adapted from outside
+COACH,200,3,1.3637,40,10,10,0.3930,0.8834,0.4175,6.735,after-effect,0.394,none,adapted from outside,-3.214,adapted from outside
+COACH,200,4,1.3762,40,10,10,0.4193,0.8783,0.4599,4.946,after-effect,0.750,none,adapted from outside,-2.887,adapted from outside
+COACH,200,5,1.3947,40,10,10,0.3846,0.8791,0.3248,10.152,after-effect,-0.776,none,adapted from outside,-3.961,adapted from outside
+COACH,200,6,1.4663,40,10,10,0.3427,0.9759,0.3043,8.399,after-effect,-0.714,none,adapted from outside,-5.845,adapted from outside
+COACH,200,7,1.4792,40,10,10,0.4208,0.9845,0.4417,5.086,after-effect,0.345,none,adapted from outside,-3.298,adapted from outside
+COACH,200,8,1.3793,40,10,10,0.4048,0.7990,0.4986,5.470,after-effect,0.767,none,adapted from outside,-0.836,adapted from outside
+COACH,200,9,1.3590,40,10,10,0.4338,0.8174,0.3947,8.188,after-effect,-0.954,none,adapted from outside,-5.786,adapted from outside
+COACH,200,10,1.2568,40,10,10,0.4524,1.0138,0.4095,5.747,after-effect,-0.442,none,adapted from outside,-3.097,adapted from outside
+COACH,200,11,1.3464,40,10,10,0.4384,0.8715,0.4919,6.504,after-effect,0.865,none,adapted from outside,-2.532,adapted from outside
+COACH,200,12,1.3079,40,10,10,0.4042,0.8684,0.2169,8.955,after-effect,-1.518,none,adapted from outside,-3.443,adapted from outside
+COACH,200,13,1.3702,40,10,10,0.4117,0.8320,0.4147,8.222,after-effect,0.059,none,adapted from outside,-3.990,adapted from outside
+COACH,200,14,1.3765,40,10,10,0.4053,0.8681,0.5264,9.070,after-effect,0.944,none,adapted from outside,-0.863,adapted from outside
+COACH,200,15,1.3889,40,10,10,0.4336,0.8817,0.5726,7.189,after-effect,2.081,after-effect,adapts itself,-1.282,adapted from outside
+COACH,200,16,1.4649,40,10,10,0.4446,0.8556,0.3319,10.535,after-effect,-0.945,none,adapted from outside,-2.714,adapted from outside
+COACH,200,17,1.4774,40,10,10,0.3517,0.8912,0.4499,12.305,after-effect,1.766,none,adapted from outside,-3.548,adapted from outside
+COACH,200,18,1.4843,40,10,10,0.3970,0.9101,0.3039,10.622,after-effect,-0.653,none,adapted from outside,-2.454,adapted from outside
+COACH,200,19,1.3947,40,10,10,0.4381,0.7992,0.5396,3.976,after-effect,1.619,none,adapted from outside,-1.095,adapted from outside
+COACH,400,0,1.4550,40,20,20,0.3218,0.7896,0.2945,8.117,after-effect,-0.369,none,adapted from outside,-3.609,adapted from outside
+COACH,400,1,1.4700,40,20,20,0.3697,0.8656,0.3938,7.996,after-effect,0.602,none,adapted from outside,-5.353,adapted from outside
+COACH,400,2,1.4271,40,20,20,0.3755,0.8032,0.4465,10.082,after-effect,1.513,none,adapted from outside,-3.193,adapted from outside
+COACH,400,3,1.3385,40,20,20,0.3521,0.8468,0.4132,7.158,after-effect,1.123,none,adapted from outside,-3.242,adapted from outside
+COACH,400,4,1.4398,40,20,20,0.3792,0.8316,0.3575,9.562,after-effect,-0.484,none,adapted from outside,-5.848,adapted from outside
+COACH,400,5,1.4036,40,20,20,0.3872,0.8318,0.5060,7.837,after-effect,1.320,none,adapted from outside,-1.129,adapted from outside
+COACH,400,6,1.4864,40,20,20,0.4118,0.8589,0.3758,9.341,after-effect,-0.764,none,adapted from outside,-5.701,adapted from outside
+COACH,400,7,1.4197,40,20,20,0.4159,0.8155,0.4849,8.036,after-effect,0.906,none,adapted from outside,-1.759,adapted from outside
+COACH,400,8,1.4702,40,20,20,0.3709,0.7934,0.3830,10.817,after-effect,0.263,none,adapted from outside,-4.676,adapted from outside
+COACH,400,9,1.3709,40,20,20,0.3560,0.8564,0.4255,7.673,after-effect,1.252,none,adapted from outside,-3.200,adapted from outside
+COACH,400,10,1.3635,40,20,20,0.3954,0.7372,0.4013,6.661,after-effect,0.113,none,adapted from outside,-3.399,adapted from outside
+COACH,400,11,1.4262,40,20,20,0.3944,0.9036,0.3384,7.637,after-effect,-0.856,none,adapted from outside,-4.537,adapted from outside
+COACH,400,12,1.4744,40,20,20,0.4136,0.8462,0.3769,9.074,after-effect,-1.026,none,adapted from outside,-6.638,adapted from outside
+COACH,400,13,1.4703,40,20,20,0.3589,0.8060,0.3201,7.926,after-effect,-0.761,none,adapted from outside,-5.011,adapted from outside
+COACH,400,14,1.3193,40,20,20,0.3930,0.8231,0.4193,8.707,after-effect,0.570,none,adapted from outside,-4.415,adapted from outside
+COACH,400,15,1.4930,40,20,20,0.4615,0.8154,0.4540,7.900,after-effect,-0.171,none,adapted from outside,-4.431,adapted from outside
+COACH,400,16,1.4381,40,20,20,0.4167,0.8374,0.3576,7.577,after-effect,-1.403,none,adapted from outside,-6.408,adapted from outside
+COACH,400,17,1.4064,40,20,20,0.3411,0.8694,0.3734,7.458,after-effect,0.693,none,adapted from outside,-4.472,adapted from outside
+COACH,400,18,1.4653,40,20,20,0.4027,0.7676,0.3891,8.208,after-effect,-0.318,none,adapted from outside,-5.065,adapted from outside
+COACH,400,19,1.4607,40,20,20,0.3920,0.8013,0.4352,9.227,after-effect,0.870,none,adapted from outside,-3.224,adapted from outside
+COACH,800,0,1.3582,40,40,40,0.3834,0.7383,0.3973,8.604,after-effect,0.437,none,adapted from outside,-5.441,adapted from outside
+COACH,800,1,1.3981,40,40,40,0.4121,0.8039,0.3944,10.166,after-effect,-0.308,none,adapted from outside,-3.971,adapted from outside
+COACH,800,2,1.3627,40,40,40,0.4163,0.8046,0.3610,10.102,after-effect,-1.022,none,adapted from outside,-5.014,adapted from outside
+COACH,800,3,1.4099,40,40,40,0.3758,0.8149,0.4072,8.115,after-effect,0.753,none,adapted from outside,-4.654,adapted from outside
+COACH,800,4,1.3944,40,40,40,0.3617,0.8120,0.4099,9.668,after-effect,1.064,none,adapted from outside,-4.092,adapted from outside
+COACH,800,5,1.4298,40,40,40,0.3804,0.8129,0.3805,9.519,after-effect,0.004,none,adapted from outside,-4.682,adapted from outside
+COACH,800,6,1.4549,40,40,40,0.4280,0.8023,0.4476,9.828,after-effect,0.428,none,adapted from outside,-3.797,adapted from outside
+COACH,800,7,1.4592,40,40,40,0.3883,0.7845,0.4365,10.672,after-effect,1.340,none,adapted from outside,-4.166,adapted from outside
+COACH,800,8,1.5309,40,40,40,0.3884,0.8338,0.3818,10.300,after-effect,-0.154,none,adapted from outside,-6.074,adapted from outside
+COACH,800,9,1.4502,40,40,40,0.3913,0.8126,0.4062,11.267,after-effect,0.334,none,adapted from outside,-4.528,adapted from outside
+COACH,800,10,1.3925,40,40,40,0.3930,0.7443,0.3023,7.975,after-effect,-1.734,none,adapted from outside,-5.312,adapted from outside
+COACH,800,11,1.4369,40,40,40,0.3843,0.7853,0.4298,9.077,after-effect,1.043,none,adapted from outside,-3.822,adapted from outside
+COACH,800,12,1.4428,40,40,40,0.3789,0.7950,0.4379,10.313,after-effect,1.696,none,adapted from outside,-4.472,adapted from outside
+COACH,800,13,1.5070,40,40,40,0.3609,0.6679,0.4241,7.096,after-effect,1.793,none,adapted from outside,-2.538,adapted from outside
+COACH,800,14,1.4035,40,40,40,0.3836,0.8085,0.4117,10.232,after-effect,0.731,none,adapted from outside,-4.871,adapted from outside
+COACH,800,15,1.4162,40,40,40,0.3996,0.8318,0.4451,11.436,after-effect,1.248,none,adapted from outside,-5.371,adapted from outside
+COACH,800,16,1.4911,40,40,40,0.3912,0.8540,0.4109,10.495,after-effect,0.399,none,adapted from outside,-4.260,adapted from outside
+COACH,800,17,1.4567,40,40,40,0.4175,0.6955,0.4347,5.431,after-effect,0.367,none,adapted from outside,-2.713,adapted from outside
+COACH,800,18,1.4124,40,40,40,0.3984,0.8075,0.3665,8.746,after-effect,-0.961,none,adapted from outside,-7.188,adapted from outside
+COACH,800,19,1.4983,40,40,40,0.4516,0.7472,0.3752,7.541,after-effect,-1.878,none,adapted from outside,-6.028,adapted from outside
+COACH,1600,0,1.4845,40,80,80,0.4405,0.6884,0.4111,7.583,after-effect,-0.922,none,adapted from outside,-5.526,adapted from outside
+COACH,1600,1,1.5091,40,80,80,0.3849,0.6451,0.4394,6.503,after-effect,1.494,none,adapted from outside,-2.562,adapted from outside
+COACH,1600,2,1.4033,40,80,80,0.3986,0.7583,0.4038,9.516,after-effect,0.126,none,adapted from outside,-5.179,adapted from outside
+COACH,1600,3,1.3498,40,80,80,0.4143,0.6955,0.4131,7.625,after-effect,-0.036,none,adapted from outside,-5.404,adapted from outside
+COACH,1600,4,1.3739,40,80,80,0.3823,0.7090,0.3385,8.513,after-effect,-1.211,none,adapted from outside,-6.187,adapted from outside
+COACH,1600,5,1.3955,40,80,80,0.3682,0.7325,0.3902,10.008,after-effect,0.646,none,adapted from outside,-6.000,adapted from outside
+COACH,1600,6,1.4723,40,80,80,0.4310,0.7610,0.4014,7.836,after-effect,-0.795,none,adapted from outside,-7.078,adapted from outside
+COACH,1600,7,1.4129,40,80,80,0.4086,0.7258,0.3973,8.139,after-effect,-0.354,none,adapted from outside,-5.656,adapted from outside
+COACH,1600,8,1.3222,40,80,80,0.4262,0.6987,0.4076,6.710,after-effect,-0.478,none,adapted from outside,-4.988,adapted from outside
+COACH,1600,9,1.2980,40,80,80,0.3966,0.7225,0.4143,7.763,after-effect,0.382,none,adapted from outside,-3.870,adapted from outside
+COACH,1600,10,1.4865,40,80,80,0.3726,0.7410,0.4014,10.690,after-effect,0.926,none,adapted from outside,-5.377,adapted from outside
+COACH,1600,11,1.4392,40,80,80,0.3826,0.7451,0.4072,9.216,after-effect,0.606,none,adapted from outside,-4.650,adapted from outside
+COACH,1600,12,1.4046,40,80,80,0.4097,0.7293,0.4008,8.147,after-effect,-0.226,none,adapted from outside,-5.173,adapted from outside
+COACH,1600,13,1.4140,40,80,80,0.3799,0.7203,0.4109,9.087,after-effect,0.838,none,adapted from outside,-4.596,adapted from outside
+COACH,1600,14,1.3972,40,80,80,0.4073,0.6993,0.4244,7.220,after-effect,0.461,none,adapted from outside,-4.228,adapted from outside
+COACH,1600,15,1.4977,40,80,80,0.4050,0.7523,0.3885,9.589,after-effect,-0.447,none,adapted from outside,-6.180,adapted from outside
+COACH,1600,16,1.4417,40,80,80,0.3873,0.6974,0.3956,9.631,after-effect,0.238,none,adapted from outside,-4.843,adapted from outside
+COACH,1600,17,1.4149,40,80,80,0.4599,0.6919,0.3994,5.837,after-effect,-1.731,none,adapted from outside,-6.421,adapted from outside
+COACH,1600,18,1.4297,40,80,80,0.3754,0.6964,0.3754,9.578,after-effect,0.001,none,adapted from outside,-5.130,adapted from outside
+COACH,1600,19,1.3865,40,80,80,0.4467,0.6944,0.3688,6.679,after-effect,-2.106,reverse,unclassified,-7.144,adapted from outside

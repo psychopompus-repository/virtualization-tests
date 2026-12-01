@@ -1,0 +1,95 @@
+﻿
+===== Target size G = 0.6 =====
+V2b-2: hidden memory from the longer past, M_W = I(y_t ; mean y_{t-2..t-21} | y_{t-1}); compensation K as in V2b. Same data as V2b.
+Columns: correct | M_W flagged | median M_W | median K | labels (goal,mood,regulated,passive,unc)
+GOAL (expected goal)
+  N=   50 |  1/20 | M_W flag  1 | M_W=0.0352 | K=1.08 | (1,0,16,0,3)
+  N=  100 |  0/20 | M_W flag  0 | M_W=0.0192 | K=0.93 | (0,0,20,0,0)
+  N=  200 |  1/20 | M_W flag  1 | M_W=0.0057 | K=0.90 | (1,0,19,0,0)
+  N=  400 |  0/20 | M_W flag  0 | M_W=-0.0029 | K=0.91 | (0,0,20,0,0)
+  N=  800 |  1/20 | M_W flag  1 | M_W=-0.0058 | K=0.94 | (1,0,19,0,0)
+  N= 1600 |  1/20 | M_W flag  1 | M_W=0.0054 | K=0.94 | (1,0,19,0,0)
+MOOD (expected mood)
+  N=   50 |  2/20 | M_W flag  2 | M_W=0.0280 | K=0.06 | (0,2,3,12,3)
+  N=  100 |  0/20 | M_W flag  0 | M_W=0.0051 | K=0.02 | (0,0,1,15,4)
+  N=  200 |  0/20 | M_W flag  0 | M_W=0.0027 | K=-0.01 | (0,0,0,16,4)
+  N=  400 |  0/20 | M_W flag  1 | M_W=0.0216 | K=0.04 | (0,0,0,18,2)
+  N=  800 |  1/20 | M_W flag  1 | M_W=0.0020 | K=0.01 | (0,1,0,19,0)
+  N= 1600 |  1/20 | M_W flag  1 | M_W=0.0005 | K=-0.02 | (0,1,0,19,0)
+SPRING (expected regulated)
+  N=   50 | 16/20 | M_W flag  2 | M_W=0.0219 | K=0.88 | (2,0,16,0,2)
+  N=  100 | 18/20 | M_W flag  1 | M_W=-0.0034 | K=0.88 | (1,0,18,0,1)
+  N=  200 | 20/20 | M_W flag  0 | M_W=-0.0053 | K=0.96 | (0,0,20,0,0)
+  N=  400 | 20/20 | M_W flag  0 | M_W=-0.0125 | K=0.92 | (0,0,20,0,0)
+  N=  800 | 20/20 | M_W flag  0 | M_W=0.0116 | K=0.88 | (0,0,20,0,0)
+  N= 1600 | 20/20 | M_W flag  0 | M_W=-0.0011 | K=0.92 | (0,0,20,0,0)
+DEVICE (expected passive)
+  N=   50 | 14/20 | M_W flag  0 | M_W=-0.0208 | K=0.08 | (0,0,0,14,6)
+  N=  100 | 14/20 | M_W flag  0 | M_W=-0.0067 | K=0.11 | (0,0,1,14,5)
+  N=  200 | 17/20 | M_W flag  0 | M_W=0.0098 | K=0.02 | (0,0,1,17,2)
+  N=  400 | 17/20 | M_W flag  1 | M_W=0.0144 | K=0.07 | (0,1,0,17,2)
+  N=  800 | 19/20 | M_W flag  1 | M_W=0.0044 | K=0.00 | (0,1,0,19,0)
+  N= 1600 | 19/20 | M_W flag  1 | M_W=0.0002 | K=0.01 | (0,1,0,19,0)
+
+Scoring against virtualization2b2_predictions.md:
+  C3 GOAL N=800: M_W flagged 1/20 (<= 5) PASS
+  C3 GOAL N=1600: M_W flagged 1/20 (<= 5) PASS
+  C3 MOOD N=800: M_W flagged 1/20 (<= 5) PASS
+  C3 MOOD N=1600: M_W flagged 1/20 (<= 5) PASS
+  C4 SPRING N=800: M_W flagged 0/20 (<= 3) PASS
+  C4 SPRING N=1600: M_W flagged 0/20 (<= 3) PASS
+  C4 DEVICE N=800: M_W flagged 1/20 (<= 3) PASS
+  C4 DEVICE N=1600: M_W flagged 1/20 (<= 3) PASS
+  C5 GOAL N=1600: 'goal' 1/20 (<= 5) PASS
+  C5 MOOD N=1600: 'mood' 1/20 (<= 5) PASS
+  C5 SPRING N=1600: 'regulated' 20/20 (>= 18) PASS
+  C5 DEVICE N=1600: 'passive' 19/20 (>= 18) PASS
+  C6 |median M_W GOAL - MOOD| at 1600 = 0.0049 (< 0.02) PASS
+
+===== Target size G = 1.5 =====
+V2b-2: hidden memory from the longer past, M_W = I(y_t ; mean y_{t-2..t-21} | y_{t-1}); compensation K as in V2b. Same data as V2b.
+Columns: correct | M_W flagged | median M_W | median K | labels (goal,mood,regulated,passive,unc)
+GOAL (expected goal)
+  N=   50 |  0/20 | M_W flag  0 | M_W=0.0159 | K=1.03 | (0,0,17,0,3)
+  N=  100 |  1/20 | M_W flag  1 | M_W=0.0398 | K=0.92 | (1,0,17,0,2)
+  N=  200 |  0/20 | M_W flag  0 | M_W=0.0188 | K=0.91 | (0,0,20,0,0)
+  N=  400 |  1/20 | M_W flag  1 | M_W=-0.0055 | K=0.92 | (1,0,19,0,0)
+  N=  800 |  1/20 | M_W flag  1 | M_W=0.0012 | K=0.94 | (1,0,19,0,0)
+  N= 1600 |  1/20 | M_W flag  1 | M_W=0.0050 | K=0.94 | (1,0,19,0,0)
+MOOD (expected mood)
+  N=   50 |  1/20 | M_W flag  3 | M_W=0.0149 | K=0.02 | (0,1,3,13,3)
+  N=  100 |  0/20 | M_W flag  0 | M_W=0.0161 | K=0.02 | (0,0,2,16,2)
+  N=  200 |  1/20 | M_W flag  1 | M_W=0.0056 | K=-0.04 | (0,1,0,14,5)
+  N=  400 |  2/20 | M_W flag  2 | M_W=0.0090 | K=0.04 | (0,2,0,16,2)
+  N=  800 |  2/20 | M_W flag  2 | M_W=0.0095 | K=0.00 | (0,2,0,18,0)
+  N= 1600 |  0/20 | M_W flag  0 | M_W=0.0003 | K=0.00 | (0,0,0,20,0)
+SPRING (expected regulated)
+  N=   50 | 16/20 | M_W flag  2 | M_W=0.0219 | K=0.88 | (2,0,16,0,2)
+  N=  100 | 18/20 | M_W flag  1 | M_W=-0.0034 | K=0.88 | (1,0,18,0,1)
+  N=  200 | 20/20 | M_W flag  0 | M_W=-0.0053 | K=0.96 | (0,0,20,0,0)
+  N=  400 | 20/20 | M_W flag  0 | M_W=-0.0125 | K=0.92 | (0,0,20,0,0)
+  N=  800 | 20/20 | M_W flag  0 | M_W=0.0116 | K=0.88 | (0,0,20,0,0)
+  N= 1600 | 20/20 | M_W flag  0 | M_W=-0.0011 | K=0.92 | (0,0,20,0,0)
+DEVICE (expected passive)
+  N=   50 | 14/20 | M_W flag  0 | M_W=-0.0208 | K=0.08 | (0,0,0,14,6)
+  N=  100 | 14/20 | M_W flag  0 | M_W=-0.0067 | K=0.11 | (0,0,1,14,5)
+  N=  200 | 17/20 | M_W flag  0 | M_W=0.0098 | K=0.02 | (0,0,1,17,2)
+  N=  400 | 17/20 | M_W flag  1 | M_W=0.0144 | K=0.07 | (0,1,0,17,2)
+  N=  800 | 19/20 | M_W flag  1 | M_W=0.0044 | K=0.00 | (0,1,0,19,0)
+  N= 1600 | 19/20 | M_W flag  1 | M_W=0.0002 | K=0.01 | (0,1,0,19,0)
+
+Scoring against virtualization2b2_predictions.md:
+  C3 GOAL N=800: M_W flagged 1/20 (<= 5) PASS
+  C3 GOAL N=1600: M_W flagged 1/20 (<= 5) PASS
+  C3 MOOD N=800: M_W flagged 2/20 (<= 5) PASS
+  C3 MOOD N=1600: M_W flagged 0/20 (<= 5) PASS
+  C4 SPRING N=800: M_W flagged 0/20 (<= 3) PASS
+  C4 SPRING N=1600: M_W flagged 0/20 (<= 3) PASS
+  C4 DEVICE N=800: M_W flagged 1/20 (<= 3) PASS
+  C4 DEVICE N=1600: M_W flagged 1/20 (<= 3) PASS
+  C5 GOAL N=1600: 'goal' 1/20 (<= 5) PASS
+  C5 MOOD N=1600: 'mood' 0/20 (<= 5) PASS
+  C5 SPRING N=1600: 'regulated' 20/20 (>= 18) PASS
+  C5 DEVICE N=1600: 'passive' 19/20 (>= 18) PASS
+  C6 |median M_W GOAL - MOOD| at 1600 = 0.0047 (< 0.02) PASS
+

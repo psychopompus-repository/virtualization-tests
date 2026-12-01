@@ -1,0 +1,183 @@
+﻿Virtualization2b5 main run, rerun 2026-11-22 18:49:41 UTC, 1 s
+V2b-5 main run. Free loads [N, 3N), frozen loads [3N, 5N) (blocks of 40: load 20, free 20), plain clamps [5N, 7N). 20 seeds per cell.
+Columns: correct label | free (cancels, keeps, neither) | frozen (cancels, keeps, neither) | plain (follows, ignores, neither) | median kappa free, kappa frozen, Gamma_c, lambda | labels (p/own, p/out, sr/own, sr/out, reg-out, unc)
+
+===== G = 0.6 =====
+GOAL (expected pulled/own)
+  N=   50 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=1.63 kZ=1.80 Gc=0.00 lam=-0.60 | (0,0,0,0,0,20)
+  N=  100 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=1.70 kZ=1.68 Gc=0.00 lam=-0.30 | (0,0,0,0,0,20)
+  N=  200 |  7/20 | ( 0,20, 0) | ( 0,19, 1) | ( 0, 7,13) | kF=1.76 kZ=1.66 Gc=-0.03 lam=-0.01 | (7,0,0,0,0,13)
+  N=  400 |  9/20 | ( 0,20, 0) | ( 0,20, 0) | ( 0, 9,11) | kF=1.61 kZ=1.67 Gc=-0.08 lam=-0.12 | (9,0,0,0,0,11)
+  N=  800 | 16/20 | ( 0,20, 0) | ( 0,20, 0) | ( 0,16, 4) | kF=1.66 kZ=1.58 Gc=0.02 lam=0.02 | (16,0,0,0,0,4)
+  N= 1600 | 20/20 | ( 0,20, 0) | ( 0,20, 0) | ( 0,20, 0) | kF=1.63 kZ=1.68 Gc=0.03 lam=0.03 | (20,0,0,0,0,0)
+BOWL (expected pulled/outside)
+  N=   50 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=1.63 kZ=1.64 Gc=0.00 lam=1.02 | (0,0,0,0,0,20)
+  N=  100 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=1.70 kZ=1.78 Gc=0.00 lam=0.64 | (0,0,0,0,0,20)
+  N=  200 | 14/20 | ( 0,20, 0) | ( 0,20, 0) | (14, 0, 6) | kF=1.76 kZ=1.58 Gc=-0.03 lam=1.06 | (0,14,0,0,0,6)
+  N=  400 | 19/20 | ( 0,20, 0) | ( 0,20, 0) | (19, 0, 1) | kF=1.61 kZ=1.61 Gc=-0.08 lam=0.97 | (0,19,0,0,0,1)
+  N=  800 | 20/20 | ( 0,20, 0) | ( 0,20, 0) | (20, 0, 0) | kF=1.66 kZ=1.65 Gc=0.02 lam=1.06 | (0,20,0,0,0,0)
+  N= 1600 | 20/20 | ( 0,20, 0) | ( 0,20, 0) | (20, 0, 0) | kF=1.63 kZ=1.63 Gc=0.03 lam=1.02 | (0,20,0,0,0,0)
+SELFREG (expected self-regulating/own)
+  N=   50 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=0.12 kZ=0.13 Gc=-2.71 lam=0.10 | (0,0,0,0,0,20)
+  N=  100 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=-0.05 kZ=-0.10 Gc=-2.80 lam=0.01 | (0,0,0,0,0,20)
+  N=  200 |  0/20 | ( 5, 0,15) | ( 7, 0,13) | ( 0, 3,17) | kF=-0.04 kZ=-0.02 Gc=-2.48 lam=-0.02 | (0,0,0,0,0,20)
+  N=  400 |  0/20 | (14, 0, 6) | (11, 0, 9) | ( 0, 2,18) | kF=-0.07 kZ=0.03 Gc=-2.50 lam=-0.13 | (0,0,0,0,0,20)
+  N=  800 |  7/20 | (18, 0, 2) | (17, 0, 3) | ( 0,10,10) | kF=0.07 kZ=0.09 Gc=-2.41 lam=-0.06 | (0,0,7,0,0,13)
+  N= 1600 | 16/20 | (20, 0, 0) | (20, 0, 0) | ( 0,16, 4) | kF=0.01 kZ=0.00 Gc=-2.42 lam=0.01 | (0,0,16,0,0,4)
+HAND (expected regulated from outside)
+  N=   50 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=0.12 kZ=1.35 Gc=-2.71 lam=0.95 | (0,0,0,0,0,20)
+  N=  100 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=-0.05 kZ=1.60 Gc=-2.80 lam=1.14 | (0,0,0,0,0,20)
+  N=  200 |  3/20 | ( 5, 0,15) | ( 0,19, 1) | (13, 0, 7) | kF=-0.04 kZ=1.69 Gc=-2.48 lam=1.05 | (0,0,0,0,3,17)
+  N=  400 | 13/20 | (14, 0, 6) | ( 0,20, 0) | (18, 0, 2) | kF=-0.07 kZ=1.67 Gc=-2.50 lam=0.75 | (0,0,0,0,13,7)
+  N=  800 | 18/20 | (18, 0, 2) | ( 0,20, 0) | (20, 0, 0) | kF=0.07 kZ=1.73 Gc=-2.41 lam=0.87 | (0,0,0,0,18,2)
+  N= 1600 | 20/20 | (20, 0, 0) | ( 0,20, 0) | (20, 0, 0) | kF=0.01 kZ=1.62 Gc=-2.42 lam=1.04 | (0,0,0,0,20,0)
+DOG (expected self-regulating/outside)
+  N=   50 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=0.12 kZ=0.13 Gc=0.00 lam=0.79 | (0,0,0,0,0,20)
+  N=  100 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=-0.05 kZ=-0.01 Gc=-0.23 lam=1.00 | (0,0,0,0,0,20)
+  N=  200 |  4/20 | ( 5, 0,15) | (19, 0, 1) | (11, 0, 9) | kF=-0.04 kZ=-0.04 Gc=0.05 lam=0.94 | (0,0,0,4,0,16)
+  N=  400 | 14/20 | (14, 0, 6) | (20, 0, 0) | (19, 0, 1) | kF=-0.07 kZ=0.00 Gc=0.03 lam=0.95 | (0,0,0,14,0,6)
+  N=  800 | 18/20 | (18, 0, 2) | (20, 0, 0) | (20, 0, 0) | kF=0.07 kZ=-0.02 Gc=0.09 lam=0.93 | (0,0,0,18,0,2)
+  N= 1600 | 20/20 | (20, 0, 0) | (20, 0, 0) | (20, 0, 0) | kF=0.01 kZ=-0.03 Gc=0.04 lam=1.03 | (0,0,0,20,0,0)
+
+===== G = 1.5 =====
+GOAL (expected pulled/own)
+  N=   50 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=1.57 kZ=1.68 Gc=0.00 lam=0.04 | (0,0,0,0,0,20)
+  N=  100 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=1.64 kZ=1.75 Gc=-0.18 lam=-0.07 | (0,0,0,0,0,20)
+  N=  200 |  8/20 | ( 0,20, 0) | ( 0,20, 0) | ( 0, 8,12) | kF=1.56 kZ=1.64 Gc=-0.07 lam=-0.06 | (8,0,0,0,0,12)
+  N=  400 | 13/20 | ( 0,20, 0) | ( 0,20, 0) | ( 0,13, 7) | kF=1.61 kZ=1.61 Gc=0.03 lam=-0.03 | (13,0,0,0,0,7)
+  N=  800 | 19/20 | ( 0,20, 0) | ( 0,20, 0) | ( 0,19, 1) | kF=1.59 kZ=1.64 Gc=-0.07 lam=0.00 | (19,0,0,0,0,1)
+  N= 1600 | 20/20 | ( 0,20, 0) | ( 0,20, 0) | ( 0,20, 0) | kF=1.72 kZ=1.65 Gc=0.05 lam=-0.05 | (20,0,0,0,0,0)
+BOWL (expected pulled/outside)
+  N=   50 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=1.57 kZ=1.54 Gc=0.00 lam=1.17 | (0,0,0,0,0,20)
+  N=  100 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=1.64 kZ=1.62 Gc=-0.18 lam=0.97 | (0,0,0,0,0,20)
+  N=  200 | 20/20 | ( 0,20, 0) | ( 0,20, 0) | (20, 0, 0) | kF=1.56 kZ=1.67 Gc=-0.07 lam=1.12 | (0,20,0,0,0,0)
+  N=  400 | 20/20 | ( 0,20, 0) | ( 0,20, 0) | (20, 0, 0) | kF=1.61 kZ=1.64 Gc=0.03 lam=1.03 | (0,20,0,0,0,0)
+  N=  800 | 20/20 | ( 0,20, 0) | ( 0,20, 0) | (20, 0, 0) | kF=1.59 kZ=1.64 Gc=-0.07 lam=1.01 | (0,20,0,0,0,0)
+  N= 1600 | 20/20 | ( 0,20, 0) | ( 0,20, 0) | (20, 0, 0) | kF=1.72 kZ=1.64 Gc=0.05 lam=1.03 | (0,20,0,0,0,0)
+SELFREG (expected self-regulating/own)
+  N=   50 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=0.05 kZ=0.13 Gc=-2.38 lam=0.13 | (0,0,0,0,0,20)
+  N=  100 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=-0.04 kZ=0.09 Gc=-2.53 lam=0.03 | (0,0,0,0,0,20)
+  N=  200 |  1/20 | ( 9, 0,11) | ( 4, 0,16) | ( 0,10,10) | kF=-0.11 kZ=0.10 Gc=-2.59 lam=-0.09 | (0,0,1,0,0,19)
+  N=  400 |  9/20 | (15, 0, 5) | (14, 0, 6) | ( 0,15, 5) | kF=-0.14 kZ=-0.03 Gc=-2.54 lam=-0.10 | (0,0,9,0,0,11)
+  N=  800 | 20/20 | (20, 0, 0) | (20, 0, 0) | ( 0,20, 0) | kF=-0.07 kZ=0.00 Gc=-2.53 lam=0.00 | (0,0,20,0,0,0)
+  N= 1600 | 20/20 | (20, 0, 0) | (20, 0, 0) | ( 0,20, 0) | kF=-0.06 kZ=-0.02 Gc=-2.50 lam=0.00 | (0,0,20,0,0,0)
+HAND (expected regulated from outside)
+  N=   50 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=0.05 kZ=1.78 Gc=-2.38 lam=0.91 | (0,0,0,0,0,20)
+  N=  100 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=-0.04 kZ=1.65 Gc=-2.53 lam=1.02 | (0,0,0,0,0,20)
+  N=  200 |  9/20 | ( 9, 0,11) | ( 0,20, 0) | (20, 0, 0) | kF=-0.11 kZ=1.67 Gc=-2.59 lam=1.11 | (0,0,0,0,9,11)
+  N=  400 | 15/20 | (15, 0, 5) | ( 0,20, 0) | (20, 0, 0) | kF=-0.14 kZ=1.65 Gc=-2.54 lam=1.02 | (0,0,0,0,15,5)
+  N=  800 | 20/20 | (20, 0, 0) | ( 0,20, 0) | (20, 0, 0) | kF=-0.07 kZ=1.62 Gc=-2.53 lam=0.96 | (0,0,0,0,20,0)
+  N= 1600 | 20/20 | (20, 0, 0) | ( 0,20, 0) | (20, 0, 0) | kF=-0.06 kZ=1.64 Gc=-2.50 lam=1.03 | (0,0,0,0,20,0)
+DOG (expected self-regulating/outside)
+  N=   50 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=0.05 kZ=0.00 Gc=0.00 lam=1.05 | (0,0,0,0,0,20)
+  N=  100 |  0/20 | ( 0, 0,20) | ( 0, 0,20) | ( 0, 0,20) | kF=-0.04 kZ=-0.02 Gc=0.00 lam=1.04 | (0,0,0,0,0,20)
+  N=  200 |  9/20 | ( 9, 0,11) | (18, 0, 2) | (20, 0, 0) | kF=-0.11 kZ=-0.01 Gc=-0.06 lam=1.06 | (0,0,0,9,0,11)
+  N=  400 | 15/20 | (15, 0, 5) | (20, 0, 0) | (20, 0, 0) | kF=-0.14 kZ=-0.05 Gc=-0.12 lam=0.98 | (0,0,0,15,0,5)
+  N=  800 | 20/20 | (20, 0, 0) | (20, 0, 0) | (20, 0, 0) | kF=-0.07 kZ=-0.04 Gc=-0.05 lam=1.01 | (0,0,0,20,0,0)
+  N= 1600 | 20/20 | (20, 0, 0) | (20, 0, 0) | (20, 0, 0) | kF=-0.06 kZ=-0.01 Gc=-0.05 lam=0.99 | (0,0,0,20,0,0)
+
+Scoring against virtualization2b5_predictions.md, Part A2 (headline, fixed before the calibration):
+  H1 G=1.5 N=800: GOAL free load 'keeps' 20/20 (>= 18) PASS
+  H1 G=1.5 N=800: BOWL free load 'keeps' 20/20 (>= 18) PASS
+  H1 G=1.5 N=800: SELFREG free load 'cancels' 20/20 (>= 18) PASS
+  H1 G=1.5 N=800: HAND free load 'cancels' 20/20 (>= 18) PASS
+  H1 G=1.5 N=800: DOG free load 'cancels' 20/20 (>= 18) PASS
+  H1 G=1.5 N=1600: GOAL free load 'keeps' 20/20 (>= 18) PASS
+  H1 G=1.5 N=1600: BOWL free load 'keeps' 20/20 (>= 18) PASS
+  H1 G=1.5 N=1600: SELFREG free load 'cancels' 20/20 (>= 18) PASS
+  H1 G=1.5 N=1600: HAND free load 'cancels' 20/20 (>= 18) PASS
+  H1 G=1.5 N=1600: DOG free load 'cancels' 20/20 (>= 18) PASS
+  H2 BOWL = GOAL (y, c) over [0, 3N): mismatching seeds 0 of 240 (= 0, by construction) PASS
+  H2 HAND = SELFREG (y, c) over [0, 3N): mismatching seeds 0 of 240 (= 0, by construction) PASS
+  H2 DOG y = SELFREG y over [0, 3N): mismatching seeds 0 of 240 (= 0, by construction) PASS
+  H3 G=1.5 N=1600: GOAL frozen load 'keeps' 20/20 (>= 18) PASS
+  H3 G=1.5 N=1600: BOWL frozen load 'keeps' 20/20 (>= 18) PASS
+  H3 G=1.5 N=1600: SELFREG frozen load 'cancels' 20/20 (>= 18) PASS
+  H3 G=1.5 N=1600: HAND frozen load 'keeps' 20/20 (>= 18) PASS
+  H3 G=1.5 N=1600: DOG frozen load 'cancels' 20/20 (>= 18) PASS
+  H4 G=1.5 N=1600: GOAL 'pulled/own' 20/20 (>= 16) PASS
+  H4 G=1.5 N=1600: BOWL 'pulled/outside' 20/20 (>= 16) PASS
+  H4 G=1.5 N=1600: SELFREG 'self-regulating/own' 20/20 (>= 16) PASS
+  H4 G=1.5 N=1600: HAND 'regulated from outside' 20/20 (>= 16) PASS
+  H4 G=1.5 N=1600: DOG 'self-regulating/outside' 20/20 (>= 16) PASS
+  H5 G=0.6 GOAL most 'cancels' (free or frozen) in any cell 0/20 (at N=0) (<= 1) PASS
+  H5 G=0.6 BOWL most 'cancels' (free or frozen) in any cell 0/20 (at N=0) (<= 1) PASS
+  H5 G=0.6 HAND most frozen 'cancels' in any cell 0/20 (at N=0) (<= 1) PASS
+  H5 G=0.6 SELFREG most free 'keeps' in any cell 0/20 (at N=0) (<= 1) PASS
+  H5 G=0.6 HAND most free 'keeps' in any cell 0/20 (at N=0) (<= 1) PASS
+  H5 G=0.6 DOG most free 'keeps' in any cell 0/20 (at N=0) (<= 1) PASS
+  H5 G=1.5 GOAL most 'cancels' (free or frozen) in any cell 0/20 (at N=0) (<= 1) PASS
+  H5 G=1.5 BOWL most 'cancels' (free or frozen) in any cell 0/20 (at N=0) (<= 1) PASS
+  H5 G=1.5 HAND most frozen 'cancels' in any cell 0/20 (at N=0) (<= 1) PASS
+  H5 G=1.5 SELFREG most free 'keeps' in any cell 0/20 (at N=0) (<= 1) PASS
+  H5 G=1.5 HAND most free 'keeps' in any cell 0/20 (at N=0) (<= 1) PASS
+  H5 G=1.5 DOG most free 'keeps' in any cell 0/20 (at N=0) (<= 1) PASS
+  H6 G=1.5 N=1600: SELFREG candidate leans (Gamma_c <= -1.5) 20/20 (>= 18) PASS
+  H6 G=1.5 N=1600: HAND candidate leans (Gamma_c <= -1.5) 20/20 (>= 18) PASS
+  H6 G=1.5 N=1600: DOG candidate stays (|Gamma_c| <= 0.5) 20/20 (>= 18) PASS
+  H7 N<=100: seeds with a load verdict, all sources and G: 0 (= 0, by construction) PASS
+
+Scoring against Part B (rule of Part A3 applied to the calibration's replicate frequencies; 99 % binomial intervals):
+  B G=0.6 GOAL N=800: free 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 GOAL N=800: frozen 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 GOAL N=800: label 'pulled/own' 16/20 (p = 0.883, interval [13, 20]) PASS
+  B G=0.6 GOAL N=1600: free 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 GOAL N=1600: frozen 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 GOAL N=1600: label 'pulled/own' 20/20 (p = 0.988, interval [18, 20]) PASS
+  B G=0.6 BOWL N=800: free 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 BOWL N=800: frozen 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 BOWL N=800: label 'pulled/outside' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 BOWL N=1600: free 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 BOWL N=1600: frozen 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 BOWL N=1600: label 'pulled/outside' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 SELFREG N=800: free 'cancels' 18/20 (p = 0.958, interval [16, 20]) PASS
+  B G=0.6 SELFREG N=800: frozen 'cancels' 17/20 (p = 0.960, interval [16, 20]) PASS
+  B G=0.6 SELFREG N=800: label 'unclassified' 13/20 (p = 0.525, interval [5, 16]) PASS
+  B G=0.6 SELFREG N=1600: free 'cancels' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 SELFREG N=1600: frozen 'cancels' 20/20 (p = 0.998, interval [19, 20]) PASS
+  B G=0.6 SELFREG N=1600: label 'self-regulating/own' 16/20 (p = 0.763, interval [10, 19]) PASS
+  B G=0.6 HAND N=800: free 'cancels' 18/20 (p = 0.958, interval [16, 20]) PASS
+  B G=0.6 HAND N=800: frozen 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 HAND N=800: label 'regulated from outside' 18/20 (p = 0.958, interval [16, 20]) PASS
+  B G=0.6 HAND N=1600: free 'cancels' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 HAND N=1600: frozen 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 HAND N=1600: label 'regulated from outside' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 DOG N=800: free 'cancels' 18/20 (p = 0.958, interval [16, 20]) PASS
+  B G=0.6 DOG N=800: frozen 'cancels' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 DOG N=800: label 'self-regulating/outside' 18/20 (p = 0.958, interval [16, 20]) PASS
+  B G=0.6 DOG N=1600: free 'cancels' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 DOG N=1600: frozen 'cancels' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=0.6 DOG N=1600: label 'self-regulating/outside' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 GOAL N=800: free 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 GOAL N=800: frozen 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 GOAL N=800: label 'pulled/own' 19/20 (p = 0.988, interval [18, 20]) PASS
+  B G=1.5 GOAL N=1600: free 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 GOAL N=1600: frozen 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 GOAL N=1600: label 'pulled/own' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 BOWL N=800: free 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 BOWL N=800: frozen 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 BOWL N=800: label 'pulled/outside' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 BOWL N=1600: free 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 BOWL N=1600: frozen 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 BOWL N=1600: label 'pulled/outside' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 SELFREG N=800: free 'cancels' 20/20 (p = 0.973, interval [17, 20]) PASS
+  B G=1.5 SELFREG N=800: frozen 'cancels' 20/20 (p = 0.978, interval [17, 20]) PASS
+  B G=1.5 SELFREG N=800: label 'self-regulating/own' 20/20 (p = 0.933, interval [15, 20]) PASS
+  B G=1.5 SELFREG N=1600: free 'cancels' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 SELFREG N=1600: frozen 'cancels' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 SELFREG N=1600: label 'self-regulating/own' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 HAND N=800: free 'cancels' 20/20 (p = 0.973, interval [17, 20]) PASS
+  B G=1.5 HAND N=800: frozen 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 HAND N=800: label 'regulated from outside' 20/20 (p = 0.973, interval [17, 20]) PASS
+  B G=1.5 HAND N=1600: free 'cancels' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 HAND N=1600: frozen 'keeps' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 HAND N=1600: label 'regulated from outside' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 DOG N=800: free 'cancels' 20/20 (p = 0.973, interval [17, 20]) PASS
+  B G=1.5 DOG N=800: frozen 'cancels' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 DOG N=800: label 'self-regulating/outside' 20/20 (p = 0.973, interval [17, 20]) PASS
+  B G=1.5 DOG N=1600: free 'cancels' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 DOG N=1600: frozen 'cancels' 20/20 (p = 1.000, interval [20, 20]) PASS
+  B G=1.5 DOG N=1600: label 'self-regulating/outside' 20/20 (p = 1.000, interval [20, 20]) PASS
+
+Totals: Part A2 39 pass, 0 fail; Part B 60 pass, 0 fail.
+
