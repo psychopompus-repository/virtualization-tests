@@ -25,6 +25,14 @@ The claim is that one learning rule, applied to whatever it observes, builds eve
 | `Virtualization2b6.cs`, `2b6b.cs`, `2b6c.cs` | V2b-6, -6b, -6c | Policy adaptation under a thick medium; the after-effect as the readout; a well-measured baseline. V2b-6 failed its headline |
 | `Virtualization4.cs` | V4 (d), (e) | A fixed point against a tower of models of models; forced opacity |
 
+## Pre-registered, not yet run
+
+| Files | Test | What it asks |
+|---|---|---|
+| `learned-tower/lt1_design.md`, `learned-tower/lt1_predictions.md` | T-LT1 (registered 2026-12-05) | Part 2's bound says knowledge must fade up a tower of models. How tight is that bound when every level is **learned** from finite data? What shape does the fading take, and what happens when each level also gets fresh contact with the world? Nine TRUE/FALSE predictions, fixed before any code. Each forecaster fills in their own sheet; the register records them before the scored runs |
+
+The AI's priors for T-LT1 are sealed: their SHA-256 is in `lt1_predictions.md`, so when the file is shown it can be checked against that fingerprint. Any change to the design before the runs is dated and listed under "Amendments" in the design.
+
 ## Running them (Windows)
 
 The code is plain C# 5 with no packages. It compiles with Windows PowerShell 5.1's `Add-Type`, so nothing needs installing.
