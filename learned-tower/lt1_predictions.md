@@ -5,6 +5,7 @@
 **Claude's priors** are sealed in `lt1_claude-priors.md`:
 - SHA-256 `470582058d8e872a6693d49d22ee7d04e3533e96b812737828de9507b3d8df78`
 - design v0.1 (`lt1_design.md`) at registration: SHA-256 `ecdbe662606bccffe10d70dd291694f54ae066c68f7222ceb05760de27459187`
+- design after amendment 1 (2026-12-06; A3 readouts and checks added, P1–P9 unchanged): SHA-256 `3dfc2222691d37daa40c3ca8e19cdd4798ba96e37b8f01a835245e8166242d9b`
 
 **Rules:**
 - **The sheet (from 2026-12-05):** one clean sheet for everyone, `PREDICTIONS_T-LT1_2026-12-05.ods`, beside this file in the public repo. Each forecaster downloads it, puts their name on it, marks each prediction TRUE or FALSE (with how sure and why if they like) and sends it back to Milo. It replaces the per-person sheets named in the design's procedure, step 2: a change of form only; the predictions and thresholds are unchanged.

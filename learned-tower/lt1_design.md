@@ -1,6 +1,6 @@
 # Test T-LT1: fading along a learned tower. Design v0.1 and fixed thresholds
 
-**Written on 2026-12-05 at about 05:44 UTC, before any T-LT1 code existed.**
+**Written on 2026-12-05 at about 05:44 UTC, before any T-LT1 code existed.** **Amended once** (amendment 1, 2026-12-06, at the end): A3 readouts and checks are added; the predictions are unchanged.
 - **Where it comes from:** Maria Smith asked, under Part 2 (*Recursive Theory of Mind*), whether a learned-tower run would be pre-registered. Part 2 §9 lists "fading along a learned tower, and depth chosen by cost" as untested (V4's parts (a)–(c), never run). Milo chose to design it on 2026-12-04 ("Yes, write the design").
 - **What this file fixes:** the world, the learned levels, the readouts, every threshold, and the seeds.
 - **What it leaves open:** the predictions. Each forecaster (Milo, Alisha Rigsby, Maria Smith) fills in their own sheet, one line per prediction, before any scoring seed runs. Claude's priors go in a separate file, `lt1_claude-priors.md`, and its SHA-256 is recorded in `lt1_predictions.md`. The sheets do not show those priors.
@@ -165,8 +165,49 @@ Caution level 0 under the welfare protocol in force. Nothing here is an agent: t
 
 ## Amendments
 
-None yet.
+### Amendment 1 (2026-12-06, about 02:15 UTC): carried against fresh information in A3, with checks and bookkeeping
+
+**P1–P9, every threshold, the arms, the seeds and the sheet are unchanged.** This amendment adds readouts that are reported but not scored, adds code checks, and describes A3's fusion rule more fully.
+
+**Why.** A reader, Bert, asked what separates the information a level **carries up** from the level below from what its own **fresh look** supplies (arm A3). He wanted the two kept apart before anyone calls a deeper tower "better at preserving what it was given". The working notes of 2026-12-05 (`NOTES_models-of-models_findings_2026-12-05.md`) derive the measures below.
+
+**1. New readouts for A3 (reported, not scored).** At every level k:
+- **M1_k = I(X; Vᵏ | C_k):** what level k knows about the world beyond its own fresh look. This includes what earlier looks put into the level below.
+- **M2_k = I(X; Vᵏ | C₁ … C_k):** what it knows beyond all the looks so far. This is what came up from the base, V⁰.
+- **Base_k = I(X; V⁰ | C₁ … C_k) = Σ ½ ln(1 + P_i(k)/0.1)**, with P_i(k) = 1/(1/λ_i + k/4). This is what perfect preservation of level 0 would give.
+  - It falls even when nothing is lost: about 5.66, 5.37, 3.85 and 2.14 nats at k = 0, 1, 10 and 40, because the looks come to cover more of what V⁰ knew.
+  - **So a falling M2 alone does not mean a loss.**
+- **ρ_k = M2_k / Base_k, a share between 0 and 1:** how much of the base the tower preserves beyond what the looks supply. **This share, not M2 itself, is the measure of "preserving what it was given".**
+- **The co-information I(X; Vᵏ) − M1_k:** reported as computed. Its sign is not assumed, since in general it can be negative (synergy).
+- **The PCA margin:** the gap between the 8th and 9th eigenvalues of the stacked whitened inputs, per level and seed, relative to its sampling spread. With N = 200, whether the 8th direction is kept can be close to a coin flip. This shows where results may hinge on it.
+
+**2. A lesion arm, A3L (a check, not a test).** It is A3 with the input from below replaced by an independent copy: the same tower built on an independent world X′ with independent noises. Each level then knows about X only through its own look. The level is learned the same way as in A3.
+
+**3. New A0 checks (a failure means a bug):**
+
+6. **The one-step conditional data-processing inequality:** in A3, M1_k ≤ I(X; V^(k−1) | C_k) at every level. Given C_k, the step X → V^(k−1) → Vᵏ is Markov. This is not Part 2's bound B_k.
+7. **M2 never rises and never exceeds the base:** in A3, M2_k ≤ M2_(k−1) and M2_k ≤ Base_k, so 0 ≤ ρ_k ≤ 1.
+8. **The chain rule:** I(X; Vᵏ, C_k) = I(X; C_k) + M1_k = I(X; Vᵏ) + I(X; C_k | Vᵏ), to 10⁻¹⁰ nats.
+9. **The lesion:** in A3L, M1_k and ρ_k are below the floor (10⁻¹² nats) at every level, and I(X; Vᵏ) ≤ I_c.
+10. **The base formula:** for the "tower" that keeps V⁰ unchanged, M2_k equals the closed form of Base_k to a relative error of 10⁻⁹.
+
+**4. Bookkeeping.** v0.1's pair (A_k, N_k) cannot give conditional measures. The code tracks Vᵏ's loading on every latent: X, Z₀, each E_j and each Z_j. All covariances and conditional covariances follow from the loadings. The v0.1 quantities (I_k, η_k, B_k, S_k, q_k) are computed from the same loadings and are unchanged.
+
+**5. Precision.** Each conditional information is computed as ½ Σ log1p(μ_j), where μ_j are the eigenvalues of Σ_(V|C,X)^(−1/2) (Σ_(V|C) − Σ_(V|C,X)) Σ_(V|C,X)^(−1/2). A difference of log-determinants is noise below about 10⁻¹³. Values below 10⁻¹² nats are reported as "< 10⁻¹²".
+
+**6. Built in: A3's level is an equal-weight canonical-correlation fusion** (added to "What is built in" for every forecaster alike).
+- Whitening each block and taking the principal components of the stack gives eigenvalues 1 ± σ_i, where σ_i are the canonical correlations between V^(k−1) and C_k. So the top 8 components are the canonical **sums**.
+- The very noisy look (variance 4) gets the same weight as the level below. A Bayes-optimal fusion would weight each input by its signal-to-noise ratio.
+- Redundancy is expected, not synergy. Part of any loss in A3 is a property of this fusion rule, not of towers with fresh contact in general.
+- The arm itself is unchanged: P6 and P7 score it exactly as registered.
+
+**7. What is not added, and why.** No new scored predictions. Claude has seen an incidental preview of A3 (see the run log), so Claude cannot fix thresholds blind on these readouts. Forecasters who want to predict them can do so in their sheet's free rows, in their own words. Those rows are recorded verbatim and scored where the readouts decide them.
 
 ## Run log
 
-Nothing has run.
+- **2026-12-05, about 21:42 UTC: an incidental preview of A3 (not a scored run).**
+  - **What ran:** while auditing a reply to Bert, Claude ran a separate check, `LT1AuditCheck.cs`. It is not T-LT1's registered code. It rebuilt arm A3 exactly as v0.1 describes, at population and on seeds 9001–9003, which are outside the scoring seeds 5000–5019 and the smoke seeds 9500–9501.
+  - **Sealed:** the output is in `lt1_audit-preview_SEALED\`, SHA-256 `e64822feaeed386683868a5ebe4406abface6b715e60e697176552f5932b8e66`. Nobody else opens it before every forecaster has sent a sheet or declined.
+  - **Who saw it:** Claude only. Claude's priors were sealed at 05:46 UTC the same day, before this run, so they are unaffected. Claude makes no predictions on amendment 1's readouts.
+  - **Reported from it:** pass/fail counts of identities only (0 violations of checks 6 and 7 in 160 level-steps).
+- No scored seed has run.
