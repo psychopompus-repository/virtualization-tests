@@ -29,7 +29,7 @@ The claim is that one learning rule, applied to whatever it observes, builds eve
 
 | Files | Test | What it asks |
 |---|---|---|
-| `learned-tower/lt1_design.md`, `learned-tower/lt1_predictions.md`, `learned-tower/PREDICTIONS_T-LT1_2026-12-05.ods` | T-LT1 (registered 2026-12-05) | Part 2's bound says knowledge must fade up a tower of models. How tight is that bound when every level is **learned** from finite data? What shape does the fading take, and what happens when each level also gets fresh contact with the world? Nine TRUE/FALSE predictions, fixed before any code. Anyone can forecast: download the sheet (LibreOffice or Excel), put your name on it, and send it back to me; the register records every sheet before the scored runs |
+| `learned-tower/lt1_design.md`, `learned-tower/lt1_predictions.md`, `learned-tower/PREDICTIONS_T-LT1_2026-12-05.ods`, `learned-tower/PREDICTIONS_T-LT1_2026-12-05.xlsx` | T-LT1 (registered 2026-12-05) | Part 2's bound says knowledge must fade up a tower of models. How tight is that bound when every level is **learned** from finite data? What shape does the fading take, and what happens when each level also gets fresh contact with the world? Nine TRUE/FALSE predictions, fixed before any code. Anyone can forecast: download the sheet (the .ods for LibreOffice, the .xlsx for Excel; same questions and dropdowns), put your name on it, and send it back to me; the register records every sheet before the scored runs |
 
 The AI's priors for T-LT1 are sealed: their SHA-256 is in `lt1_predictions.md`, so when the file is shown it can be checked against that fingerprint. Any change to the design before the runs is dated and listed under "Amendments" in the design.
 
